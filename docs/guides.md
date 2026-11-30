@@ -20,7 +20,7 @@ close #done (anchors.js, 2026-10-23 — `docs/paths-and-404.md`, "Section names"
 | The crumb, "Watch out", "{N} screens", the close band, the Discord line | the **"Guide page copy" toggle on /guides**, `key · value` lines — one place for 33 guides. `{n}` is the step count, `{N}` the same spelled ("Eight screens"), `{next}` and `{chain}` the next guide |
 
 **Converted guides so far: Axelar, Sui (ten steps, SuiVision + Slush), Espresso, Monad (below), Terra, Agoric, NEAR, Lumera,
-Passage, Gravity Bridge, ixo, Sommelier, IOTA, Mina, Starknet twice, Zilliqa, Cosmos Hub, Pharos, Supra and Ika** (2026-10-22: Starknet, nine steps on Voyager's
+Passage, Gravity Bridge, ixo, Sommelier, IOTA, Mina, Starknet twice, Zilliqa, Cosmos Hub, Pharos, Supra, Ika and Vara** (2026-10-22: Starknet, nine steps on Voyager's
 Staking Dashboard (voyager.online) with the **Ready X** extension — Ready's browser wallet, once Argent X; "Ready X" is
 its name in the Chrome Web Store and in Voyager's wallet list, so the guide is "Stake STRK with Ready X" (the team had
 named it "Ready") and the Wallet Set has a Ready X row since that day, its glyph made with `make_glyph.py` from the
@@ -133,6 +133,42 @@ glide moved the page from scrollY 4310 to 3600 and put the address 240px under t
 steps 1, 4 and 5 at 1440 and passed at 390, the same "flaky at 1440" seen on Monad and Pharos. With the new one,
 everything passes: built, eleven steps linked, every Watch out and the address pressed at 1440 and 390. Old values
 `backups/stake-supra-with-starkey-guide-2026-11-18.json`.
+
+**Vara (2026-11-30): "Stake VARA with SubWallet", seventeen steps in the SubWallet extension** (subwallet.app),
+/guides/vara. The user: "add instrctuins for vara guides". The team made the row on 2026-11-27 ("Stake Vara with
+Subwallet", Soon, no Step, Time or Lede) with seventeen captures and their own step names. The numbers were tangled:
+two rows had no Step, and 06 to 09 each came twice. **The capture file names carry SubWallet's own numbering**
+("(guide-extension) (N).png", 0 to 20, with gaps), and that order is the flow, so the steps follow it. All seventeen
+are the side panel at 720 × 1576, the house wallet frame; no CSS.
+
+- **SubWallet ticks two validators of its own** ("SubWallet Validator" and "…/002", under Recommended) before the reader
+  picks. The team's captures untick both (steps 6 and 7), so the guide keeps those two steps, and step 6's Watch says
+  why: a validator left ticked is backed too. Step 10's Watch says Apply should read 1.
+- **The team's stake, read on-chain** (`@polkadot/api` from `~/IdeaProjects/polkadot`, wss://rpc.vara.network): the
+  account kGjPiU…YowoGY nominates Encapsulate alone, 50 VARA bonded and active, payee Staked (so rewards compound, as
+  SubWallet's intro says). Sent in era 2468, it backed us from era 2469, the next one.
+- **SubWallet's validator search matches the address as well as the name** (`searchFunction` in
+  `EarningValidatorSelector.tsx`, Koniverse/SubWallet-Extension), so step 9's Watch is our stash as a press-to-copy:
+  pasted in the search, only ours comes up. SubWallet's confirm screen reads "1 selected validator", not the name, so
+  step 11's Watch is to check Encapsulate on the form first, as Supra's step 7.
+- **SubWallet's glyph in the Wallet Set was broken**: made on 2026-09-16 from the app icon, it carried half the icon's
+  grey gradient tile behind the S, on every badge (the head, the picker, the card). Made again with `make_glyph.py` from
+  SubWallet's own `subwallet-monochrome.svg` (`packages/webapp/public/images/projects/`), alpha mode, 9.7%; the old file
+  is the row's second file and in `backups/wallet-subwallet-glyph-old-2026-11-30.png`.
+
+The facts are the chain page's (`notion/chain-pages.json`): the minimum is 50 VARA (SubWallet's "Minimum active stake",
+`minNominatorBond`), keep 1.5 VARA free for the fees (SubWallet's own note), our 5% commission, the stake backs us from the
+next era or the one after, rewards every era (about 12 hours) once that era's payout is claimed, unstaking 7 days, then
+a withdraw. The row was renamed "Stake VARA with SubWallet" and got Step 17, Time 8, its Lede and description
+(`meta:title` was already "Vara staking guide - Encapsulate"). It went Live. The page /guides/vara was made in Super with
+its canonical line, the card was made, and indexing was requested. The chain page's button is now "Delegate with SubWallet"
+to the guide (it was "Delegate with Vara Staking", to staking.vara.network). Checked live: built, seventeen steps linked,
+`#step-4` lands, the head shows Vara and SubWallet, every Watch out and the address pressed at 1440 and 390.
+
+**`guide_steps.py` keeps every backup now.** Its read-back after writing overwrote the morning's backup (same slug, same
+date), and two rows sharing a Step overwrote each other's capture in the downloads. A second run the same day writes
+`…-2.json`, and a repeated Step gets its row id's tail in the file name. The first backup was rebuilt from the first
+read-out: `backups/stake-vara-with-subwallet-guide-2026-11-30-original.json`.
 
 **Ika (2026-11-20): "Stake IKA with Slush", nine steps on Inkwell Finance's Stake page
 (inkwell.finance/stake?mode=self-managed) with the Slush extension**, /guides/ika. The user: "check ika guide" and "add
