@@ -2,10 +2,11 @@
 
 > We run validators on public blockchains, from testnet to mainnet. Stake with us, or book a call if your network is launching.
 
-As Markdown, as it reads on 2026-11-20. The index of the site is https://encapsulate.xyz/llms.txt.
+As Markdown, as it reads on 2026-11-30. The index of the site is https://encapsulate.xyz/llms.txt.
 
 | Network | Reference | Proposal | Our vote | Proof | Rationale | Recorded |
 | --- | --- | --- | --- | --- | --- | --- |
+| Osmosis | 475 | Upload Autonomy Network Limits/Stops Wrapper Contract | ABSTAIN | [View Tx Hash](https://www.mintscan.io/osmosis/txs/0B50D9D4C74E5C0FC391BB0134022391651773A5CF28A07446A019D556BF0BE2) | The community's call to make. We abstain rather than let our stake decide it. | March 29, 2023 |
 | Osmosis | 474 | Upload Autonomy Network Registry Stake Contract V2 | ABSTAIN | [View Tx Hash](https://www.mintscan.io/osmosis/txs/0FD14A4ACB074F2201B99A0983594DFA1CA4A4990B1F9C5883C7EA0478021F21) | Not enough in the proposal to judge it either way, so we abstain rather than guess. | March 29, 2023 |
 | Umee | 66 | Raise the stATOM supply cap to 300K stATOM | YES | [View Tx Hash](https://www.mintscan.io/umee/txs/9FBF28E42B9D1DE1540CD10C01200D95C01B5C015D2A26D9962AA47110F7492C) | We read it in full and see nothing that works against the chain or its delegators. | March 29, 2023 |
 | Osmosis | 473 | Allow Kado Router Contracts to be Uploaded | NO | [View Tx Hash](https://www.mintscan.io/osmosis/txs/09E6A34D10808B7F04F195C63166477D52A8A4D8C08D8CB153A3F59E272D42E7) | This proposal gives the address osmo19vxp8vq8qm368dr026qxh8v82satwaf79y235lfv6wmgpwxx8dtskedaku the ability to upload CosmWasm contracts without seeking further governance approval, but we think governance… | March 28, 2023 |

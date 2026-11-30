@@ -60,18 +60,25 @@ def main(argv):
     if not db: sys.exit("no step database in the guide's page — apply the template first")
     props = {k: val(P[k]) for k in ("Name", "Step", "Time", "Lede", "Status", "meta:description") if k in P}
     print(f"== {name}  ({g['id']})"); [print(f"   {k}: {v}") for k, v in props.items()]
-    rows = []
+    rows, seen = [], set()
     for r in sorted(query(db), key=lambda r: r["properties"].get("Step", {}).get("number") or 0):
         p = r["properties"]; files = p["Cover"]["files"] if "Cover" in p else []
         row = {"id": r["id"], **{k: val(p[k]) for k in ("Name", "Step", "Body", "Watch", "Surface", "Link") if k in p},
                "files": [f["name"] for f in files]}
         rows.append(row)
         for i, f in enumerate(files):
-            with open(os.path.join(out, f"step{row['Step']}-{i}.png"), "wb") as fh:
+            # two rows can share a Step (or have none): the second gets its row id's tail, never the first's file
+            shot = f"step{row.get('Step')}-{i}.png"
+            if os.path.exists(os.path.join(out, shot)) and shot in seen: shot = f"step{row.get('Step')}-{i}-{r['id'][-6:]}.png"
+            seen.add(shot)
+            with open(os.path.join(out, shot), "wb") as fh:
                 fh.write(urllib.request.urlopen(f[f["type"]]["url"]).read())
         print(f"   {row['Step'] or '?':>2} {row['Name']} | {row.get('Surface')} | {row.get('Link') or '—'} | "
               f"{(row.get('Body') or '')[:40]!r} | {row['files']}")
-    back = os.path.join(ROOT, "backups", f"{slug}-guide-{datetime.date.today()}.json")
+    # a second run the same day (the read-back after writing) must not overwrite the first: that one holds the old values
+    back = os.path.join(ROOT, "backups", f"{slug}-guide-{datetime.date.today()}.json"); n = 2
+    while os.path.exists(back):
+        back = os.path.join(ROOT, "backups", f"{slug}-guide-{datetime.date.today()}-{n}.json"); n += 1
     with open(back, "w") as fh:
         json.dump({"guide": g["id"], "db": db, "props": props, "rows": rows}, fh, indent=1, ensure_ascii=False)
     print(f"captures in {out}\nbackup {os.path.relpath(back, ROOT)}")

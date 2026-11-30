@@ -2010,8 +2010,9 @@
    "compounding": "Manual",
    "lede": "Delegate in two minutes. Your keys never leave your wallet; rewards accrue every era, about 12 hours.",
    "wallet": {
-    "label": "Delegate with Vara Staking",
-    "url": "https://staking.vara.network/#/nominate"
+    "label": "Delegate with SubWallet",
+    "url": "https://www.notion.so/425e800a5138808ebde2e4771c8f901d",
+    "guide": "/guides (Vara)"
    },
    "work": [
     [
