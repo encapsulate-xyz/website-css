@@ -515,6 +515,11 @@ html:has(.notion-root[data-enc-guide]) { scroll-padding-top: 0; }
 #page-guides-ika .enc-gd__step[data-enc-shot="tall"] .enc-gd__shot {
   aspect-ratio: 360 / 600;
 }
+/* SubWallet's popup on Avail's staking dashboard came in at 760 × 1200 (380 × 600): the Avail guide takes that shape
+   (2026-12-01). */
+#page-guides-avail .enc-gd__step[data-enc-shot="tall"] .enc-gd__shot {
+  aspect-ratio: 380 / 600;
+}
 .enc-gd__shot[data-enc-empty] { display: none; }
 
 /* ── the numeral: a paper glyph ringed in ink, filled green by progress ──────────────────── */

@@ -1,6 +1,6 @@
 """Fetch a guide's steps and captures before writing its words — the first step of converting a guide.
 
-    python3 scripts/guide_steps.py <part of the guide's Name> [--out DIR]
+    python3 scripts/guide_steps.py <part of the guide's Name, or its row id> [--out DIR]
 
 Finds the Guides Database row whose Name contains the text ("LUME", "Meteor"), its step database (the
 child database in the page, inside its column), and every step row in Step order. Prints the guide's
@@ -50,7 +50,8 @@ def main(argv):
     if not argv or argv[0].startswith("-"): sys.exit(__doc__)
     want = argv[0].lower()
     out = argv[argv.index("--out") + 1] if "--out" in argv else None
-    hits = [r for r in query(GUIDES) if want in val(r["properties"]["Name"]).lower()]
+    # two rows can differ only in case ("Stake Avail with Subwallet", "Stake AVAIL with SubWallet"): the row id picks one
+    hits = [r for r in query(GUIDES) if want in val(r["properties"]["Name"]).lower() or want.replace("-", "") == r["id"].replace("-", "")]
     if len(hits) != 1: sys.exit(f"{len(hits)} guides match {argv[0]!r}: " + ", ".join(val(r["properties"]["Name"]) for r in hits))
     g = hits[0]; P = g["properties"]
     name = val(P["Name"]); slug = re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
@@ -73,7 +74,7 @@ def main(argv):
             seen.add(shot)
             with open(os.path.join(out, shot), "wb") as fh:
                 fh.write(urllib.request.urlopen(f[f["type"]]["url"]).read())
-        print(f"   {row['Step'] or '?':>2} {row['Name']} | {row.get('Surface')} | {row.get('Link') or '—'} | "
+        print(f"   {row.get('Step') or '?':>2} {row['Name']} | {row.get('Surface')} | {row.get('Link') or '—'} | "
               f"{(row.get('Body') or '')[:40]!r} | {row['files']}")
     # a second run the same day (the read-back after writing) must not overwrite the first: that one holds the old values
     back = os.path.join(ROOT, "backups", f"{slug}-guide-{datetime.date.today()}.json"); n = 2
