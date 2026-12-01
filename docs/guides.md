@@ -20,7 +20,7 @@ close #done (anchors.js, 2026-10-23 — `docs/paths-and-404.md`, "Section names"
 | The crumb, "Watch out", "{N} screens", the close band, the Discord line | the **"Guide page copy" toggle on /guides**, `key · value` lines — one place for 33 guides. `{n}` is the step count, `{N}` the same spelled ("Eight screens"), `{next}` and `{chain}` the next guide |
 
 **Converted guides so far: Axelar, Sui (ten steps, SuiVision + Slush), Espresso, Monad (below), Terra, Agoric, NEAR, Lumera,
-Passage, Gravity Bridge, ixo, Sommelier, IOTA, Mina, Starknet twice, Zilliqa, Cosmos Hub, Pharos, Supra, Ika and Vara** (2026-10-22: Starknet, nine steps on Voyager's
+Passage, Gravity Bridge, ixo, Sommelier, IOTA, Mina, Starknet twice, Zilliqa, Cosmos Hub, Pharos, Supra, Ika, Vara, Chain4Energy and Avail** (2026-10-22: Starknet, nine steps on Voyager's
 Staking Dashboard (voyager.online) with the **Ready X** extension — Ready's browser wallet, once Argent X; "Ready X" is
 its name in the Chrome Web Store and in Voyager's wallet list, so the guide is "Stake STRK with Ready X" (the team had
 named it "Ready") and the Wallet Set has a Ready X row since that day, its glyph made with `make_glyph.py` from the
@@ -169,6 +169,61 @@ to the guide (it was "Delegate with Vara Staking", to staking.vara.network). Che
 date), and two rows sharing a Step overwrote each other's capture in the downloads. A second run the same day writes
 `…-2.json`, and a repeated Step gets its row id's tail in the file name. The first backup was rebuilt from the first
 read-out: `backups/stake-vara-with-subwallet-guide-2026-11-30-original.json`.
+
+**Chain4Energy (2026-12-01): "Delegate C4E with Keplr", ten steps on C4E's own staking dashboard
+(wallet.c4e.io/staking) with the Keplr extension**, /guides/chain4energy. The user: "add isntrcutions for chainfor enegery
+and avail guides". The team had made the row ("Stake Chain4Energy with Keplr", Soon, Step 10, Time 3, no Lede) with ten
+captures and their own step names; only steps 1 and 4 had a Link, and step 4's was wallet.keplr.app for an extension step.
+
+- **The captures** are the house frames, no CSS: seven of the dashboard at 2800 × 1576, three of Keplr's side panel at
+  720 × 1576.
+- **The dashboard asks you to accept its Terms & Conditions and Privacy Policy** before any wallet connects (step 2);
+  its search by name finds only us ("encap", step 7), and step 7's Watch gives our valoper as a press-to-copy.
+- **The team's delegation, read on-chain** (cosmos.directory's REST): c4e1lz32…xv8pra delegates 10 C4E to us.
+- **Step 10's ring is on our row under Validators**, not on Your delegations, which the step is about: an optional
+  retake, reported.
+- The facts are the chain page's: our 10% commission, rewards every block that wait to be claimed, and 21 days to
+  unstake (the dashboard's own red note says the same).
+
+The row was renamed "Delegate C4E with Keplr", as the other Keplr guides are, and got Time 5, its Lede, description and
+`meta:title` "Chain4Energy staking guide - Encapsulate". It went Live. The page /guides/chain4energy was made in Super
+with its canonical line, the card was made and indexing was requested. The chain page's button, "Delegate with Keplr",
+now opens the guide; it opened our validator on DTEAM's explorer.
+
+**Avail (2026-12-01): "Stake AVAIL with SubWallet", nineteen steps on Avail's staking dashboard (staking.avail.tools)
+with the SubWallet extension**, /guides/avail. The team made a new row, "Stake Avail with Subwallet" (Soon, no Step,
+Time or Lede), with nineteen captures and their own step names; the last row had no Step. Beside it is the old row,
+"Stake AVAIL with SubWallet" (`220e800a…`, the old slides: fourteen SVGs in a database with no step properties), which
+Super's /guides/avail served.
+
+- **The page now serves the new row**: Super's `update_page` re-pointed /guides/avail at `429e800a…80fc`. The old row
+  is still in the database, Soon and named the same; archiving it is the user's call (asked on 2026-12-01).
+- **staking.avail.tools is Avail's own**: avail.tools is Avail's tools domain (faucet.avail.tools in its docs,
+  telemetry.avail.tools and its RPCs in its repos), and staking.avail.tools serves the same build, byte for byte, as
+  staking.availproject.org, the address Avail's docs give. The captures and SubWallet's connect screen show the first,
+  so the Links do; step 1's Watch names both.
+- **The captures:** fifteen of the dashboard at 2800 × 1576, and four of SubWallet's popup at 760 × 1200 (380 × 600;
+  their file names say "(NEAR wallet)", the device). The guide got a 380:600 frame of its own (guide.css,
+  `#page-guides-avail`, v436).
+- **The team's nomination, read on-chain** (`@polkadot/api`, wss://avail-rpc.publicnode.com): 5FvRvz…uB51P nominates
+  Encapsulate alone, 1,000 AVAIL bonded and active, payee Staked (the dashboard's Compound), submitted in era 880.
+- **The dashboard nominates through Favorites**: heart Encapsulate (step 10), then From Favorites (step 14). Step 14's
+  Watch says the other methods pick validators for you. The search takes an address ("Search Address or Identity"), so
+  step 10's Watch is our stash as a press-to-copy. SubWallet's signature request does not name the validator, so step
+  17's Watch is to check the summary first.
+- **Our payouts on 2026-12-01**: 10 of the last 84 eras unclaimed, the oldest era 857 with about 60 days left
+  (history depth 84). Reported to the user.
+
+The facts are the chain page's: the minimum is 1,000 AVAIL, our 20% commission, the nomination counts from the next
+era or the one after (24-hour eras), rewards every era once that era's payout is claimed, and 28 days to unstake, then
+a withdraw. The row got Step 19, Time 10, its Lede, description and `meta:title` "Avail staking guide - Encapsulate"
+(the old row's), and went Live. Its noindex came off (the canonical line alone), the removal of 2026-10-28 was cancelled
+and indexing requested, and the card was made. The chain page's "Delegate with SubWallet" now opens the guide; it opened
+staking.availproject.org/#/nominate. Old values: the new row as the team left it
+`backups/stake-avail-with-subwallet-guide-2026-12-01.json`, the old row `…-2.json`, the read-back `…-3.json`.
+
+Both checked live: built, every step linked (10 and 19), `#step-4` lands, the chain and wallet marks in the head, and
+every Watch out and address pressed at 1440 and 390.
 
 **Ika (2026-11-20): "Stake IKA with Slush", nine steps on Inkwell Finance's Stake page
 (inkwell.finance/stake?mode=self-managed) with the Slush extension**, /guides/ika. The user: "check ika guide" and "add

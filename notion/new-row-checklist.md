@@ -321,7 +321,7 @@ are (block ids):
       slush.app, metamask.io); the surface label is drawn as the link. **Its gallery must show Body,
       Link, Step, Surface and Watch, in that order** (Axelar's); the template's gallery carries that
       once it is set there, so a guide made from it inherits it — without them the page stays raw.
-- [ ] **A chain page that pointed outside the site** (Lido DVT, Vara, Chain4Energy) now points at the
+- [ ] **A chain page that pointed outside the site** (Lido DVT; Vara and Chain4Energy were the others) now points at the
       guide: set the chain's `wallet` in `notion/chain-pages.json` and run
       `python3 scripts/chain_pages.py --buttons "<Name>"`.
 - [ ] **Social card:** `python3 scripts/og_cards.py guides --only <slug>`. Sets `meta:image` and
@@ -334,7 +334,7 @@ are (block ids):
 
 ## Converting a guide — the run (the team adds the captures, I write the words)
 
-Done this way for Axelar, Sui, Espresso, Monad, Terra, Agoric, NEAR, Lumera, Passage, Gravity Bridge, ixo, Sommelier, IOTA, Mina, Starknet (Ready X and Braavos), Zilliqa, Cosmos Hub, Pharos, Supra, Ika and Vara; the
+Done this way for Axelar, Sui, Espresso, Monad, Terra, Agoric, NEAR, Lumera, Passage, Gravity Bridge, ixo, Sommelier, IOTA, Mina, Starknet (Ready X and Braavos), Zilliqa, Cosmos Hub, Pharos, Supra, Ika, Vara, Chain4Energy and Avail; the
 user asked for it written down on 2026-10-08. A guide is converted once its step database holds one capture per
 step; the team names the steps, the words are mine.
 
@@ -380,6 +380,8 @@ step; the team names the steps, the words are mine.
       | the StarKey extension | 11 | Supra — its popup is 360 × 600, captures 720 × 1200, IOTA's 360:600 frame (`#page-guides-supra`); StarKey's review screen does not name the pool, so the form is where to check it |
       | Inkwell Finance's Stake page + Slush | 9 | Ika — the Self-Managed tab; Inkwell calls Ika's own `request_add_stake`, the stake stays in the wallet. Slush's popup came in at 720 × 1200, the 360:600 frame (`#page-guides-ika`); a new stake shows as Activating until the next epoch |
       | the SubWallet extension | 17 | Vara — SubWallet ticks two validators of its own: the guide unticks both before finding Encapsulate (its search matches our address too). Captures 720 × 1576, the house frame. When the team's Step numbers clash, the capture file names' "(N)" give SubWallet's order |
+      | C4E's staking dashboard (wallet.c4e.io/staking) + the Keplr extension | 10 | Chain4Energy — the dashboard's terms box comes before any wallet connects; its search by name finds only us. All captures in the house frames |
+      | Avail's staking dashboard (staking.avail.tools, the same build as staking.availproject.org) + the SubWallet extension | 19 | Avail — nominate through Favorites: heart Encapsulate, then From Favorites (the other methods pick validators for you); the search takes our address. SubWallet's popup came in at 760 × 1200, a 380:600 frame of its own (`#page-guides-avail`) |
 
 - [ ] **The guide's wallet follows the captures**: its Name ("Stake <TOKEN> with <wallet>"), its Wallet Set and the
       chain page's green button (`notion/chain-pages.json` → `chain_pages.py --buttons "<Name>"`) must name the wallet

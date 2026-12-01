@@ -960,7 +960,8 @@
    "lede": "Delegate in two minutes. Your keys never leave your wallet; rewards accrue every block.",
    "wallet": {
     "label": "Delegate with Keplr",
-    "url": "https://explorer.mainnet.dteam.tech/chain4energy/staking/c4evaloper1s0lankh33kprer2l22nank5rvsuh9ksad20r7x"
+    "url": "https://www.notion.so/429e800a513880db9ab6f0f6d97d5070",
+    "guide": "/guides (Chain4Energy)"
    },
    "work": [
     [
@@ -1925,10 +1926,8 @@
    "lede": "Delegate in two minutes. Your keys never leave your wallet; rewards accrue every era, about 24 hours.",
    "wallet": {
     "label": "Delegate with SubWallet",
-    "url": "https://staking.availproject.org/#/nominate",
-    "guide": "/guides (Avail)",
-    "guide_url": "https://www.notion.so/220e800a5138805380ddc663626833a9",
-    "until": "the guide is Soon (its old slides); the wallet's staking page until it is Live, then url = guide_url (2026-10-30)"
+    "url": "https://www.notion.so/429e800a513880fc83dfc6a86079252b",
+    "guide": "/guides (Avail)"
    },
    "work": [
     [

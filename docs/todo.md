@@ -51,18 +51,17 @@ Sidecar — and keeps **Rate updated** as the day the rate was last checked and 
   Networks Supported", /networks's "Networks secured", navbar.js ("27 mainnets", "See all 27"), and
   /services's "Thirty-five chain teams" (35 distinct chains).
 
-## TODO — three chain pages still point outside the site (2026-09-24)
+## TODO — Lido DVT's chain page still points outside the site (2026-09-24)
 
-Every chain page's green button opens **our own guide** for that chain, except the three chains
-that have no guide yet. Until their guides exist the button goes elsewhere:
+Every chain page's green button opens **our own guide** for that chain, except Lido DVT, which has no guide yet. Vara's
+opens its guide since 2026-11-30 and Chain4Energy's since 2026-12-01 (`docs/guides.md`). Until a guide exists the
+button goes elsewhere:
 
 | Chain | Green button now | Goes to |
 |---|---|---|
 | Lido DVT | Stake with Lido | https://stake.lido.fi |
-| Vara | Delegate with Vara Staking | https://staking.vara.network/#/nominate |
-| Chain4Energy | Delegate with Keplr | DTEAM's explorer, our validator's page (Delegate connects Keplr) |
 
-**When a guide for one of them is added** to the Guides Database (with its Networks set relation
+**When its guide is added** to the Guides Database (with its Networks set relation
 pointing at the mainnet row; its path in Super is /guides/&lt;chain&gt;), switch that page over:
 
 1. in `notion/chain-pages.json`, set the chain's `wallet` to `{"label": "Delegate with <the guide's
@@ -204,11 +203,13 @@ were hidden (`docs/seo.md`); **9 Soon guides remain**: althea, avail, avalanche,
 humans-ai, ika, supra. None has its captures yet — `guide_steps.py` finds only the old slide database (no Step property)
 — so each waits for the team's captures, then "Converting a guide — the run" (`notion/new-row-checklist.md`).
 The tenth, **Stake PROS with MetaMask**, was converted and went Live on 2026-11-11 on Faroo's Native Stake page, with the team's captures (`docs/guides.md`, "Pharos").
+Converted since, from the team's captures (`docs/guides.md`): **Supra** (2026-11-18), **Ika** (2026-11-20) and **Avail**
+(2026-12-01). **Six remain:** althea, avalanche, eigen-layer, eigen-layer-steth, gitopia, humans-ai.
 
 - **Their chain pages' green buttons** (the cover's and the dock's) opened the old guide. Five now open the wallet's own
   staking page, as the checklist has it for a guide that is not Live: Althea althea.link/staking, Avail
   staking.availproject.org/#/nominate, Avalanche core.app/stake/, EigenCloud our operator on app.eigenlayer.xyz,
-  Supra starkey.app. `notion/chain-pages.json` keeps each guide's address as `guide_url`; when the guide goes Live,
+  Supra starkey.app (Supra's and Avail's open their guides since they went Live). `notion/chain-pages.json` keeps each guide's address as `guide_url`; when the guide goes Live,
   url = guide_url and `chain_pages.py --buttons "<Name>"`. Old values `backups/chain-buttons-2026-10-30.json`.
 - **Ika, Gitopia and humans.ai still open the old guide**: the staking site each guide uses is down on 2026-10-30 —
   stakereef.com answers a Cloudflare tunnel error (1033); ping.pub's Gitopia and Humans pages list no validators (its

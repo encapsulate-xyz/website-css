@@ -2,7 +2,7 @@
 
 > We run validators on public blockchains, from testnet to mainnet. Stake with us, or book a call if your network is launching.
 
-As Markdown, as it reads on 2026-10-25. The index of the site is https://encapsulate.xyz/llms.txt.
+As Markdown, as it reads on 2026-12-01. The index of the site is https://encapsulate.xyz/llms.txt.
 
 ## Solana in 2025: Transforming Into A Behemoth
 
@@ -1181,57 +1181,16 @@ URL: https://encapsulate.xyz/blog/move-chains
 
 One language, three chains, very different bets. Sui, IOTA and Aptos on Move, explained.
 
-Trends · January 13, 2026 · 6 min
-
-### The Rise of Move: Rebuilding Blockchain Logic
-
-One language, three chains, very different bets. Sui, IOTA and Aptos on Move, explained.
-
-Reading
-
-0%
-
-01
-
-What is Move and Why It Matters?
-
-02
-
-Sui - Object-Centric Design for Real-Time Apps
-
-03
-
-IOTA - MoveVM Built Directly Into Layer-1 Execution
-
-04
-
-Aptos - Developer-Centric Performance
-
-05
-
-Supra - Integrated Infrastructure and Extreme Throughput
-
-06
-
-Movement Labs (M1) - Bringing Move to Ethereum L2
-
-07
-
-Starcoin - Historical Importance, Evolving Relevance
-
-08
-
-What 2026 Means for Move-Based Blockchains?
-
-09
-
-Conclusion
-
-Launching a chain?
-
-We join at testnet and stay.
-
-Book a call
+- What is Move and Why It Matters?
+- Sui - Object-Centric Design for Real-Time Apps
+- IOTA - MoveVM Built Directly Into Layer-1 Execution
+- Aptos - Developer-Centric Performance
+- Supra - Integrated Infrastructure and Extreme Throughput
+- Movement Labs (M1) - Bringing Move to Ethereum L2
+- Starcoin - Historical Importance, Evolving Relevance
+- What 2026 Means for Move-Based Blockchains?
+- Conclusion
+- More Blog Posts
 
 Blockchain technology continues to evolve, and by 2026 one of the most compelling developments in the space is the rise of Move-based blockchains. These are networks built around the Move programming language - a language originally designed for Meta’s Diem project - that now power a range of ecosystems optimized for speed, safety, and modern smart contracts. In this post, we break down what makes Move unique, explore five of the most noteworthy Move chains (Sui, Iota, Aptos, Supra, Movement Labs/M1, and Starcoin), and explain why Move is increasingly relevant for Web3 in 2026.
 
@@ -1341,21 +1300,119 @@ As the infrastructure layer evolves, Encapsulate is supporting networks that red
 
 That’s why we run validators and contribute to the growth of Move-powered ecosystems, including Sui Network, Iota, Supra. We’re excited for what comes next - and we’re here to help Move builders go farther, faster.
 
-Written by
+### More Blog Posts
 
-S Maheswaran · Content & Socials Manager
+Gno.land: Where Communities Control Their Apps
 
-Running a chain we should know about?
+Networks
 
-Tell us what it takes to run it. If it's a fit, you'll hear from us within a week.
+What Broke Coldcard's Bitcoin Security?
 
-Book a call
+Security
 
-All posts
+Can Quantum Computing Crack Bitcoin?
 
-Next
+Pharos Network: Unlocking the RealFi Era
+
+Networks
+
+Espresso: Fast Finality Meets Interoperability
+
+Arc Network: Where Finance Becomes Software
+
+Genlayer Bradbury Testnet: Where AI Learns to Agree
+
+Is Wrapped Bitcoin the Next Terra Luna?
+
+Security
+
+The Rise Of Intent-Centric Blockchains
+
+Trends
+
+Who Builds the Stablecoin Rails?
+
+The Rise of Move: Rebuilding Blockchain Logic
 
 MegaETH: Web3 at Web2 Speed
+
+Networks
+
+Aztec: The Private World Computer Built on Ethereum
+
+Monad: Speed Without Sacrifice
+
+Canton Network: Where Privacy Meets Tokenization to Redefine Institutional Finance
+
+NEAR Protocol 2025 Outlook: What’s Ahead?
+
+Networks
+
+GenLayer: The Court of the Internet for the AI Age
+
+Somnia Network: The Future of On-Chain Everything
+
+Solana in 2025: Transforming Into A Behemoth
+
+What is IBRL and Why Does It Matter?
+
+Networks
+
+Monad: L1 Scaling Fixed Forever?
+
+FogoChain: I Feel the Need, The Need for Speed
+
+Zilliqa 2.0 Launch - What major changes we can expect?
+
+XMTP: The Future of Messaging?
+
+Networks
+
+IOTA Rebased: Unlocking New Possibilities
+
+Symbiotic Finance Deep Dive: The Backbone of a New Secure and Scalable DeFi Ecosystem
+
+Story Protocol: Streamlining IP Rights for Creators.
+
+Unlocking Liquidity: How Berachain's Proof-of-Liquidity is Changing Blockchain Economics
+
+Networks
+
+Aleo Node Setup With Monitoring
+
+Operations
+
+How Aleo executes Decentralized Private Computation
+
+Zero knowledge
+
+Delegating zk-SNARKs Proofs with Privacy for Performance
+
+How decentralized is Aptos Really?
+
+Operations
+
+Aleo Record Model
+
+Zero knowledge
+
+What are Zk Snarks?
+
+Governance Bot Improvements
+
+Operations
+
+ZEXE: How Aleo Achives private computation?
+
+Zero knowledge
+
+Celestia Testnet Log Analysis
+
+Agoric Testnet Technical Analysis
+
+Operations
+
+[View More Blog Posts](https://encapsulate.xyz/blog)
 
 ## What are Zk Snarks ?
 

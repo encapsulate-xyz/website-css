@@ -2,10 +2,15 @@
 
 > We run validators on public blockchains, from testnet to mainnet. Stake with us, or book a call if your network is launching.
 
-As Markdown, as it reads on 2026-11-30. The index of the site is https://encapsulate.xyz/llms.txt.
+As Markdown, as it reads on 2026-12-01. The index of the site is https://encapsulate.xyz/llms.txt.
 
 | Network | Reference | Proposal | Our vote | Proof | Rationale | Recorded |
 | --- | --- | --- | --- | --- | --- | --- |
+| Stargaze | 147 | Funding for Confio, developers of CosmWasm | NO | [View Tx Hash](https://www.mintscan.io/stargaze/txs/796E504C4603ADB4C81C26DB2311D3EDB38C4E44838B27EECB13F467688EC2E4) | The amount request is not right, the correct amount is in #148. | April 1, 2023 |
+| Stargaze | 148 | Funding for Confio, developers of CosmWasm | YES | [View Tx Hash](https://www.mintscan.io/stargaze/txs/9E23ADF9D68B007167E80DB2ECEBAADDAB11536CC944AEFA2527EB2D88731CFC) | A reasonable ask for work the chain benefits from, at a size the pool can carry. | April 1, 2023 |
+| Umee | 68 | Token Registry Proposal: Add Support for AKT,LUNA,JUNO,AXL-USDT | YES | [View Tx Hash](https://www.mintscan.io/umee/txs/593BC18487BC40C05CB5C14B5903AE5B57058E53CCC68774F2FE923E5D1D0495) | Routine contract housekeeping that keeps existing integrations running. No change to protocol risk. | March 31, 2023 |
+| Umee | 67 | Gravity Bridge Shutdown Plan | YES | [View Tx Hash](https://www.mintscan.io/umee/txs/6BE0F86DD63BBCC6D31744FC5012EB5D573AAEED7741030566D20E27D50B023E) | In favour of migrating to Axelar for the bridge as outline here: https://umee.cc/blog/bridgemigration/. | March 31, 2023 |
+| Stargaze | 146 | Make Stargaze the Sponsor of Game of NFTs Phase 2 Hackathon | YES | [View Tx Hash](https://www.mintscan.io/stargaze/txs/A3CBFC11DBC2CB58E2C27B9A5D0596F4AD302B49AD0D3C55A2EC66F95A24F31B) | In favour of making Stargaze the Sponsor of Game of NFTs Phase 2 Hackathon and I think the amount requested is justified too. | March 29, 2023 |
 | Osmosis | 475 | Upload Autonomy Network Limits/Stops Wrapper Contract | ABSTAIN | [View Tx Hash](https://www.mintscan.io/osmosis/txs/0B50D9D4C74E5C0FC391BB0134022391651773A5CF28A07446A019D556BF0BE2) | The community's call to make. We abstain rather than let our stake decide it. | March 29, 2023 |
 | Osmosis | 474 | Upload Autonomy Network Registry Stake Contract V2 | ABSTAIN | [View Tx Hash](https://www.mintscan.io/osmosis/txs/0FD14A4ACB074F2201B99A0983594DFA1CA4A4990B1F9C5883C7EA0478021F21) | Not enough in the proposal to judge it either way, so we abstain rather than guess. | March 29, 2023 |
 | Umee | 66 | Raise the stATOM supply cap to 300K stATOM | YES | [View Tx Hash](https://www.mintscan.io/umee/txs/9FBF28E42B9D1DE1540CD10C01200D95C01B5C015D2A26D9962AA47110F7492C) | We read it in full and see nothing that works against the chain or its delegators. | March 29, 2023 |
