@@ -197,7 +197,9 @@ Time or Lede), with nineteen captures and their own step names; the last row had
 Super's /guides/avail served.
 
 - **The page now serves the new row**: Super's `update_page` re-pointed /guides/avail at `429e800a…80fc`. The old row
-  is still in the database, Soon and named the same; archiving it is the user's call (asked on 2026-12-01).
+  (Soon, named the same, no Super page) was archived on 2026-12-02 (the user: "yeah remove the old one"), with its
+  slides inside it; /guides was refreshed and shows the one card. It can be restored from Notion's trash; its values
+  are in `…-2.json` below.
 - **staking.avail.tools is Avail's own**: avail.tools is Avail's tools domain (faucet.avail.tools in its docs,
   telemetry.avail.tools and its RPCs in its repos), and staking.avail.tools serves the same build, byte for byte, as
   staking.availproject.org, the address Avail's docs give. The captures and SubWallet's connect screen show the first,
