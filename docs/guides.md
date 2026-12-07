@@ -20,7 +20,7 @@ close #done (anchors.js, 2026-10-23 — `docs/paths-and-404.md`, "Section names"
 | The crumb, "Watch out", "{N} screens", the close band, the Discord line | the **"Guide page copy" toggle on /guides**, `key · value` lines — one place for 33 guides. `{n}` is the step count, `{N}` the same spelled ("Eight screens"), `{next}` and `{chain}` the next guide |
 
 **Converted guides so far: Axelar, Sui (ten steps, SuiVision + Slush), Espresso, Monad (below), Terra, Agoric, NEAR, Lumera,
-Passage, Gravity Bridge, ixo, Sommelier, IOTA, Mina, Starknet twice, Zilliqa, Cosmos Hub, Pharos, Supra, Ika, Vara, Chain4Energy and Avail** (2026-10-22: Starknet, nine steps on Voyager's
+Passage, Gravity Bridge, ixo, Sommelier, IOTA, Mina, Starknet twice, Zilliqa, Cosmos Hub, Pharos, Supra, Ika, Vara (SubWallet and Polkadot.js), Chain4Energy and Avail** (2026-10-22: Starknet, nine steps on Voyager's
 Staking Dashboard (voyager.online) with the **Ready X** extension — Ready's browser wallet, once Argent X; "Ready X" is
 its name in the Chrome Web Store and in Voyager's wallet list, so the guide is "Stake STRK with Ready X" (the team had
 named it "Ready") and the Wallet Set has a Ready X row since that day, its glyph made with `make_glyph.py` from the
@@ -135,7 +135,7 @@ everything passes: built, eleven steps linked, every Watch out and the address p
 `backups/stake-supra-with-starkey-guide-2026-11-18.json`.
 
 **Vara (2026-11-30): "Stake VARA with SubWallet", seventeen steps in the SubWallet extension** (subwallet.app),
-/guides/vara. The user: "add instrctuins for vara guides". The team made the row on 2026-11-27 ("Stake Vara with
+/guides/vara (/guides/vara-subwallet since 2026-12-07, below). The user: "add instrctuins for vara guides". The team made the row on 2026-11-27 ("Stake Vara with
 Subwallet", Soon, no Step, Time or Lede) with seventeen captures and their own step names. The numbers were tangled:
 two rows had no Step, and 06 to 09 each came twice. **The capture file names carry SubWallet's own numbering**
 ("(guide-extension) (N).png", 0 to 20, with gaps), and that order is the flow, so the steps follow it. All seventeen
@@ -164,6 +164,38 @@ a withdraw. The row was renamed "Stake VARA with SubWallet" and got Step 17, Tim
 its canonical line, the card was made, and indexing was requested. The chain page's button is now "Delegate with SubWallet"
 to the guide (it was "Delegate with Vara Staking", to staking.vara.network). Checked live: built, seventeen steps linked,
 `#step-4` lands, the head shows Vara and SubWallet, every Watch out and the address pressed at 1440 and 390.
+
+**Vara's second guide (2026-12-07): "Stake VARA with Polkadot.js", seventeen steps on Vara's staking dashboard
+(staking.vara.network) with the Polkadot.js extension**, /guides/vara-polkadot-js. The user: "add isntructions for vara
+second guide". The team made the row ("Stake Vara with PolkadotJS", Soon, Step 17, Time 4, no Lede) with seventeen
+captures and their own step names, and a new Wallet Set row, "PolkadotJS", with no glyph.
+
+- **The dashboard is Avail's** (the same staking dashboard, Vara's build), so the words are Avail's, with Vara's facts:
+  Browse Validators from Nominate instead of the menu, heart Encapsulate, then From Favorites. Its search takes our
+  address as well as the name (checked on the live dashboard: about 30 validators over two pages, then Encapsulate alone
+  for either), so step 7's Watch is our stash as a press-to-copy.
+- **Polkadot JS is listed under Developer Tools**, at the bottom of the Connect window, open by default (checked live).
+  Polkadot.js has no unlock step: it asks for the account's password only to sign (step 16).
+- **The wallet is "Polkadot.js"**: the Wallet Set row was renamed from the team's "PolkadotJS" (the extension calls itself
+  polkadot{.js}, the dashboard Polkadot JS) and got its glyph, made with `make_glyph.py`, badge mode, from the
+  extension's own `packages/extension/public/images/pjs.svg` (polkadot-js/extension): the white mark of the orange disc,
+  6.3%. Surface "In the Polkadot.js extension", linked to https://polkadot.js.org/extension/, the address the dashboard
+  gives.
+- **The captures:** fifteen of the dashboard at 2800 × 1576 and two of the extension's popup at 720 × 1576, the house
+  frames, no CSS. Step 13's ("Encapsulate_Continue_1400x788.png") is 1400 × 788: the right shape at half the size, so it
+  fills the frame a little soft; an optional retake.
+- **The team's nomination, read on-chain** (`@polkadot/api`, wss://rpc.vara.network): kGhoC9…G7LUNC nominates Encapsulate
+  alone, 50 VARA bonded and active, payee Staked, submitted in era 2486.
+- **Two paths, as Starknet's**: the SubWallet page moved to /guides/vara-subwallet (Super's `update_page` path, with its
+  redirect; its canonical head rewritten), the new one is /guides/vara-polkadot-js, and **/guides/vara 308s to SubWallet**.
+  Each has its own `meta:title`, "Vara staking guide with <wallet> - Encapsulate". The chain page's button stays
+  "Delegate with SubWallet". /guides#vara offers both wallets, and each guide's "Next" skips the other.
+
+The row got Name "Stake VARA with Polkadot.js", Step 17, Time 8, its Lede and description, and went Live; the page was
+made in Super with its canonical line, the card was made, and indexing was requested for both new paths. Checked live:
+built, seventeen steps linked, `#step-4` lands, the head shows Vara and Polkadot.js, every Watch out and the address
+pressed at 1440 and 390. Old values `backups/stake-vara-with-polkadotjs-guide-2026-12-07.json`, the read-back
+`backups/stake-vara-with-polkadot-js-guide-2026-12-07.json`.
 
 **`guide_steps.py` keeps every backup now.** Its read-back after writing overwrote the morning's backup (same slug, same
 date), and two rows sharing a Step overwrote each other's capture in the downloads. A second run the same day writes

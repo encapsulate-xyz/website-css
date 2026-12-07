@@ -2,10 +2,11 @@
 
 > We run validators on public blockchains, from testnet to mainnet. Stake with us, or book a call if your network is launching.
 
-As Markdown, as it reads on 2026-12-01. The index of the site is https://encapsulate.xyz/llms.txt.
+As Markdown, as it reads on 2026-12-07. The index of the site is https://encapsulate.xyz/llms.txt.
 
 | Network | Reference | Proposal | Our vote | Proof | Rationale | Recorded |
 | --- | --- | --- | --- | --- | --- | --- |
+| Stargaze | 149 | Upload Cosmos Coin Flip game smart contract | YES | [View Tx Hash](https://www.mintscan.io/stargaze/txs/FDFEA87493AACAB2A19F011DFD669D380985A623F779EF8B7B3C31741B3787AD) | The code and the addresses were published with the proposal, and the change is contained. Yes. | April 2, 2023 |
 | Stargaze | 147 | Funding for Confio, developers of CosmWasm | NO | [View Tx Hash](https://www.mintscan.io/stargaze/txs/796E504C4603ADB4C81C26DB2311D3EDB38C4E44838B27EECB13F467688EC2E4) | The amount request is not right, the correct amount is in #148. | April 1, 2023 |
 | Stargaze | 148 | Funding for Confio, developers of CosmWasm | YES | [View Tx Hash](https://www.mintscan.io/stargaze/txs/9E23ADF9D68B007167E80DB2ECEBAADDAB11536CC944AEFA2527EB2D88731CFC) | A reasonable ask for work the chain benefits from, at a size the pool can carry. | April 1, 2023 |
 | Umee | 68 | Token Registry Proposal: Add Support for AKT,LUNA,JUNO,AXL-USDT | YES | [View Tx Hash](https://www.mintscan.io/umee/txs/593BC18487BC40C05CB5C14B5903AE5B57058E53CCC68774F2FE923E5D1D0495) | Routine contract housekeeping that keeps existing integrations running. No change to protocol risk. | March 31, 2023 |

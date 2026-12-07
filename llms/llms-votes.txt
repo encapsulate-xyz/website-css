@@ -2,7 +2,7 @@
 
 > We run validators on public blockchains, from testnet to mainnet. Stake with us, or book a call if your network is launching.
 
-As Markdown, as it reads on 2026-12-01. The index of the site is https://encapsulate.xyz/llms.txt.
+As Markdown, as it reads on 2026-12-07. The index of the site is https://encapsulate.xyz/llms.txt.
 
 ## Governance Record
 
@@ -10,6 +10,7 @@ URL: https://encapsulate.xyz/governance/votes
 
 | Network | Reference | Proposal | Our vote | Proof | Rationale | Recorded |
 | --- | --- | --- | --- | --- | --- | --- |
+| Cosmos Hub | 1062 | Gaia v29.2.0 upgrade | YES | [View Tx Hash](https://www.mintscan.io/cosmos/tx/5E270A09E7F5674ECF86DB3B5A06EF05A8EF898DDA540D624C73F6F990AE9080) | Standard release upgrade with a set height. Nothing here shifts risk onto delegators. | November 30, 2026 |
 | Axelar | 513 | Axelar v1.6.2 Upgrade Proposal | YES | [View Tx Hash](https://www.mintscan.io/axelar/tx/BE8788BEB643E6E04FAF7C877EF3A5B8AB7E0CDAD794F71D0132208F5629F481) | Routine software upgrade. Coordinating on one version at one height is the whole job, so this is a yes. | November 26, 2026 |
 | Terra | 4858 | Suspend Terra Alliance Rewards | ABSTAIN | [View Tx Hash](https://www.mintscan.io/terra/tx/9F23E66EB98F12C5935A7ADA0AE10E29D0D5BA2B86B169DA45534FD0ACFFA36E) | We abstain where the outcome turns on preference rather than on the chain's safety. | November 26, 2026 |
 | Terra | 4859 | Authorize PFC to upload CosmWasm code for bLUNA maintenance | YES | [View Tx Hash](https://www.mintscan.io/terra/tx/8D8CD8C79506C2C29943FE1C5A1DF67AFEE925816F5197E6E0015F28379D532E) | The code and the addresses were published with the proposal, and the change is contained. Yes. | November 25, 2026 |
@@ -773,4 +774,3 @@ URL: https://encapsulate.xyz/governance/votes
 | Stargaze | 151 | Launchpad V1 sg721 Updatable Contract | YES | [View Tx Hash](https://www.mintscan.io/stargaze/txs/A3A9AD1AD0FC4A349B82A4690D2413AF75F3D26131BEDD7258C9A9016A94D11D) | In favour of uploading the code for launchpad v1 sg721 updatable with the following updates: - Ability to update token metadata - Ability to decrease royalties. | April 4, 2023 |
 | Stargaze | 150 | Funding Request for Open Edition Minter Development | YES | [View Tx Hash](https://www.mintscan.io/stargaze/txs/0E98E5248AB1AF306A6C10F4238A6645F50EE9339B8B6E6B550A5E16AADE6894) | Open Edition Minter Contract will be a nice feature to have on stargaze and we support its development, also the amount request is justified in our opinion. | April 4, 2023 |
 | Osmosis | 476 | Regular Incentive adjustment for 2023-04-03 | YES | [View Tx Hash](https://www.mintscan.io/osmosis/txs/DBCF9B993440AC59DA7F3CD7FCD3B7A4BE80B7E374377F571020B589CB59F770) | We back the spend: the deliverables are named and the figure is in line with what similar work has cost. | April 4, 2023 |
-| Stargaze | 149 | Upload Cosmos Coin Flip game smart contract | YES | [View Tx Hash](https://www.mintscan.io/stargaze/txs/FDFEA87493AACAB2A19F011DFD669D380985A623F779EF8B7B3C31741B3787AD) | The code and the addresses were published with the proposal, and the change is contained. Yes. | April 2, 2023 |

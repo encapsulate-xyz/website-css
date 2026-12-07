@@ -2,7 +2,7 @@
 
 > We run validators on public blockchains, from testnet to mainnet. Stake with us, or book a call if your network is launching.
 
-As Markdown, as it reads on 2026-12-01. The index of the site is https://encapsulate.xyz/llms.txt.
+As Markdown, as it reads on 2026-12-07. The index of the site is https://encapsulate.xyz/llms.txt.
 
 ## Encapsulate - Validators for networks we believe in
 
@@ -20,7 +20,7 @@ Validator infrastructure for new chains, from the first testnet through mainnet.
 
 01 / 04 · Staked
 
-#### $53,630,291
+#### $48,874,863
 
 Under management by
 
@@ -38,7 +38,7 @@ Mainnet validator, in the active set.
 
 02 / 04 · Delegators
 
-#### 14,288
+#### 14,281
 
 delegators
 
@@ -186,16 +186,16 @@ Read, weigh, listen, step back: the same four questions before every vote. The s
 
 The record, by outcome
 
-1,939 votes: 1,267 Yes, 78 No, 478 No with veto, 116 Abstain
+1,945 votes: 1,272 Yes, 78 No, 478 No with veto, 117 Abstain
 
 | Proposal | Our vote | Recorded |  |  |
 | --- | --- | --- | --- | --- |
-| Gaia v29.2.0 upgrade Cosmos Hub · 1062 | YES | Nov 30, 2026 | [View Tx Hash](https://www.mintscan.io/cosmos/tx/5E270A09E7F5674ECF86DB3B5A06EF05A8EF898DDA540D624C73F6F990AE9080) | Standard release upgrade with a set height. Nothing here shifts risk onto delegators. |
-| Axelar v1.6.2 Upgrade Proposal Axelar · 513 | YES | Nov 26, 2026 | [View Tx Hash](https://www.mintscan.io/axelar/tx/BE8788BEB643E6E04FAF7C877EF3A5B8AB7E0CDAD794F71D0132208F5629F481) | Routine software upgrade. Coordinating on one version at one height is the whole job, so this is a yes. |
-| Suspend Terra Alliance Rewards Terra · 4858 | ABSTAIN | Nov 26, 2026 | [View Tx Hash](https://www.mintscan.io/terra/tx/9F23E66EB98F12C5935A7ADA0AE10E29D0D5BA2B86B169DA45534FD0ACFFA36E) | We abstain where the outcome turns on preference rather than on the chain's safety. |
-| Authorize PFC to upload CosmWasm code for bLUNA maintenance Terra · 4859 | YES | Nov 25, 2026 | [View Tx Hash](https://www.mintscan.io/terra/tx/8D8CD8C79506C2C29943FE1C5A1DF67AFEE925816F5197E6E0015F28379D532E) | The code and the addresses were published with the proposal, and the change is contained. Yes. |
-| Removal of 0xPhilipp and a controlled transition Terra · 4856 | ABSTAIN | Nov 20, 2026 | [View Tx Hash](https://www.mintscan.io/terra/tx/BB444F5ED40E7026A199700AA1B6A2800D1B35D18A187CA938029A8BA0833CA2) | Not enough in the proposal to judge it either way, so we abstain rather than guess. |
-| Community governance and independent Foundation accountability Terra · 4857 | YES | Nov 20, 2026 | [View Tx Hash](https://www.mintscan.io/terra/tx/31497C8AC212FCE52654F85B476A0339A63F4895FD538B947FF85CC2A8BFB3D8) | It fits the project's direction and carries no cost we can find for delegators. |
+| Update the blocks_per_year Parameter (Tokenomics proposal 1 of 4) Cosmos Hub · 1063 | YES | Dec 4, 2026 | [View Tx Hash](https://www.mintscan.io/cosmos/tx/20B5D77D7FA2B72F7E0869E610ABD0772AB66E003953E0F3A5B2038B0CF100BA) | The change is small and reversible, and we see no cost to delegators in it. |
+| Discontinuing 23 chain integrations Axelar · 514 | YES | Dec 4, 2026 | [View Tx Hash](https://www.mintscan.io/axelar/tx/4497CE1EECF467F25C26A2543AB9EB098573D78E56E132E1294219CF54E0FD61) | The case is made in the proposal itself and the risk is contained. Yes. |
+| Protocol upgrade to version 41 IOTA · 41 | YES | Dec 2, 2026 | [View Release](https://github.com/iotaledger/iota/releases/tag/v1.37.0) | The version switches only when two thirds of the stake runs a release that supports it; ours did before the switch. |
+| Protocol upgrade to version 143 Sui · 143 | YES | Dec 2, 2026 | [View Release](https://github.com/MystenLabs/sui/releases/tag/mainnet-v1.85.2) | The version switches only when two thirds of the stake runs a release that supports it; ours did before the switch. |
+| Raise Governance Deposits: 100,000 LUNA Expedited, 50,000 LUNA Regular Terra · 4860 | ABSTAIN | Dec 2, 2026 | [View Tx Hash](https://www.mintscan.io/terra/tx/AEBC51F0787DA1B1C1BAEA9F041DDD2DC45711F9B4C4475CF2274F5DDADD8866) | The community's call to make. We abstain rather than let our stake decide it. |
+| Raise the expedited governance deposit to 50,000 LUNA Terra · 4861 | YES | Dec 2, 2026 | [View Tx Hash](https://www.mintscan.io/terra/tx/ADC2FB8DFC44524543D053423447DD816083A1BD62AE8193DDAC1760DA5924EA) | A measured parameter change that stays inside the range the chain already runs, and a later vote can undo it. |
 
 [View voting history](https://encapsulate.xyz/governance)
 
@@ -825,11 +825,11 @@ Published as cast
 
 Scroll ↓
 
-Suspend Terra Alliance Rewards“We abstain where the outcome turns on preference rather than on the chain's safety.”
+Discontinuing 23 chain integrations“The case is made in the proposal itself and the risk is contained. Yes.”
 
 The record
 
-1,938
+1,945
 
 Six years of votes.
 
@@ -849,18 +849,18 @@ The record · newest first
 
 | Proposal | Our vote | Recorded |  |  |
 | --- | --- | --- | --- | --- |
+| Update the blocks_per_year Parameter (Tokenomics proposal 1 of 4) Cosmos Hub · 1063 | YES | [View Tx Hash](https://www.mintscan.io/cosmos/tx/20B5D77D7FA2B72F7E0869E610ABD0772AB66E003953E0F3A5B2038B0CF100BA) | The change is small and reversible, and we see no cost to delegators in it. | Dec 4, 2026 |
+| Discontinuing 23 chain integrations Axelar · 514 | YES | [View Tx Hash](https://www.mintscan.io/axelar/tx/4497CE1EECF467F25C26A2543AB9EB098573D78E56E132E1294219CF54E0FD61) | The case is made in the proposal itself and the risk is contained. Yes. | Dec 4, 2026 |
+| Protocol upgrade to version 41 IOTA · 41 | YES | [View Release](https://github.com/iotaledger/iota/releases/tag/v1.37.0) | The version switches only when two thirds of the stake runs a release that supports it; ours did before the switch. | Dec 2, 2026 |
+| Protocol upgrade to version 143 Sui · 143 | YES | [View Release](https://github.com/MystenLabs/sui/releases/tag/mainnet-v1.85.2) | The version switches only when two thirds of the stake runs a release that supports it; ours did before the switch. | Dec 2, 2026 |
+| Raise Governance Deposits: 100,000 LUNA Expedited, 50,000 LUNA Regular Terra · 4860 | ABSTAIN | [View Tx Hash](https://www.mintscan.io/terra/tx/AEBC51F0787DA1B1C1BAEA9F041DDD2DC45711F9B4C4475CF2274F5DDADD8866) | The community's call to make. We abstain rather than let our stake decide it. | Dec 2, 2026 |
+| Raise the expedited governance deposit to 50,000 LUNA Terra · 4861 | YES | [View Tx Hash](https://www.mintscan.io/terra/tx/ADC2FB8DFC44524543D053423447DD816083A1BD62AE8193DDAC1760DA5924EA) | A measured parameter change that stays inside the range the chain already runs, and a later vote can undo it. | Dec 2, 2026 |
+| Gaia v29.2.0 upgrade Cosmos Hub · 1062 | YES | [View Tx Hash](https://www.mintscan.io/cosmos/tx/5E270A09E7F5674ECF86DB3B5A06EF05A8EF898DDA540D624C73F6F990AE9080) | Standard release upgrade with a set height. Nothing here shifts risk onto delegators. | Nov 30, 2026 |
 | Axelar v1.6.2 Upgrade Proposal Axelar · 513 | YES | [View Tx Hash](https://www.mintscan.io/axelar/tx/BE8788BEB643E6E04FAF7C877EF3A5B8AB7E0CDAD794F71D0132208F5629F481) | Routine software upgrade. Coordinating on one version at one height is the whole job, so this is a yes. | Nov 26, 2026 |
 | Suspend Terra Alliance Rewards Terra · 4858 | ABSTAIN | [View Tx Hash](https://www.mintscan.io/terra/tx/9F23E66EB98F12C5935A7ADA0AE10E29D0D5BA2B86B169DA45534FD0ACFFA36E) | We abstain where the outcome turns on preference rather than on the chain's safety. | Nov 26, 2026 |
 | Authorize PFC to upload CosmWasm code for bLUNA maintenance Terra · 4859 | YES | [View Tx Hash](https://www.mintscan.io/terra/tx/8D8CD8C79506C2C29943FE1C5A1DF67AFEE925816F5197E6E0015F28379D532E) | The code and the addresses were published with the proposal, and the change is contained. Yes. | Nov 25, 2026 |
-| Removal of 0xPhilipp and a controlled transition Terra · 4856 | ABSTAIN | [View Tx Hash](https://www.mintscan.io/terra/tx/BB444F5ED40E7026A199700AA1B6A2800D1B35D18A187CA938029A8BA0833CA2) | Not enough in the proposal to judge it either way, so we abstain rather than guess. | Nov 20, 2026 |
-| Community governance and independent Foundation accountability Terra · 4857 | YES | [View Tx Hash](https://www.mintscan.io/terra/tx/31497C8AC212FCE52654F85B476A0339A63F4895FD538B947FF85CC2A8BFB3D8) | It fits the project's direction and carries no cost we can find for delegators. | Nov 20, 2026 |
-| Protocol upgrade to version 40 IOTA · 40 | YES | [View Release](https://github.com/iotaledger/iota/releases/tag/v1.36.2) | The version switches only when two thirds of the stake runs a release that supports it; ours did before the switch. | Nov 18, 2026 |
-| Software Upgrade to v1.23.0 — Aurora Australis Lumera · 15 | YES | [View Tx Hash](https://ping.pub/lumera/tx/3D6C08A21DC25F6DF303FDB4EAB2E28827C8E16CDDBD15CDAE8B17E4074B98CB) | Routine software upgrade. Coordinating on one version at one height is the whole job, so this is a yes. | Nov 17, 2026 |
-| Gaia v29.1.0 upgrade Cosmos Hub · 1061 | YES | [View Tx Hash](https://www.mintscan.io/cosmos/tx/118CEDB13A3A62A81634DA655B27D90093993E85EAB219E86A201A84CAC3752F) | A scheduled upgrade on a published release. We support it so the validator set moves together and the chain stays live. | Nov 10, 2026 |
-| Passage v4.1.0 Mainnet Software Upgrade Passage · 25 | YES | [View Tx Hash](https://ping.pub/passage/tx/48C63EBA52DE83DCA1553D07FD271375AB5DADB30A6B64A640DF7780EA74291B) | A scheduled upgrade on a published release. We support it so the validator set moves together and the chain stays live. | Nov 9, 2026 |
-| Upgrade consensus gateways to v6.5.0 Axelar · 512 | YES | [View Tx Hash](https://www.mintscan.io/axelar/tx/FEC5FDD9D626B4EA93F9142A923BF844BB1D5CC78EC7A48A17A9A343FC6C683C) | Standard release upgrade with a set height. Nothing here shifts risk onto delegators. | Nov 9, 2026 |
 
-10 of 1,938 shown
+10 of 1,945 shown
 
 ## Investments
 
@@ -1068,15 +1068,15 @@ Avalanche
 
 Lido DVT
 
-2.3%
+2.8%
 
 Monad
 
-7.9%
+7.1%
 
 NEAR
 
-4.7%
+4.6%
 
 Sui
 
@@ -1088,11 +1088,11 @@ Axelar
 
 Cosmos Hub
 
-17.6%
+16.7%
 
 EigenCloud
 
-6.8%
+8.2%
 
 IOTA
 
@@ -1102,11 +1102,11 @@ Mina
 
 Starknet
 
-7.0%
+6.9%
 
 Terra
 
-34.2%
+33.2%
 
 Zilliqa
 
@@ -1114,11 +1114,9 @@ Zilliqa
 
 Avail
 
-9.2%
-
 Espresso
 
-3.8%
+3.1%
 
 Ika
 
@@ -1138,7 +1136,7 @@ Vara
 
 Agoric
 
-6.7%
+6.9%
 
 Althea
 
@@ -1150,11 +1148,11 @@ Gitopia
 
 Gravity Bridge
 
-16.5%
+16.0%
 
 humans.ai
 
-44.3%
+46.4%
 
 ixo
 
@@ -1162,11 +1160,11 @@ ixo
 
 Lumera
 
-47.9%
+48.4%
 
 Passage
 
-6.3%
+6.5%
 
 Sommelier
 
@@ -1174,7 +1172,7 @@ Sommelier
 
 Chain4Energy
 
-5.9%
+6.3%
 
 4.2–5.0%
 
@@ -1268,7 +1266,7 @@ Spicenet
 
 URL: https://encapsulate.xyz/networks/agoric
 
-Stake BLD with Encapsulate on Agoric: 10% commission, 6.7% a year after commission, 21 days unbonding. Non-custodial.
+Stake BLD with Encapsulate on Agoric: 10% commission, 6.9% a year after commission, 21 days unbonding. Non-custodial.
 
 ### Agoric
 
@@ -1284,15 +1282,15 @@ The terms
 
 Reward rate
 
-6.7%
+6.9%
 
 Set by the chain, not by us
 
 Of every 100 BLD staked
 
-6.7 earned in a year
+6.9 earned in a year
 
-After our commission · as of 29 Nov 2026
+After our commission · as of 4 Dec 2026
 
 Commission
 
@@ -1312,9 +1310,9 @@ Unbonding
 
 How long to withdraw
 
-Withdraw today · 1 Dec
+Withdraw today · 7 Dec
 
-In your wallet · 22 Dec
+In your wallet · 28 Dec
 
 Live dates
 
@@ -1346,23 +1344,23 @@ Horizon
 
 Not compounded — Agoric pays rewards to a claimable balance. After our 10% commission. An estimate at today’s rate, which the chain can change.
 
-1,067
+1,069
 
 Year 1
 
-1,134
+1,138
 
 Year 2
 
-1,201
+1,207
 
 Year 3
 
-1,268
+1,276
 
 Year 4
 
-1,335
+1,345
 
 Year 5
 
@@ -1480,7 +1478,7 @@ Of every 100 ALTHEA staked
 
 23.4 earned in a year
 
-After our commission · as of 29 Nov 2026
+After our commission · as of 5 Dec 2026
 
 Commission
 
@@ -1500,9 +1498,9 @@ Unbonding
 
 How long to withdraw
 
-Withdraw today · 1 Dec
+Withdraw today · 7 Dec
 
-In your wallet · 22 Dec
+In your wallet · 28 Dec
 
 Live dates
 
@@ -1668,7 +1666,7 @@ Of every 100 AVAIL staked
 
 9.2 earned in a year
 
-After our commission · as of 30 Nov 2026
+After our commission · as of 2 Dec 2026
 
 Commission
 
@@ -1688,9 +1686,9 @@ Unbonding
 
 How long to withdraw
 
-Withdraw today · 1 Dec
+Withdraw today · 7 Dec
 
-In your wallet · 29 Dec
+In your wallet · 4 Jan
 
 Live dates
 
@@ -1854,7 +1852,7 @@ Of every 100 AVAX staked
 
 4.2 earned in a year
 
-After our commission · as of 29 Nov 2026
+After our commission · as of 3 Dec 2026
 
 Commission
 
@@ -1874,9 +1872,9 @@ Staking period
 
 Locked for the period you choose
 
-Withdraw today · 1 Dec
+Withdraw today · 7 Dec
 
-The shortest period ends · 15 Dec
+The shortest period ends · 21 Dec
 
 Live dates · the shortest period, 2 weeks
 
@@ -1888,7 +1886,7 @@ Since we joined
 
 Launch
 
-39 months
+40 months
 
 Today
 
@@ -2016,7 +2014,7 @@ Vara
 
 URL: https://encapsulate.xyz/networks/axelar
 
-Stake AXL with Encapsulate on Axelar: 10% commission, 14.0% a year after commission, 7 days unbonding. Non-custodial.
+Stake AXL with Encapsulate on Axelar: 10% commission, 13.5% a year after commission, 7 days unbonding. Non-custodial.
 
 ### Axelar
 
@@ -2032,15 +2030,15 @@ The terms
 
 Reward rate
 
-14.0%
+13.5%
 
 Set by the chain, not by us
 
 Of every 100 AXL staked
 
-14 earned in a year
+13.5 earned in a year
 
-After our commission · as of 29 Nov 2026
+After our commission · as of 5 Dec 2026
 
 Commission
 
@@ -2060,9 +2058,9 @@ Unbonding
 
 How long to withdraw
 
-Withdraw today · 1 Dec
+Withdraw today · 7 Dec
 
-In your wallet · 8 Dec
+In your wallet · 14 Dec
 
 Live dates
 
@@ -2094,23 +2092,23 @@ Horizon
 
 Not compounded — Axelar pays rewards to a claimable balance. After our 10% commission. An estimate at today’s rate, which the chain can change.
 
-1,140
+1,135
 
 Year 1
 
-1,280
+1,270
 
 Year 2
 
-1,420
+1,405
 
 Year 3
 
-1,560
+1,540
 
 Year 4
 
-1,700
+1,675
 
 Year 5
 
@@ -2202,7 +2200,7 @@ Vara
 
 URL: https://encapsulate.xyz/networks/chain4energy
 
-Stake C4E with Encapsulate on Chain4Energy: 10% commission, 5.9% a year after commission, 21 days unbonding. Non-custodial.
+Stake C4E with Encapsulate on Chain4Energy: 10% commission, 6.3% a year after commission, 21 days unbonding. Non-custodial.
 
 ### Chain4Energy
 
@@ -2218,15 +2216,15 @@ The terms
 
 Reward rate
 
-5.9%
+6.3%
 
 Set by the chain, not by us
 
 Of every 100 C4E staked
 
-5.9 earned in a year
+6.3 earned in a year
 
-After our commission · as of 30 Nov 2026
+After our commission · as of 6 Dec 2026
 
 Commission
 
@@ -2246,9 +2244,9 @@ Unbonding
 
 How long to withdraw
 
-Withdraw today · 1 Dec
+Withdraw today · 7 Dec
 
-In your wallet · 22 Dec
+In your wallet · 28 Dec
 
 Live dates
 
@@ -2260,7 +2258,7 @@ Since we joined
 
 Launch
 
-47 months
+48 months
 
 Today
 
@@ -2280,23 +2278,23 @@ Horizon
 
 Not compounded — Chain4Energy pays rewards to a claimable balance. After our 10% commission. An estimate at today’s rate, which the chain can change.
 
-1,059
+1,063
 
 Year 1
 
-1,118
+1,126
 
 Year 2
 
-1,177
+1,189
 
 Year 3
 
-1,236
+1,252
 
 Year 4
 
-1,295
+1,315
 
 Year 5
 
@@ -2390,7 +2388,7 @@ Vara
 
 URL: https://encapsulate.xyz/networks/cosmos-hub
 
-Stake ATOM with Encapsulate on Cosmos Hub: 10% commission, 17.6% a year after commission, 21 days unbonding. Non-custodial.
+Stake ATOM with Encapsulate on Cosmos Hub: 10% commission, 16.7% a year after commission, 21 days unbonding. Non-custodial.
 
 ### Cosmos Hub
 
@@ -2406,15 +2404,15 @@ The terms
 
 Reward rate
 
-17.6%
+16.7%
 
 Set by the chain, not by us
 
 Of every 100 ATOM staked
 
-17.6 earned in a year
+16.7 earned in a year
 
-After our commission · as of 30 Nov 2026
+After our commission · as of 6 Dec 2026
 
 Commission
 
@@ -2434,9 +2432,9 @@ Unbonding
 
 How long to withdraw
 
-Withdraw today · 1 Dec
+Withdraw today · 7 Dec
 
-In your wallet · 22 Dec
+In your wallet · 28 Dec
 
 Live dates
 
@@ -2448,7 +2446,7 @@ Since we joined
 
 Launch
 
-1 months
+2 months
 
 Today
 
@@ -2468,23 +2466,23 @@ Horizon
 
 Not compounded — Cosmos Hub pays rewards to a claimable balance. After our 10% commission. An estimate at today’s rate, which the chain can change.
 
-1,176
+1,167
 
 Year 1
 
-1,352
+1,334
 
 Year 2
 
-1,528
+1,501
 
 Year 3
 
-1,704
+1,668
 
 Year 4
 
-1,880
+1,835
 
 Year 5
 
@@ -2576,7 +2574,7 @@ Vara
 
 URL: https://encapsulate.xyz/networks/eigencloud
 
-Stake EIGEN with Encapsulate on EigenCloud: 10% commission, 6.8% a year after commission, 14 days unbonding. Non-custodial.
+Stake EIGEN with Encapsulate on EigenCloud: 10% commission, 7.4% a year after commission, 14 days unbonding. Non-custodial.
 
 ### EigenCloud
 
@@ -2592,15 +2590,15 @@ The terms
 
 Reward rate
 
-6.8%
+7.4%
 
 Set by the chain, not by us
 
 Of every 100 EIGEN staked
 
-6.8 earned in a year
+7.4 earned in a year
 
-After our commission · as of 29 Nov 2026
+After our commission · as of 3 Dec 2026
 
 Commission
 
@@ -2620,9 +2618,9 @@ Unbonding
 
 How long to withdraw
 
-Withdraw today · 1 Dec
+Withdraw today · 7 Dec
 
-In your wallet · 15 Dec
+In your wallet · 21 Dec
 
 Live dates
 
@@ -2654,23 +2652,23 @@ Horizon
 
 Not compounded — EigenCloud pays rewards to a claimable balance. After our 10% commission. An estimate at today’s rate, which the chain can change.
 
-1,068
+1,074
 
 Year 1
 
-1,136
+1,148
 
 Year 2
 
-1,204
+1,222
 
 Year 3
 
-1,272
+1,296
 
 Year 4
 
-1,340
+1,370
 
 Year 5
 
@@ -2762,7 +2760,7 @@ Vara
 
 URL: https://encapsulate.xyz/networks/espresso
 
-Stake ESP with Encapsulate on Espresso: 10% commission, 3.7% a year after commission, 7 days unbonding. Non-custodial.
+Stake ESP with Encapsulate on Espresso: 10% commission, 3.1% a year after commission, 7 days unbonding. Non-custodial.
 
 ### Espresso
 
@@ -2778,15 +2776,15 @@ The terms
 
 Reward rate
 
-3.7%
+3.1%
 
 Set by the chain, not by us
 
 Of every 100 ESP staked
 
-3.7 earned in a year
+3.1 earned in a year
 
-After our commission · as of 29 Nov 2026
+After our commission · as of 6 Dec 2026
 
 Commission
 
@@ -2806,9 +2804,9 @@ Unbonding
 
 How long to withdraw
 
-Withdraw today · 1 Dec
+Withdraw today · 7 Dec
 
-In your wallet · 8 Dec
+In your wallet · 14 Dec
 
 Live dates
 
@@ -2820,7 +2818,7 @@ Since we joined
 
 Launch
 
-5 months
+6 months
 
 Today
 
@@ -2840,23 +2838,23 @@ Horizon
 
 Not compounded — Espresso pays rewards to a claimable balance. After our 10% commission. An estimate at today’s rate, which the chain can change.
 
-1,037
+1,031
 
 Year 1
 
-1,074
+1,062
 
 Year 2
 
-1,111
+1,093
 
 Year 3
 
-1,148
+1,124
 
 Year 4
 
-1,185
+1,155
 
 Year 5
 
@@ -2972,7 +2970,7 @@ Of every 100 LORE staked
 
 47.9 earned in a year
 
-After our commission · as of 29 Nov 2026
+After our commission · as of 2 Dec 2026
 
 Commission
 
@@ -2992,9 +2990,9 @@ Unbonding
 
 How long to withdraw
 
-Withdraw today · 1 Dec
+Withdraw today · 7 Dec
 
-In your wallet · 22 Dec
+In your wallet · 28 Dec
 
 Live dates
 
@@ -3160,7 +3158,7 @@ Of every 100 GRAV staked
 
 16.5 earned in a year
 
-After our commission · as of 29 Nov 2026
+After our commission · as of 2 Dec 2026
 
 Commission
 
@@ -3180,9 +3178,9 @@ Unbonding
 
 How long to withdraw
 
-Withdraw today · 1 Dec
+Withdraw today · 7 Dec
 
-In your wallet · 22 Dec
+In your wallet · 28 Dec
 
 Live dates
 
@@ -3324,7 +3322,7 @@ Vara
 
 URL: https://encapsulate.xyz/networks/humans-ai
 
-Stake HEART with Encapsulate on humans.ai: 10% commission, 41.2% a year after commission, 14 days unbonding. Non-custodial.
+Stake HEART with Encapsulate on humans.ai: 10% commission, 46.4% a year after commission, 14 days unbonding. Non-custodial.
 
 ### humans.ai
 
@@ -3340,15 +3338,15 @@ The terms
 
 Reward rate
 
-41.2%
+46.4%
 
 Set by the chain, not by us
 
 Of every 100 HEART staked
 
-41.2 earned in a year
+46.4 earned in a year
 
-After our commission · as of 28 Nov 2026
+After our commission · as of 5 Dec 2026
 
 Commission
 
@@ -3368,9 +3366,9 @@ Unbonding
 
 How long to withdraw
 
-Withdraw today · 1 Dec
+Withdraw today · 7 Dec
 
-In your wallet · 15 Dec
+In your wallet · 21 Dec
 
 Live dates
 
@@ -3402,23 +3400,23 @@ Horizon
 
 Not compounded — humans.ai pays rewards to a claimable balance. After our 10% commission. An estimate at today’s rate, which the chain can change.
 
-1,412
+1,464
 
 Year 1
 
-1,824
+1,928
 
 Year 2
 
-2,236
+2,392
 
 Year 3
 
-2,648
+2,856
 
 Year 4
 
-3,060
+3,320
 
 Year 5
 
@@ -3536,7 +3534,7 @@ Of every 100 IKA staked
 
 13.2 earned in a year
 
-After our commission · as of 29 Nov 2026
+After our commission · as of 6 Dec 2026
 
 Commission
 
@@ -3556,9 +3554,9 @@ Unbonding
 
 How long to withdraw
 
-Withdraw today · 1 Dec
+Withdraw today · 7 Dec
 
-In your wallet · 3 Dec
+In your wallet · 9 Dec
 
 Live dates
 
@@ -3722,7 +3720,7 @@ Of every 100 IOTA staked
 
 11.4 earned in a year
 
-After our commission · as of 29 Nov 2026
+After our commission · as of 5 Dec 2026
 
 Commission
 
@@ -3742,9 +3740,9 @@ None
 
 How long to withdraw
 
-Withdraw today · 1 Dec
+Withdraw today · 7 Dec
 
-In your wallet · 1 Dec
+In your wallet · 7 Dec
 
 Live dates
 
@@ -3908,7 +3906,7 @@ Of every 100 IXO staked
 
 18.4 earned in a year
 
-After our commission · as of 29 Nov 2026
+After our commission · as of 3 Dec 2026
 
 Commission
 
@@ -3928,9 +3926,9 @@ Unbonding
 
 How long to withdraw
 
-Withdraw today · 1 Dec
+Withdraw today · 7 Dec
 
-In your wallet · 22 Dec
+In your wallet · 28 Dec
 
 Live dates
 
@@ -4116,7 +4114,7 @@ Of every 100 ETH staked
 
 2.3 earned in a year
 
-After Lido’s fee · as of 29 Nov 2026
+After Lido’s fee · as of 2 Dec 2026
 
 Lido’s fee
 
@@ -4136,9 +4134,9 @@ Unbonding
 
 Lido’s withdrawal queue
 
-Withdraw today · 1 Dec
+Withdraw today · 7 Dec
 
-In your wallet · 6 Dec
+In your wallet · 12 Dec
 
 Live dates
 
@@ -4302,7 +4300,7 @@ Of every 100 LUME staked
 
 47.9 earned in a year
 
-After our commission · as of 29 Nov 2026
+After our commission · as of 4 Dec 2026
 
 Commission
 
@@ -4322,9 +4320,9 @@ Unbonding
 
 How long to withdraw
 
-Withdraw today · 1 Dec
+Withdraw today · 7 Dec
 
-In your wallet · 22 Dec
+In your wallet · 28 Dec
 
 Live dates
 
@@ -4504,9 +4502,9 @@ None
 
 How long to withdraw
 
-Withdraw today · 1 Dec
+Withdraw today · 7 Dec
 
-In your wallet · 1 Dec
+In your wallet · 7 Dec
 
 Live dates
 
@@ -4612,7 +4610,7 @@ Vara
 
 URL: https://encapsulate.xyz/networks/monad
 
-Stake MON with Encapsulate on Monad: 15% commission, 7.9% a year after commission, 4.5–9 hours unbonding. Non-custodial.
+Stake MON with Encapsulate on Monad: 15% commission, 7.1% a year after commission, 4.5–9 hours unbonding. Non-custodial.
 
 ### Monad
 
@@ -4628,15 +4626,15 @@ The terms
 
 Reward rate
 
-7.9%
+7.1%
 
 Set by the chain, not by us
 
 Of every 100 MON staked
 
-7.9 earned in a year
+7.1 earned in a year
 
-After our commission · as of 29 Nov 2026
+After our commission · as of 3 Dec 2026
 
 Commission
 
@@ -4656,9 +4654,9 @@ Unbonding
 
 How long to withdraw
 
-Withdraw today · 1 Dec
+Withdraw today · 7 Dec
 
-In your wallet · 2 Dec
+In your wallet · 8 Dec
 
 Live dates
 
@@ -4690,23 +4688,23 @@ Horizon
 
 Not compounded — Monad pays rewards to a claimable balance. After our 15% commission. An estimate at today’s rate, which the chain can change.
 
-1,079
+1,071
 
 Year 1
 
-1,158
+1,142
 
 Year 2
 
-1,237
+1,213
 
 Year 3
 
-1,316
+1,284
 
 Year 4
 
-1,395
+1,355
 
 Year 5
 
@@ -4822,7 +4820,7 @@ Of every 100 NEAR staked
 
 4.7 earned in a year
 
-After our commission · as of 29 Nov 2026
+After our commission · as of 4 Dec 2026
 
 Commission
 
@@ -4842,9 +4840,9 @@ Unbonding
 
 How long to withdraw
 
-Withdraw today · 1 Dec
+Withdraw today · 7 Dec
 
-In your wallet · 3 Dec
+In your wallet · 8 Dec
 
 Live dates
 
@@ -4984,7 +4982,7 @@ Vara
 
 URL: https://encapsulate.xyz/networks/passage
 
-Stake PASG with Encapsulate on Passage: 10% commission, 6.3% a year after commission, 21 days unbonding. Non-custodial.
+Stake PASG with Encapsulate on Passage: 10% commission, 6.5% a year after commission, 21 days unbonding. Non-custodial.
 
 ### Passage
 
@@ -5000,15 +4998,15 @@ The terms
 
 Reward rate
 
-6.3%
+6.5%
 
 Set by the chain, not by us
 
 Of every 100 PASG staked
 
-6.3 earned in a year
+6.5 earned in a year
 
-After our commission · as of 29 Nov 2026
+After our commission · as of 5 Dec 2026
 
 Commission
 
@@ -5028,9 +5026,9 @@ Unbonding
 
 How long to withdraw
 
-Withdraw today · 1 Dec
+Withdraw today · 7 Dec
 
-In your wallet · 22 Dec
+In your wallet · 28 Dec
 
 Live dates
 
@@ -5062,23 +5060,23 @@ Horizon
 
 Not compounded — Passage pays rewards to a claimable balance. After our 10% commission. An estimate at today’s rate, which the chain can change.
 
-1,063
+1,065
 
 Year 1
 
-1,126
+1,130
 
 Year 2
 
-1,189
+1,195
 
 Year 3
 
-1,252
+1,260
 
 Year 4
 
-1,315
+1,325
 
 Year 5
 
@@ -5196,7 +5194,7 @@ Of every 100 PROS staked
 
 11 earned in a year
 
-After our commission · as of 29 Nov 2026
+After our commission · as of 3 Dec 2026
 
 Commission
 
@@ -5216,9 +5214,9 @@ Unbonding
 
 How long to withdraw
 
-Withdraw today · 1 Dec
+Withdraw today · 7 Dec
 
-In your wallet · 15 Dec
+In your wallet · 21 Dec
 
 Live dates
 
@@ -5229,6 +5227,8 @@ Slashing events
 Since we joined
 
 Launch
+
+1 months
 
 Today
 
@@ -5400,9 +5400,9 @@ Unbonding
 
 How long to withdraw
 
-Withdraw today · 1 Dec
+Withdraw today · 7 Dec
 
-In your wallet · 29 Dec
+In your wallet · 4 Jan
 
 Live dates
 
@@ -5536,7 +5536,7 @@ Vara
 
 URL: https://encapsulate.xyz/networks/starknet
 
-Stake STRK with Encapsulate on Starknet: 5% commission, 7.0% a year after commission, 7 days unbonding. Non-custodial.
+Stake STRK with Encapsulate on Starknet: 5% commission, 6.9% a year after commission, 7 days unbonding. Non-custodial.
 
 ### Starknet
 
@@ -5552,15 +5552,15 @@ The terms
 
 Reward rate
 
-7.0%
+6.9%
 
 Set by the chain, not by us
 
 Of every 100 STRK staked
 
-7 earned in a year
+6.9 earned in a year
 
-After our commission · as of 30 Nov 2026
+After our commission · as of 5 Dec 2026
 
 Commission
 
@@ -5580,9 +5580,9 @@ Unbonding
 
 How long to withdraw
 
-Withdraw today · 1 Dec
+Withdraw today · 7 Dec
 
-In your wallet · 8 Dec
+In your wallet · 14 Dec
 
 Live dates
 
@@ -5594,7 +5594,7 @@ Since we joined
 
 Launch
 
-16 months
+17 months
 
 Today
 
@@ -5614,23 +5614,23 @@ Horizon
 
 Not compounded — Starknet pays rewards to a claimable balance. After our 5% commission. An estimate at today’s rate, which the chain can change.
 
-1,070
+1,069
 
 Year 1
 
-1,140
+1,138
 
 Year 2
 
-1,210
+1,207
 
 Year 3
 
-1,280
+1,276
 
 Year 4
 
-1,350
+1,345
 
 Year 5
 
@@ -5746,7 +5746,7 @@ Of every 100 SUI staked
 
 1.2 earned in a year
 
-After our commission · as of 29 Nov 2026
+After our commission · as of 5 Dec 2026
 
 Commission
 
@@ -5766,9 +5766,9 @@ None
 
 How long to withdraw
 
-Withdraw today · 1 Dec
+Withdraw today · 7 Dec
 
-In your wallet · 1 Dec
+In your wallet · 7 Dec
 
 Live dates
 
@@ -5932,7 +5932,7 @@ Of every 100 SUPRA staked
 
 8 earned in a year
 
-After our commission · as of 29 Nov 2026
+After our commission · as of 4 Dec 2026
 
 Commission
 
@@ -5952,9 +5952,9 @@ Up to 48 hours
 
 How long to withdraw
 
-Withdraw today · 1 Dec
+Withdraw today · 7 Dec
 
-In your wallet · 3 Dec
+In your wallet · 9 Dec
 
 Live dates
 
@@ -6094,7 +6094,7 @@ Vara
 
 URL: https://encapsulate.xyz/networks/terra
 
-Stake LUNA with Encapsulate on Terra: 10% commission, 34.2% a year after commission, 21 days unbonding. Non-custodial.
+Stake LUNA with Encapsulate on Terra: 10% commission, 33.7% a year after commission, 21 days unbonding. Non-custodial.
 
 ### Terra
 
@@ -6110,15 +6110,15 @@ The terms
 
 Reward rate
 
-34.2%
+33.7%
 
 Set by the chain, not by us
 
 Of every 100 LUNA staked
 
-34.2 earned in a year
+33.7 earned in a year
 
-After our commission · as of 29 Nov 2026
+After our commission · as of 2 Dec 2026
 
 Commission
 
@@ -6138,9 +6138,9 @@ Unbonding
 
 How long to withdraw
 
-Withdraw today · 1 Dec
+Withdraw today · 7 Dec
 
-In your wallet · 22 Dec
+In your wallet · 28 Dec
 
 Live dates
 
@@ -6172,23 +6172,23 @@ Horizon
 
 Not compounded — Terra pays rewards to a claimable balance. After our 10% commission. An estimate at today’s rate, which the chain can change.
 
-1,342
+1,337
 
 Year 1
 
-1,684
+1,674
 
 Year 2
 
-2,026
+2,011
 
 Year 3
 
-2,368
+2,348
 
 Year 4
 
-2,710
+2,685
 
 Year 5
 
@@ -6304,7 +6304,7 @@ Of every 100 VARA staked
 
 11.9 earned in a year
 
-After our commission · as of 29 Nov 2026
+After our commission · as of 6 Dec 2026
 
 Commission
 
@@ -6324,9 +6324,9 @@ Unbonding
 
 How long to withdraw
 
-Withdraw today · 1 Dec
+Withdraw today · 7 Dec
 
-In your wallet · 8 Dec
+In your wallet · 14 Dec
 
 Live dates
 
@@ -6490,7 +6490,7 @@ Of every 100 ZIL staked
 
 8.7 earned in a year
 
-After our commission · as of 29 Nov 2026
+After our commission · as of 5 Dec 2026
 
 Commission
 
@@ -6510,9 +6510,9 @@ About 6 days
 
 How long to withdraw
 
-Withdraw today · 1 Dec
+Withdraw today · 7 Dec
 
-In your wallet · 7 Dec
+In your wallet · 13 Dec
 
 Live dates
 
@@ -6678,7 +6678,7 @@ Pick a chain to start.
 
 Encapsulate · Staking guides
 
-29 chains · 24 guides
+29 chains · 25 guides
 
 ## Agoric staking guide
 
@@ -7262,7 +7262,7 @@ On wallet.c4e.io
 
 #### Check the dashboard
 
-Back on the dashboard, Staked shows your stake and Your delegations lists Encapsulate with it. Rewards build up with every block in the Rewards column and do not compound: they wait there until you claim them.
+Back on the dashboard, Staked shows your stake and Your delegations with Encapsulate. Rewards build up with every block in the Rewards column and do not compound: they wait there until you claim them.
 
 Done · 10 of 10
 
@@ -7996,9 +7996,9 @@ Done · 7 of 7
 
 #### Staked with Encapsulate.
 
-Rewards start once your stake is active. Next up: Stake AVAIL with SubWallet.
+Rewards start once your stake is active. Next up: Stake VARA with Polkadot.js.
 
-Next: Avail
+Next: Vara
 
 All guides
 
@@ -9450,9 +9450,211 @@ Terra’s terms and common questions
 
 Need help? Ask on Discord
 
-## Vara staking guide
+## Vara staking guide with Polkadot.js
 
-URL: https://encapsulate.xyz/guides/vara
+URL: https://encapsulate.xyz/guides/vara-polkadot-js
+
+Stake VARA with Polkadot.js. Seventeen steps across Vara's staking dashboard and the Polkadot.js extension, one per screen, each with the screen you should be looking at.
+
+Encapsulate · Guides
+
+Vara
+
+### Stake VARA with Polkadot.js
+
+Seventeen steps across Vara's staking dashboard and the Polkadot.js extension, one per screen, each with the screen you should be looking at.
+
+Seventeen screens
+
+Scroll ↓
+
+01
+
+of 17
+
+On staking.vara.network
+
+#### Press Connect
+
+Open Vara's staking dashboard. Nominate shows how many nominators are active and the 50 VARA minimum to nominate. Press Connect at the top right.
+
+02
+
+of 17
+
+On staking.vara.network
+
+#### Connect Polkadot.js
+
+The Connect window lists the wallets it can use. At the bottom, under Developer Tools, press Connect on Polkadot JS.
+
+03
+
+of 17
+
+In the Polkadot.js extension
+
+#### Connect your account
+
+The Polkadot.js extension asks to connect your accounts to the Vara Staking Dashboard. With your account ticked, press Connect 1 account(s).
+
+04
+
+of 17
+
+On staking.vara.network
+
+#### Press Accounts
+
+Back on the dashboard, Connect now reads Accounts. Press it to choose the account to stake from.
+
+05
+
+of 17
+
+On staking.vara.network
+
+#### Choose your account
+
+Accounts lists the accounts Polkadot.js connected, under Not Staking, each with its free VARA. Press yours.
+
+06
+
+of 17
+
+On staking.vara.network
+
+#### Press Browse Validators
+
+Your account's name is now at the top right, and Available shows its VARA. Press Browse Validators.
+
+07
+
+of 17
+
+On staking.vara.network
+
+#### Find Encapsulate
+
+Validators lists Vara's validators. Type encap in the search: Encapsulate comes up alone, Active, with our 5% commission. Press its heart to add it to your Favorites.
+
+08
+
+of 17
+
+On staking.vara.network
+
+#### Press Nominate
+
+The heart turns green and Favorites counts 1. Press Nominate in the menu on the left.
+
+09
+
+of 17
+
+On staking.vara.network
+
+#### Press Start Nominating
+
+Back on Nominate, with your account connected, Start Nominating is green. Press it.
+
+10
+
+of 17
+
+On staking.vara.network
+
+#### Choose Compound
+
+Start Nominating opens on Payout Destination. Compound, ticked already, adds each payout to your stake; To Your Account pays it out as free balance. Press Continue.
+
+11
+
+of 17
+
+On staking.vara.network
+
+#### Press From Favorites
+
+Nominate offers four ways to choose validators. Press From Favorites, which takes the ones you hearted.
+
+12
+
+of 17
+
+On staking.vara.network
+
+#### Check the list
+
+Encapsulate is the one validator in the list, Active, at 5.00%.
+
+13
+
+of 17
+
+On staking.vara.network
+
+#### Press Continue
+
+With Encapsulate alone in the list, press Continue.
+
+14
+
+of 17
+
+On staking.vara.network
+
+#### Enter an amount
+
+Bond takes the amount to stake, with your available VARA beside it. Type how much VARA to stake and press Continue.
+
+15
+
+of 17
+
+On staking.vara.network
+
+#### Check the summary
+
+Summary shows Compound, 1 Validator, your bond and the estimated fee, 0.17 VARA here. Press Start Nominating.
+
+16
+
+of 17
+
+In the Polkadot.js extension
+
+#### Sign in Polkadot.js
+
+Polkadot.js shows the transaction from staking.vara.network, with your account and Vara Network. Type your account's password and press Sign the transaction.
+
+17
+
+of 17
+
+On staking.vara.network
+
+#### Check your stake
+
+Back on Nominate, Bonded Funds shows your stake, Payout Destination reads Compounding and Nominations lists Encapsulate. Nominator Status reads Waiting for Active Nominations until your nomination counts, from the next era or the one after: within a day. Rewards come every era, about 12 hours, once that era's payout is claimed, and are added to your stake.
+
+Done · 17 of 17
+
+#### Staked with Encapsulate.
+
+Rewards start once your stake is active. Next up: Stake AVAIL with SubWallet.
+
+Next: Avail
+
+All guides
+
+Vara’s terms and common questions
+
+Need help? Ask on Discord
+
+## Vara staking guide with SubWallet
+
+URL: https://encapsulate.xyz/guides/vara-subwallet
 
 Stake VARA with SubWallet. Seventeen steps in the SubWallet extension, one per screen, each with the screen you should be looking at.
 
