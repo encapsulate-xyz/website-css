@@ -2,10 +2,15 @@
 
 > We run validators on public blockchains, from testnet to mainnet. Stake with us, or book a call if your network is launching.
 
-As Markdown, as it reads on 2026-12-07. The index of the site is https://encapsulate.xyz/llms.txt.
+As Markdown, as it reads on 2026-12-08. The index of the site is https://encapsulate.xyz/llms.txt.
 
 | Network | Reference | Proposal | Our vote | Proof | Rationale | Recorded |
 | --- | --- | --- | --- | --- | --- | --- |
+| Umee | 69 | Increasing interest rates for ATOM and OSMO | YES | [View Tx Hash](https://www.mintscan.io/umee/txs/21470A1061172DD563BDCB06F28F3E3C24107DEF6C1B75CFD8659998F37E4F0C) | In favour of increasing the current borrow rates to new borrow rates: (ATOM: 'base borrow rate': '0.06', 'kink borrow rate': '0.1'; OSMO 'base borrow rate': '0.05', 'kink borrow rate': '0.1'). | April 5, 2023 |
+| Chain4Energy | 4 | Upgrade v1.2.0 | YES | [View Tx Hash](https://ping.pub/chain4energy/tx/017D088DF4934FEFA3FEBB02EF4639425D47F151075EA9D56918567DC9100BCE) | Routine software upgrade. Coordinating on one version at one height is the whole job, so this is a yes. | April 4, 2023 |
+| Stargaze | 151 | Launchpad V1 sg721 Updatable Contract | YES | [View Tx Hash](https://www.mintscan.io/stargaze/txs/A3A9AD1AD0FC4A349B82A4690D2413AF75F3D26131BEDD7258C9A9016A94D11D) | In favour of uploading the code for launchpad v1 sg721 updatable with the following updates: - Ability to update token metadata - Ability to decrease royalties. | April 4, 2023 |
+| Stargaze | 150 | Funding Request for Open Edition Minter Development | YES | [View Tx Hash](https://www.mintscan.io/stargaze/txs/0E98E5248AB1AF306A6C10F4238A6645F50EE9339B8B6E6B550A5E16AADE6894) | Open Edition Minter Contract will be a nice feature to have on stargaze and we support its development, also the amount request is justified in our opinion. | April 4, 2023 |
+| Osmosis | 476 | Regular Incentive adjustment for 2023-04-03 | YES | [View Tx Hash](https://www.mintscan.io/osmosis/txs/DBCF9B993440AC59DA7F3CD7FCD3B7A4BE80B7E374377F571020B589CB59F770) | We back the spend: the deliverables are named and the figure is in line with what similar work has cost. | April 4, 2023 |
 | Stargaze | 149 | Upload Cosmos Coin Flip game smart contract | YES | [View Tx Hash](https://www.mintscan.io/stargaze/txs/FDFEA87493AACAB2A19F011DFD669D380985A623F779EF8B7B3C31741B3787AD) | The code and the addresses were published with the proposal, and the change is contained. Yes. | April 2, 2023 |
 | Stargaze | 147 | Funding for Confio, developers of CosmWasm | NO | [View Tx Hash](https://www.mintscan.io/stargaze/txs/796E504C4603ADB4C81C26DB2311D3EDB38C4E44838B27EECB13F467688EC2E4) | The amount request is not right, the correct amount is in #148. | April 1, 2023 |
 | Stargaze | 148 | Funding for Confio, developers of CosmWasm | YES | [View Tx Hash](https://www.mintscan.io/stargaze/txs/9E23ADF9D68B007167E80DB2ECEBAADDAB11536CC944AEFA2527EB2D88731CFC) | A reasonable ask for work the chain benefits from, at a size the pool can carry. | April 1, 2023 |

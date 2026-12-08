@@ -20,7 +20,7 @@ close #done (anchors.js, 2026-10-23 — `docs/paths-and-404.md`, "Section names"
 | The crumb, "Watch out", "{N} screens", the close band, the Discord line | the **"Guide page copy" toggle on /guides**, `key · value` lines — one place for 33 guides. `{n}` is the step count, `{N}` the same spelled ("Eight screens"), `{next}` and `{chain}` the next guide |
 
 **Converted guides so far: Axelar, Sui (ten steps, SuiVision + Slush), Espresso, Monad (below), Terra, Agoric, NEAR, Lumera,
-Passage, Gravity Bridge, ixo, Sommelier, IOTA, Mina, Starknet twice, Zilliqa, Cosmos Hub, Pharos, Supra, Ika, Vara (SubWallet and Polkadot.js), Chain4Energy and Avail** (2026-10-22: Starknet, nine steps on Voyager's
+Passage, Gravity Bridge, ixo, Sommelier, IOTA, Mina, Starknet twice, Zilliqa, Cosmos Hub, Pharos (MetaMask and Anvita Mate), Supra, Ika, Vara (SubWallet and Polkadot.js), Chain4Energy and Avail** (2026-10-22: Starknet, nine steps on Voyager's
 Staking Dashboard (voyager.online) with the **Ready X** extension — Ready's browser wallet, once Argent X; "Ready X" is
 its name in the Chrome Web Store and in Voyager's wallet list, so the guide is "Stake STRK with Ready X" (the team had
 named it "Ready") and the Wallet Set has a Ready X row since that day, its glyph made with `make_glyph.py` from the
@@ -53,7 +53,7 @@ Keplr's Stake to on our validator). Checked live: built, seven steps linked, eve
 1440 and 390, `#step-4` lands on Enter an amount as Terra's does. Old values `backups/stake-atom-with-keplr-guide-2026-10-28.json`
 
 **Pharos (2026-11-11): "Stake PROS with MetaMask", eleven steps (nine at first) on Faroo's Native Stake page (app.faroo.xyz/native-staking)
-with the MetaMask extension**, /guides/pharos. The user: "check pahros guide and adx the isntrcitions". The team made a new
+with the MetaMask extension**, /guides/pharos (/guides/pharos-metamask since 2026-12-08, below). The user: "check pahros guide and adx the isntrcitions". The team made a new
 row that morning, "Stake Pharos with Metamask" (Soon, Step 9, Time 3, nine captures at the house sizes, its own step names,
 the template's sample words in step 1, Links only on steps 1 and 3). Beside it was the empty row made from the template on
 2026-11-05, "Stake PROS with MetaMask" (one sample step, no captures). The team chose Faroo, not our Pharos Staking Hub
@@ -196,6 +196,50 @@ made in Super with its canonical line, the card was made, and indexing was reque
 built, seventeen steps linked, `#step-4` lands, the head shows Vara and Polkadot.js, every Watch out and the address
 pressed at 1440 and 390. Old values `backups/stake-vara-with-polkadotjs-guide-2026-12-07.json`, the read-back
 `backups/stake-vara-with-polkadot-js-guide-2026-12-07.json`.
+
+**Pharos's second guide (2026-12-08): "Stake PROS with Anvita Mate", sixteen steps in the Anvita Mate app, its page in
+your browser and the MetaMask extension**, /guides/pharos-anvita-mate. The user: "add instrctuiosnf or anvita mate pharos
+guide". The team made the row ("Stake Pharos with Anvitamate", Soon, Step 16, no Time or Lede, Wallet Set MetaMask) with
+sixteen captures and their own step names; step 15 had no Step number.
+
+- **Anvita Mate is the native staking Pharos Port points to.** Port's /stake reads Native staking "Live": "Set it up once
+  in Anvita Mate", and its Get Anvita Mate button leads to `mate.anvita.xyz/?invite_code=PORTMATE` (read from Port's
+  script; the leave dialog was not accepted). On 2026-11-06 Port had said "Coming Soon". Anvita Mate is a desktop AI
+  workbench (Electron, bundle `xyz.anvita.mate`; 0.1.5 on this Mac since 2026-12-01). Its Pharos Staking page lists every
+  validator, and signing is handed to the browser: Open in Browser opens a page Anvita Mate serves on 127.0.0.1 (port
+  51830 in the captures), which picks the wallet and asks MetaMask to connect, sign a message (no fee) and confirm the
+  stake. MetaMask names that page 127.0.0.1 and marks it HTTP; steps 5, 8 and 9 say why.
+- **Read on-chain** (rpc.pharos.xyz, logs around the capture time): the team's stake is
+  `0x0049cfc8…5b58`, 1 PROS from 0x9FBe…07ee straight to the staking contract `0x4100…0000`, our pool
+  `0x6d565aee…f926`, epoch 2163; its authorization is `0x1273c2a8…5cd9`, the same contract, our pool, operator
+  `0x2AcADACbf11947b2fE488AD35631B1480D814790` (an EIP-1967 proxy contract) until 2027-01-06. So auto-compounding is the
+  staking contract's own per-pool operator grant, not Anvita Mate holding anything; MetaMask's "Interacting with
+  0…0000000000" is the staking contract, as Faroo's "0x41000…00000" was.
+- **No search**: the Validators List has none (the team's step 2 said "Search for encapsulate"), so step 2 is Find
+  Encapsulate, and its Watch gives our owner address in full as a press-to-copy beside the list's 0xEa45…991B.
+- **Steps 12–15 are compounding**, optional: Portfolio's Compounding switch, Authorize Auto Compounding (30 to 365 days),
+  Open in Browser again, and a MetaMask request with no amount.
+- **The wallet is "Anvita Mate"**: a new Wallet Set row, since two Pharos guides on MetaMask would give the picker two
+  "MetaMask" choices (guides.js matches a guide by its wallet's name). Its glyph is the app icon's visor (the dark oval
+  with its two eyes cut out), made from `Contents/Resources/Anvita Mate.icns` and `make_glyph.py`, alpha mode, 10.5%.
+  Surfaces "In the Anvita Mate app" and "On Anvita Mate’s browser page" both link https://mate.anvita.xyz/ (the page's own
+  127.0.0.1 address is one computer's), MetaMask's https://metamask.io/.
+- **The captures:** ten of the app at 1400 × 788, the house shape at half the size, so they fill the frame a little soft
+  (optional retakes at 2800 × 1576), and six of MetaMask's side panel and the browser page at 720 × 1576. No CSS.
+- **Two paths, as Starknet's and Vara's**: the Faroo guide moved to /guides/pharos-metamask, the new one is
+  /guides/pharos-anvita-mate, and **/guides/pharos 308s to MetaMask**. `meta:title` "Pharos staking guide with
+  <wallet> - Encapsulate" on each. The chain page's button stays "Delegate with MetaMask".
+- **Anvita Mate's own site** (mate.anvita.xyz, read in headless Chrome) still lists its three downloads as "Coming soon",
+  with Port's invite code too; the team installed it some other way. Step 1's Watch sends readers to mate.anvita.xyz, the
+  only address Port gives.
+
+The row got Name "Stake PROS with Anvita Mate", Step 16, Time 8, its Lede and description, and went Live; the page was
+made in Super with its canonical line, the card made, the chain page refreshed so its button links /guides/pharos-metamask,
+and indexing requested for both new paths. Super refused every write for about 45 minutes that morning ("could not load
+library … plpgsql.so", reads fine); retried until it took. Checked live: built, sixteen steps linked, `#step-4` lands,
+/guides#pharos offers Anvita Mate and MetaMask, every Watch out and the address pressed at 1440 and 390. Old values
+`backups/stake-pharos-with-anvitamate-guide-2026-12-08.json`, the read-back
+`backups/stake-pros-with-anvita-mate-guide-2026-12-08.json`.
 
 **`guide_steps.py` keeps every backup now.** Its read-back after writing overwrote the morning's backup (same slug, same
 date), and two rows sharing a Step overwrote each other's capture in the downloads. A second run the same day writes

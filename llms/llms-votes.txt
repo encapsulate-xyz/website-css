@@ -2,7 +2,7 @@
 
 > We run validators on public blockchains, from testnet to mainnet. Stake with us, or book a call if your network is launching.
 
-As Markdown, as it reads on 2026-12-07. The index of the site is https://encapsulate.xyz/llms.txt.
+As Markdown, as it reads on 2026-12-08. The index of the site is https://encapsulate.xyz/llms.txt.
 
 ## Governance Record
 
@@ -10,6 +10,12 @@ URL: https://encapsulate.xyz/governance/votes
 
 | Network | Reference | Proposal | Our vote | Proof | Rationale | Recorded |
 | --- | --- | --- | --- | --- | --- | --- |
+| Cosmos Hub | 1063 | Update the blocks_per_year Parameter (Tokenomics proposal 1 of 4) | YES | [View Tx Hash](https://www.mintscan.io/cosmos/tx/20B5D77D7FA2B72F7E0869E610ABD0772AB66E003953E0F3A5B2038B0CF100BA) | The change is small and reversible, and we see no cost to delegators in it. | December 4, 2026 |
+| Axelar | 514 | Discontinuing 23 chain integrations | YES | [View Tx Hash](https://www.mintscan.io/axelar/tx/4497CE1EECF467F25C26A2543AB9EB098573D78E56E132E1294219CF54E0FD61) | The case is made in the proposal itself and the risk is contained. Yes. | December 4, 2026 |
+| IOTA | 41 | Protocol upgrade to version 41 | YES | [View Release](https://github.com/iotaledger/iota/releases/tag/v1.37.0) | The version switches only when two thirds of the stake runs a release that supports it; ours did before the switch. | December 2, 2026 |
+| Sui | 143 | Protocol upgrade to version 143 | YES | [View Release](https://github.com/MystenLabs/sui/releases/tag/mainnet-v1.85.2) | The version switches only when two thirds of the stake runs a release that supports it; ours did before the switch. | December 2, 2026 |
+| Terra | 4860 | Raise Governance Deposits: 100,000 LUNA Expedited, 50,000 LUNA Regular | ABSTAIN | [View Tx Hash](https://www.mintscan.io/terra/tx/AEBC51F0787DA1B1C1BAEA9F041DDD2DC45711F9B4C4475CF2274F5DDADD8866) | The community's call to make. We abstain rather than let our stake decide it. | December 2, 2026 |
+| Terra | 4861 | Raise the expedited governance deposit to 50,000 LUNA | YES | [View Tx Hash](https://www.mintscan.io/terra/tx/ADC2FB8DFC44524543D053423447DD816083A1BD62AE8193DDAC1760DA5924EA) | A measured parameter change that stays inside the range the chain already runs, and a later vote can undo it. | December 2, 2026 |
 | Cosmos Hub | 1062 | Gaia v29.2.0 upgrade | YES | [View Tx Hash](https://www.mintscan.io/cosmos/tx/5E270A09E7F5674ECF86DB3B5A06EF05A8EF898DDA540D624C73F6F990AE9080) | Standard release upgrade with a set height. Nothing here shifts risk onto delegators. | November 30, 2026 |
 | Axelar | 513 | Axelar v1.6.2 Upgrade Proposal | YES | [View Tx Hash](https://www.mintscan.io/axelar/tx/BE8788BEB643E6E04FAF7C877EF3A5B8AB7E0CDAD794F71D0132208F5629F481) | Routine software upgrade. Coordinating on one version at one height is the whole job, so this is a yes. | November 26, 2026 |
 | Terra | 4858 | Suspend Terra Alliance Rewards | ABSTAIN | [View Tx Hash](https://www.mintscan.io/terra/tx/9F23E66EB98F12C5935A7ADA0AE10E29D0D5BA2B86B169DA45534FD0ACFFA36E) | We abstain where the outcome turns on preference rather than on the chain's safety. | November 26, 2026 |
@@ -769,8 +775,3 @@ URL: https://encapsulate.xyz/governance/votes
 | Stargaze | 152 | Launchpad Vending Factory Contract v2.1.0 | YES | [View Tx Hash](https://www.mintscan.io/stargaze/txs/C9C7C11A60671733562BDF02B6AD4345969EDE0FD2D47B5FD500ED414E476AC2) | Voting yes for the Launchpad Vending Factory Contract v2.1.0 promotes innovation and fair access by enabling zero mint fee minters in the ecosystem. | April 5, 2023 |
 | Osmosis | 478 | Whitelist Apollo Vaults for OSMO/WBTC and OSMO/ETH | YES | [View Tx Hash](https://www.mintscan.io/osmosis/txs/08F05A88EF0782B0F2219A5FC5A303095D8AC7B7A7F50542E985BC782BEE397B) | Routine contract housekeeping that keeps existing integrations running. No change to protocol risk. | April 5, 2023 |
 | Osmosis | 477 | Unfreeze IBC client to MediBloc | YES | [View Tx Hash](https://www.mintscan.io/osmosis/txs/5AD9E7E4D098481113824803F5E72C117676AEF31E3F80739381A93E6B30E312) | Repair work on an existing route rather than a new commitment, so we support it. | April 5, 2023 |
-| Umee | 69 | Increasing interest rates for ATOM and OSMO | YES | [View Tx Hash](https://www.mintscan.io/umee/txs/21470A1061172DD563BDCB06F28F3E3C24107DEF6C1B75CFD8659998F37E4F0C) | In favour of increasing the current borrow rates to new borrow rates: (ATOM: 'base borrow rate': '0.06', 'kink borrow rate': '0.1'; OSMO 'base borrow rate': '0.05', 'kink borrow rate': '0.1'). | April 5, 2023 |
-| Chain4Energy | 4 | Upgrade v1.2.0 | YES | [View Tx Hash](https://ping.pub/chain4energy/tx/017D088DF4934FEFA3FEBB02EF4639425D47F151075EA9D56918567DC9100BCE) | Routine software upgrade. Coordinating on one version at one height is the whole job, so this is a yes. | April 4, 2023 |
-| Stargaze | 151 | Launchpad V1 sg721 Updatable Contract | YES | [View Tx Hash](https://www.mintscan.io/stargaze/txs/A3A9AD1AD0FC4A349B82A4690D2413AF75F3D26131BEDD7258C9A9016A94D11D) | In favour of uploading the code for launchpad v1 sg721 updatable with the following updates: - Ability to update token metadata - Ability to decrease royalties. | April 4, 2023 |
-| Stargaze | 150 | Funding Request for Open Edition Minter Development | YES | [View Tx Hash](https://www.mintscan.io/stargaze/txs/0E98E5248AB1AF306A6C10F4238A6645F50EE9339B8B6E6B550A5E16AADE6894) | Open Edition Minter Contract will be a nice feature to have on stargaze and we support its development, also the amount request is justified in our opinion. | April 4, 2023 |
-| Osmosis | 476 | Regular Incentive adjustment for 2023-04-03 | YES | [View Tx Hash](https://www.mintscan.io/osmosis/txs/DBCF9B993440AC59DA7F3CD7FCD3B7A4BE80B7E374377F571020B589CB59F770) | We back the spend: the deliverables are named and the figure is in line with what similar work has cost. | April 4, 2023 |

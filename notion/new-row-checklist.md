@@ -310,7 +310,7 @@ are (block ids):
       there is no Title property since 2026-10-01), **Lede** (the head's
       line; also the description), **Networks set** relation (the mainnet row — the chain's mark; its
       path in Super is /guides/<chain>, or /guides/<chain>-<wallet> for every guide of a chain with more than one,
-      the old /guides/<chain> a 308 to the first — Starknet, 2026-10-23, Vara, 2026-12-07; each its own `meta:title`, "<Chain> staking
+      the old /guides/<chain> a 308 to the first — Starknet, 2026-10-23, Vara, 2026-12-07, Pharos, 2026-12-08; each its own `meta:title`, "<Chain> staking
       guide with <wallet> - Encapsulate"), **Wallet Set** relation (the wallet must be a
       Wallet Set row with its glyph in Files & media), Step, Time, Network (Mainnet / Testnet; Rough
       keeps it off the picker), Status. (Cover went on 2026-09-28 with the "View More Guides" sections it
@@ -334,7 +334,7 @@ are (block ids):
 
 ## Converting a guide — the run (the team adds the captures, I write the words)
 
-Done this way for Axelar, Sui, Espresso, Monad, Terra, Agoric, NEAR, Lumera, Passage, Gravity Bridge, ixo, Sommelier, IOTA, Mina, Starknet (Ready X and Braavos), Zilliqa, Cosmos Hub, Pharos, Supra, Ika, Vara (SubWallet and Polkadot.js), Chain4Energy and Avail; the
+Done this way for Axelar, Sui, Espresso, Monad, Terra, Agoric, NEAR, Lumera, Passage, Gravity Bridge, ixo, Sommelier, IOTA, Mina, Starknet (Ready X and Braavos), Zilliqa, Cosmos Hub, Pharos (MetaMask and Anvita Mate), Supra, Ika, Vara (SubWallet and Polkadot.js), Chain4Energy and Avail; the
 user asked for it written down on 2026-10-08. A guide is converted once its step database holds one capture per
 step; the team names the steps, the words are mine.
 
@@ -383,6 +383,7 @@ step; the team names the steps, the words are mine.
       | C4E's staking dashboard (wallet.c4e.io/staking) + the Keplr extension | 10 | Chain4Energy — the dashboard's terms box comes before any wallet connects; its search by name finds only us. All captures in the house frames |
       | Avail's staking dashboard (staking.avail.tools, the same build as staking.availproject.org) + the SubWallet extension | 19 | Avail — nominate through Favorites: heart Encapsulate, then From Favorites (the other methods pick validators for you); the search takes our address. SubWallet's popup came in at 760 × 1200, a 380:600 frame of its own (`#page-guides-avail`) |
       | Vara's staking dashboard (staking.vara.network) + the Polkadot.js extension | 17 | Vara's second guide — Avail's dashboard and Avail's words: Browse Validators, heart Encapsulate, From Favorites. Polkadot JS sits under Developer Tools in the Connect window; the extension has no unlock step, it asks the password to sign. A new wallet in the Wallet Set needs its glyph (`make_glyph.py`) |
+      | the Anvita Mate app + its page in the browser + MetaMask | 16 | Pharos's second guide — Pharos Port's native staking. The app hands signing to a page it serves on 127.0.0.1, which MetaMask names and marks HTTP; no search, so the Watch gives our owner address; compounding is the staking contract's operator grant (steps 12–15). A guide's "wallet" must differ from the chain's other guide's, or the picker shows two of one name |
 
 - [ ] **The guide's wallet follows the captures**: its Name ("Stake <TOKEN> with <wallet>"), its Wallet Set and the
       chain page's green button (`notion/chain-pages.json` → `chain_pages.py --buttons "<Name>"`) must name the wallet
