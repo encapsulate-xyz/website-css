@@ -47,6 +47,13 @@ pixel-sharp — where 360 × 720 in a 1:2 frame is enlarged to 108% and goes sli
 
 This replaces the 1528 × 800 (1.91:1) canvas of 2026-09-18.
 
+**Super serves 1600 wide** (measured 2026-12-11). Super keeps its own copy of every capture on `assets.super.so`, and
+that copy is at most 1600px wide: Ready X's 2800 × 1576 captures reach the browser as 1600 × 901, Anvita Mate's
+2048 × 1152 retakes as 1600 × 900, and guide.js draws that file (a dashboard frame is 994px wide at 1440, so a 2×
+screen gets about 1.6 pixels per CSS pixel). Anything from 1600 wide up looks the same on the site; 1400 × 788 (1×) is
+the one size that is visibly softer. Keep capturing at 2800 × 1576: it is the size the tools make, and it is ready if
+Super lifts the cap.
+
 | | Value |
 |---|---|
 | Dashboard file | **2800 × 1576** (1400 × 788 @2x) |

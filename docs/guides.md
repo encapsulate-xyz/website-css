@@ -224,9 +224,12 @@ sixteen captures and their own step names; step 15 had no Step number.
   with its two eyes cut out), made from `Contents/Resources/Anvita Mate.icns` and `make_glyph.py`, alpha mode, 10.5%.
   Surfaces "In the Anvita Mate app" and "On Anvita Mate’s browser page" both link https://mate.anvita.xyz/ (the page's own
   127.0.0.1 address is one computer's), MetaMask's https://metamask.io/.
-- **The captures:** nine of the app (steps 1–4, 11–14, 16) at 1400 × 788, the house shape at 1× — soft in the frame,
-  the validator list's text visibly blurred (optional retakes at 2800 × 1576; counted again 2026-12-09, it had said ten) —
-  and seven of MetaMask's side panel and the browser page (5–10, 15) at 720 × 1576. No CSS.
+- **The captures:** nine of the app (steps 1–4, 11–14, 16) and seven of MetaMask's side panel and the browser page
+  (5–10, 15) at 720 × 1576. No CSS. The nine were first 1400 × 788, the house shape at 1×, soft in the frame (counted
+  2026-12-09, it had said ten); **the team retook them on 2026-12-11 at 2048 × 1152** (16:9, the same screens and
+  rings, real detail past 1×, new file names such as `Pharos_Staking_Annotated_Original.png`). Super serves them at
+  1600 × 900, as it serves every guide's 2800 × 1576 (`notion/guide-screenshots.md`, "Super serves 1600 wide"), so on
+  the site they now match the other guides; checked live at 1440 (step 1's frame 994 × 558, the new file).
 - **Two paths, as Starknet's and Vara's**: the Faroo guide moved to /guides/pharos-metamask, the new one is
   /guides/pharos-anvita-mate, and **/guides/pharos 308s to MetaMask**. `meta:title` "Pharos staking guide with
   <wallet> - Encapsulate" on each. The chain page's button stays "Delegate with MetaMask".
