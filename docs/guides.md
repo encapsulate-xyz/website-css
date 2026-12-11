@@ -20,7 +20,7 @@ close #done (anchors.js, 2026-10-23 — `docs/paths-and-404.md`, "Section names"
 | The crumb, "Watch out", "{N} screens", the close band, the Discord line | the **"Guide page copy" toggle on /guides**, `key · value` lines — one place for 33 guides. `{n}` is the step count, `{N}` the same spelled ("Eight screens"), `{next}` and `{chain}` the next guide |
 
 **Converted guides so far: Axelar, Sui (ten steps, SuiVision + Slush), Espresso, Monad (below), Terra, Agoric, NEAR, Lumera,
-Passage, Gravity Bridge, ixo, Sommelier, IOTA, Mina, Starknet twice, Zilliqa, Cosmos Hub, Pharos (MetaMask and Anvita Mate), Supra, Ika, Vara (SubWallet and Polkadot.js), Chain4Energy and Avail** (2026-10-22: Starknet, nine steps on Voyager's
+Passage, Gravity Bridge, ixo, Sommelier, IOTA, Mina, Starknet three times (Ready X, Braavos and Bramble), Zilliqa, Cosmos Hub, Pharos (MetaMask and Anvita Mate), Supra, Ika, Vara (SubWallet and Polkadot.js), Chain4Energy and Avail** (2026-10-22: Starknet, nine steps on Voyager's
 Staking Dashboard (voyager.online) with the **Ready X** extension — Ready's browser wallet, once Argent X; "Ready X" is
 its name in the Chrome Web Store and in Voyager's wallet list, so the guide is "Stake STRK with Ready X" (the team had
 named it "Ready") and the Wallet Set has a Ready X row since that day, its glyph made with `make_glyph.py` from the
@@ -224,8 +224,9 @@ sixteen captures and their own step names; step 15 had no Step number.
   with its two eyes cut out), made from `Contents/Resources/Anvita Mate.icns` and `make_glyph.py`, alpha mode, 10.5%.
   Surfaces "In the Anvita Mate app" and "On Anvita Mate’s browser page" both link https://mate.anvita.xyz/ (the page's own
   127.0.0.1 address is one computer's), MetaMask's https://metamask.io/.
-- **The captures:** ten of the app at 1400 × 788, the house shape at half the size, so they fill the frame a little soft
-  (optional retakes at 2800 × 1576), and six of MetaMask's side panel and the browser page at 720 × 1576. No CSS.
+- **The captures:** nine of the app (steps 1–4, 11–14, 16) at 1400 × 788, the house shape at 1× — soft in the frame,
+  the validator list's text visibly blurred (optional retakes at 2800 × 1576; counted again 2026-12-09, it had said ten) —
+  and seven of MetaMask's side panel and the browser page (5–10, 15) at 720 × 1576. No CSS.
 - **Two paths, as Starknet's and Vara's**: the Faroo guide moved to /guides/pharos-metamask, the new one is
   /guides/pharos-anvita-mate, and **/guides/pharos 308s to MetaMask**. `meta:title` "Pharos staking guide with
   <wallet> - Encapsulate" on each. The chain page's button stays "Delegate with MetaMask".
@@ -240,6 +241,39 @@ library … plpgsql.so", reads fine); retried until it took. Checked live: built
 /guides#pharos offers Anvita Mate and MetaMask, every Watch out and the address pressed at 1440 and 390. Old values
 `backups/stake-pharos-with-anvitamate-guide-2026-12-08.json`, the read-back
 `backups/stake-pros-with-anvita-mate-guide-2026-12-08.json`.
+
+**Starknet's third guide (2026-12-11): "Stake STRK with Bramble", ten steps in the Bramble extension**,
+/guides/starknet-bramble. The user: "add dinstrcutions for starknet guide bramble wallet". The team made the row on
+2026-12-08 ("Stake Starknet with Bramble", Soon, Step 10, Time 5, the template's Lede and description, Wallet Set a new
+"Bramble" row with no glyph) with ten captures, all 720 × 1576, and their own step names.
+
+- **Bramble** is a Starknet wallet extension (Chrome Web Store "Bramble: Starknet Wallet", offered by Starknet Holdings,
+  0.10.11 of 2026-11-28, 456 users; site bramble.fi): private balances (STRK20 shielding), Ledger, multisig. Its staking
+  is in the wallet: STRK → See more about STRK → Stake → All validators (address, commission, 30-day uptime, delegated)
+  → the validator → amount → a confirmation that names the validator's full address and the most the fee can be. No
+  dashboard and no separate signing window: Confirm signs. The first flow with no website at all since Supra's.
+- **Read on-chain** (starknet-rpc.publicnode.com; api.cartridge.gg answered 502 that morning): the team's stake is
+  `0x34b10cf8…40d9` at block 19,285,297, 2026-12-10 12:11:35 UTC, from account `0xa3e41d85…9196`: `approve` of exactly
+  10 STRK on the STRK token for our pool `0x04e828f5…b3f6`, then `enter_delegation_pool` with the account itself as the
+  reward address. Fee 0.2457 STRK (Bramble's confirmation said at most 0.6024). Bramble's list shows our 5% and staker
+  `0x0359…df2a`, as `chain-pages.json` has them.
+- **No search** in the captures (the list is scrolled to us), so step 5 is Find Encapsulate with our staker address in
+  full as its press-to-copy, StarKey's pattern. Step 9's capture has Type set to Staked ("1 of 5 transactions"), so the
+  step says to set it. Step 10 says rewards are claimed to this account: Bramble sets no other reward address.
+- **The wallet is "Bramble"**: the team's Wallet Set row, given its glyph — the bird of bramble.fi's own
+  `favicon.svg` (`currentColor` set to black), `make_glyph.py`, alpha mode, 10.9%. Surface "In the Bramble extension",
+  linked to https://bramble.fi/.
+- **A third path**: /guides/starknet-bramble beside /guides/starknet-ready-x and /guides/starknet-braavos;
+  /guides/starknet still 308s to Ready X, and the chain page's button stays "Delegate with Ready X". `meta:title`
+  "Starknet staking guide with Bramble - Encapsulate". The picker offers Bramble, Ready X and Braavos for Starknet.
+- **The words were written with `scripts/write_guide.py`**, in the repo since this guide: the scratchpad copy that wrote
+  every guide since Supra's was lost to a cleanup between 2026-12-09 and 12-11.
+
+The row got Name "Stake STRK with Bramble", Step 10, Time 5, its Lede and description, and went Live; the page was made in
+Super with its canonical line, the card made (`og_cards.py guides --only 430e800a513880bca359ed349051bcf3`), the content
+job run. Checked live: built, ten steps linked, `#step-4` lands on Press Stake, every Watch out and the address pressed at
+1440 and 390, the head's title, description, card and canonical the new ones. Old values
+`backups/stake-starknet-with-bramble-guide-2026-12-11.json`.
 
 **`guide_steps.py` keeps every backup now.** Its read-back after writing overwrote the morning's backup (same slug, same
 date), and two rows sharing a Step overwrote each other's capture in the downloads. A second run the same day writes

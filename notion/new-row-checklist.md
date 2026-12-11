@@ -334,7 +334,7 @@ are (block ids):
 
 ## Converting a guide — the run (the team adds the captures, I write the words)
 
-Done this way for Axelar, Sui, Espresso, Monad, Terra, Agoric, NEAR, Lumera, Passage, Gravity Bridge, ixo, Sommelier, IOTA, Mina, Starknet (Ready X and Braavos), Zilliqa, Cosmos Hub, Pharos (MetaMask and Anvita Mate), Supra, Ika, Vara (SubWallet and Polkadot.js), Chain4Energy and Avail; the
+Done this way for Axelar, Sui, Espresso, Monad, Terra, Agoric, NEAR, Lumera, Passage, Gravity Bridge, ixo, Sommelier, IOTA, Mina, Starknet (Ready X, Braavos and Bramble), Zilliqa, Cosmos Hub, Pharos (MetaMask and Anvita Mate), Supra, Ika, Vara (SubWallet and Polkadot.js), Chain4Energy and Avail; the
 user asked for it written down on 2026-10-08. A guide is converted once its step database holds one capture per
 step; the team names the steps, the words are mine.
 
@@ -344,7 +344,8 @@ step; the team names the steps, the words are mine.
 - [ ] **The chain's facts**: `notion/chain-pages.json` (its five answers: rewards cadence — every block, or once a day
       on ixo — unbonding, downtime) and the Networks set row (Commission, Address, Token). A capture that shows a
       different commission is a finding to report, not a number to copy.
-- [ ] **Look at every capture**, then write each step:
+- [ ] **Look at every capture**, then write each step (into Notion with `python3 scripts/write_guide.py SPEC.json`, its
+      spec's form in the script's head; `--dry` first):
       **Name** "01 · <the action>" (short: Press Start Staking, Find Encapsulate, Check our numbers, Enter an amount,
       Unlock Keplr, Approve in Keplr, Check the dashboard);
       **Surface** "On <host>" or "In the <wallet> extension";
@@ -384,6 +385,7 @@ step; the team names the steps, the words are mine.
       | Avail's staking dashboard (staking.avail.tools, the same build as staking.availproject.org) + the SubWallet extension | 19 | Avail — nominate through Favorites: heart Encapsulate, then From Favorites (the other methods pick validators for you); the search takes our address. SubWallet's popup came in at 760 × 1200, a 380:600 frame of its own (`#page-guides-avail`) |
       | Vara's staking dashboard (staking.vara.network) + the Polkadot.js extension | 17 | Vara's second guide — Avail's dashboard and Avail's words: Browse Validators, heart Encapsulate, From Favorites. Polkadot JS sits under Developer Tools in the Connect window; the extension has no unlock step, it asks the password to sign. A new wallet in the Wallet Set needs its glyph (`make_glyph.py`) |
       | the Anvita Mate app + its page in the browser + MetaMask | 16 | Pharos's second guide — Pharos Port's native staking. The app hands signing to a page it serves on 127.0.0.1, which MetaMask names and marks HTTP; no search, so the Watch gives our owner address; compounding is the staking contract's operator grant (steps 12–15). A guide's "wallet" must differ from the chain's other guide's, or the picker shows two of one name |
+      | the Bramble extension | 10 | Starknet's third guide — staking is in the wallet (STRK → See more about STRK → Stake → All validators); Confirm signs, there is no other window. The list has our staker address short, so step 5's Watch gives it in full. Bramble makes the account its own reward address |
 
 - [ ] **The guide's wallet follows the captures**: its Name ("Stake <TOKEN> with <wallet>"), its Wallet Set and the
       chain page's green button (`notion/chain-pages.json` → `chain_pages.py --buttons "<Name>"`) must name the wallet

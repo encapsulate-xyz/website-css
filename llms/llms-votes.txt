@@ -2,7 +2,7 @@
 
 > We run validators on public blockchains, from testnet to mainnet. Stake with us, or book a call if your network is launching.
 
-As Markdown, as it reads on 2026-12-08. The index of the site is https://encapsulate.xyz/llms.txt.
+As Markdown, as it reads on 2026-12-11. The index of the site is https://encapsulate.xyz/llms.txt.
 
 ## Governance Record
 
@@ -10,6 +10,9 @@ URL: https://encapsulate.xyz/governance/votes
 
 | Network | Reference | Proposal | Our vote | Proof | Rationale | Recorded |
 | --- | --- | --- | --- | --- | --- | --- |
+| Near | NEP-488 | NEP-488 | YES | [View Proposal](https://github.com/near/NEPs/blob/master/neps/nep-0488.md) | Stabilised in protocol version 89 (nearcore 2.15.0); NEAR counts a validator's vote only once its node runs the release, and ours did. | December 7, 2026 |
+| Terra | 4862 | Preserve TLA liquidity incentives while removing validator stake and ending PD Treasury Alliance funding | ABSTAIN | [View Tx Hash](https://www.mintscan.io/terra/tx/A65BD449C23C69B5344C4070DB9C29BF35A8856D5BE66F6F0C08543BFFCA76DD) | Not enough in the proposal to judge it either way, so we abstain rather than guess. | December 6, 2026 |
+| Terra | 4863 | Transfer TLA and Treasury upgrade authority to PD Stewardship | ABSTAIN | [View Tx Hash](https://www.mintscan.io/terra/tx/79E710A0CEEA765E57A55C9523A1FEABF83AF8719DD29D60CF0925F37CA7A68E) | The community's call to make. We abstain rather than let our stake decide it. | December 6, 2026 |
 | Cosmos Hub | 1063 | Update the blocks_per_year Parameter (Tokenomics proposal 1 of 4) | YES | [View Tx Hash](https://www.mintscan.io/cosmos/tx/20B5D77D7FA2B72F7E0869E610ABD0772AB66E003953E0F3A5B2038B0CF100BA) | The change is small and reversible, and we see no cost to delegators in it. | December 4, 2026 |
 | Axelar | 514 | Discontinuing 23 chain integrations | YES | [View Tx Hash](https://www.mintscan.io/axelar/tx/4497CE1EECF467F25C26A2543AB9EB098573D78E56E132E1294219CF54E0FD61) | The case is made in the proposal itself and the risk is contained. Yes. | December 4, 2026 |
 | IOTA | 41 | Protocol upgrade to version 41 | YES | [View Release](https://github.com/iotaledger/iota/releases/tag/v1.37.0) | The version switches only when two thirds of the stake runs a release that supports it; ours did before the switch. | December 2, 2026 |
@@ -772,6 +775,3 @@ URL: https://encapsulate.xyz/governance/votes
 | Umee | 70 | Umee v4.3 Upgrade | YES | [View Tx Hash](https://www.mintscan.io/umee/txs/05CEDD7DB186FC5CDD9334841F54BD0A1C34F64B3CAB0E07AF6F3C14CB4162D0) | We have read the release note for this upgrade here: Release Notes and upgrade instructions: https://github.com/umee-network/umee/releases/tag/v4.3.0 and are in favour of this upgrade. | April 6, 2023 |
 | Stargaze | 154 | Launchpad Whitelist Contract v2.1.0 | YES | [View Tx Hash](https://www.mintscan.io/stargaze/txs/BED0E0AA967678F4E27D88522D776D96B64278D5E003F60CE83E7C5FBC2730FE) | Routine software upgrade. Coordinating on one version at one height is the whole job, so this is a yes. | April 5, 2023 |
 | Stargaze | 153 | Launchpad Vending Minter Contract v2.1.0 | YES | [View Tx Hash](https://www.mintscan.io/stargaze/txs/A2CA7C6FA6E026EB80842C6792CE47F8DD7C19A4EAB3756011CF3F488360DC0D) | Support Launchpad Vending Minter Contract v2.1.0 to foster innovation and enable zero mint fee minters, increasing accessibility in the ecosystem. | April 5, 2023 |
-| Stargaze | 152 | Launchpad Vending Factory Contract v2.1.0 | YES | [View Tx Hash](https://www.mintscan.io/stargaze/txs/C9C7C11A60671733562BDF02B6AD4345969EDE0FD2D47B5FD500ED414E476AC2) | Voting yes for the Launchpad Vending Factory Contract v2.1.0 promotes innovation and fair access by enabling zero mint fee minters in the ecosystem. | April 5, 2023 |
-| Osmosis | 478 | Whitelist Apollo Vaults for OSMO/WBTC and OSMO/ETH | YES | [View Tx Hash](https://www.mintscan.io/osmosis/txs/08F05A88EF0782B0F2219A5FC5A303095D8AC7B7A7F50542E985BC782BEE397B) | Routine contract housekeeping that keeps existing integrations running. No change to protocol risk. | April 5, 2023 |
-| Osmosis | 477 | Unfreeze IBC client to MediBloc | YES | [View Tx Hash](https://www.mintscan.io/osmosis/txs/5AD9E7E4D098481113824803F5E72C117676AEF31E3F80739381A93E6B30E312) | Repair work on an existing route rather than a new commitment, so we support it. | April 5, 2023 |
