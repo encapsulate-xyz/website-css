@@ -20,7 +20,7 @@ Validator infrastructure for new chains, from the first testnet through mainnet.
 
 01 / 04 · Staked
 
-#### $48,386,070
+#### $46,954,128
 
 Under management by
 
@@ -38,7 +38,7 @@ Mainnet validator, in the active set.
 
 02 / 04 · Delegators
 
-#### 14,245
+#### 14,205
 
 delegators
 
@@ -1088,7 +1088,7 @@ Axelar
 
 Cosmos Hub
 
-16.7%
+17.8%
 
 EigenCloud
 
@@ -1114,7 +1114,7 @@ Zilliqa
 
 Avail
 
-8.7%
+8.2%
 
 Espresso
 
@@ -1292,7 +1292,7 @@ Of every 100 BLD staked
 
 6.9 earned in a year
 
-After our commission · as of 9 Dec 2026
+After our commission · as of 10 Dec 2026
 
 Commission
 
@@ -1480,7 +1480,7 @@ Of every 100 ALTHEA staked
 
 24 earned in a year
 
-After our commission · as of 8 Dec 2026
+After our commission · as of 10 Dec 2026
 
 Commission
 
@@ -1644,7 +1644,7 @@ Vara
 
 URL: https://encapsulate.xyz/networks/avail
 
-Stake AVAIL with Encapsulate on Avail: 20% commission, 8.7% a year after commission, 28 days unbonding. Non-custodial.
+Stake AVAIL with Encapsulate on Avail: 20% commission, 8.2% a year after commission, 28 days unbonding. Non-custodial.
 
 ### Avail
 
@@ -1660,15 +1660,15 @@ The terms
 
 Reward rate
 
-8.7%
+8.2%
 
 Set by the chain, not by us
 
 Of every 100 AVAIL staked
 
-8.7 earned in a year
+8.2 earned in a year
 
-After our commission · as of 9 Dec 2026
+After our commission · as of 10 Dec 2026
 
 Commission
 
@@ -1722,23 +1722,23 @@ Horizon
 
 Not compounded — Avail pays rewards to a claimable balance. After our 20% commission. An estimate at today’s rate, which the chain can change.
 
-1,087
+1,082
 
 Year 1
 
-1,174
+1,164
 
 Year 2
 
-1,261
+1,246
 
 Year 3
 
-1,348
+1,328
 
 Year 4
 
-1,435
+1,410
 
 Year 5
 
@@ -1854,7 +1854,7 @@ Of every 100 AVAX staked
 
 4.2 earned in a year
 
-After our commission · as of 8 Dec 2026
+After our commission · as of 10 Dec 2026
 
 Commission
 
@@ -2016,7 +2016,7 @@ Vara
 
 URL: https://encapsulate.xyz/networks/axelar
 
-Stake AXL with Encapsulate on Axelar: 10% commission, 13.5% a year after commission, 7 days unbonding. Non-custodial.
+Stake AXL with Encapsulate on Axelar: 10% commission, 14.6% a year after commission, 7 days unbonding. Non-custodial.
 
 ### Axelar
 
@@ -2032,15 +2032,15 @@ The terms
 
 Reward rate
 
-13.5%
+14.6%
 
 Set by the chain, not by us
 
 Of every 100 AXL staked
 
-13.5 earned in a year
+14.6 earned in a year
 
-After our commission · as of 6 Dec 2026
+After our commission · as of 10 Dec 2026
 
 Commission
 
@@ -2094,23 +2094,23 @@ Horizon
 
 Not compounded — Axelar pays rewards to a claimable balance. After our 10% commission. An estimate at today’s rate, which the chain can change.
 
-1,135
+1,146
 
 Year 1
 
-1,270
+1,292
 
 Year 2
 
-1,405
+1,438
 
 Year 3
 
-1,540
+1,584
 
 Year 4
 
-1,675
+1,730
 
 Year 5
 
@@ -2226,7 +2226,7 @@ Of every 100 C4E staked
 
 6.3 earned in a year
 
-After our commission · as of 7 Dec 2026
+After our commission · as of 10 Dec 2026
 
 Commission
 
@@ -2390,7 +2390,7 @@ Vara
 
 URL: https://encapsulate.xyz/networks/cosmos-hub
 
-Stake ATOM with Encapsulate on Cosmos Hub: 10% commission, 16.7% a year after commission, 21 days unbonding. Non-custodial.
+Stake ATOM with Encapsulate on Cosmos Hub: 10% commission, 17.8% a year after commission, 21 days unbonding. Non-custodial.
 
 ### Cosmos Hub
 
@@ -2406,15 +2406,15 @@ The terms
 
 Reward rate
 
-16.7%
+17.8%
 
 Set by the chain, not by us
 
 Of every 100 ATOM staked
 
-16.7 earned in a year
+17.8 earned in a year
 
-After our commission · as of 7 Dec 2026
+After our commission · as of 10 Dec 2026
 
 Commission
 
@@ -2468,23 +2468,23 @@ Horizon
 
 Not compounded — Cosmos Hub pays rewards to a claimable balance. After our 10% commission. An estimate at today’s rate, which the chain can change.
 
-1,167
+1,178
 
 Year 1
 
-1,334
+1,356
 
 Year 2
 
-1,501
+1,534
 
 Year 3
 
-1,668
+1,712
 
 Year 4
 
-1,835
+1,890
 
 Year 5
 
@@ -2600,7 +2600,7 @@ Of every 100 EIGEN staked
 
 8.2 earned in a year
 
-After our commission · as of 9 Dec 2026
+After our commission · as of 10 Dec 2026
 
 Commission
 
@@ -2972,7 +2972,7 @@ Of every 100 LORE staked
 
 47.9 earned in a year
 
-After our commission · as of 8 Dec 2026
+After our commission · as of 10 Dec 2026
 
 Commission
 
@@ -3160,7 +3160,7 @@ Of every 100 GRAV staked
 
 16 earned in a year
 
-After our commission · as of 7 Dec 2026
+After our commission · as of 10 Dec 2026
 
 Commission
 
@@ -3348,7 +3348,7 @@ Of every 100 HEART staked
 
 46.4 earned in a year
 
-After our commission · as of 7 Dec 2026
+After our commission · as of 10 Dec 2026
 
 Commission
 
@@ -3536,7 +3536,7 @@ Of every 100 IKA staked
 
 13.2 earned in a year
 
-After our commission · as of 7 Dec 2026
+After our commission · as of 10 Dec 2026
 
 Commission
 
@@ -3558,7 +3558,7 @@ How long to withdraw
 
 Withdraw today · 11 Dec
 
-In your wallet · 12 Dec
+In your wallet · 13 Dec
 
 Live dates
 
@@ -3722,7 +3722,7 @@ Of every 100 IOTA staked
 
 11.4 earned in a year
 
-After our commission · as of 9 Dec 2026
+After our commission · as of 10 Dec 2026
 
 Commission
 
@@ -3908,7 +3908,7 @@ Of every 100 IXO staked
 
 18.4 earned in a year
 
-After our commission · as of 7 Dec 2026
+After our commission · as of 10 Dec 2026
 
 Commission
 
@@ -4116,7 +4116,7 @@ Of every 100 ETH staked
 
 2.8 earned in a year
 
-After Lido’s fee · as of 9 Dec 2026
+After Lido’s fee · as of 10 Dec 2026
 
 Lido’s fee
 
@@ -4302,7 +4302,7 @@ Of every 100 LUME staked
 
 48.4 earned in a year
 
-After our commission · as of 7 Dec 2026
+After our commission · as of 9 Dec 2026
 
 Commission
 
@@ -4636,7 +4636,7 @@ Of every 100 MON staked
 
 7.1 earned in a year
 
-After our commission · as of 8 Dec 2026
+After our commission · as of 10 Dec 2026
 
 Commission
 
@@ -4658,7 +4658,7 @@ How long to withdraw
 
 Withdraw today · 11 Dec
 
-In your wallet · 11 Dec
+In your wallet · 12 Dec
 
 Live dates
 
@@ -4822,7 +4822,7 @@ Of every 100 NEAR staked
 
 4.6 earned in a year
 
-After our commission · as of 8 Dec 2026
+After our commission · as of 10 Dec 2026
 
 Commission
 
@@ -4844,7 +4844,7 @@ How long to withdraw
 
 Withdraw today · 11 Dec
 
-In your wallet · 12 Dec
+In your wallet · 13 Dec
 
 Live dates
 
@@ -5008,7 +5008,7 @@ Of every 100 PASG staked
 
 6.5 earned in a year
 
-After our commission · as of 7 Dec 2026
+After our commission · as of 10 Dec 2026
 
 Commission
 
@@ -5196,7 +5196,7 @@ Of every 100 PROS staked
 
 11 earned in a year
 
-After our commission · as of 8 Dec 2026
+After our commission · as of 10 Dec 2026
 
 Commission
 
@@ -5562,7 +5562,7 @@ Of every 100 STRK staked
 
 6.9 earned in a year
 
-After our commission · as of 9 Dec 2026
+After our commission · as of 10 Dec 2026
 
 Commission
 
@@ -5748,7 +5748,7 @@ Of every 100 SUI staked
 
 1.2 earned in a year
 
-After our commission · as of 8 Dec 2026
+After our commission · as of 10 Dec 2026
 
 Commission
 
@@ -5934,7 +5934,7 @@ Of every 100 SUPRA staked
 
 8 earned in a year
 
-After our commission · as of 7 Dec 2026
+After our commission · as of 10 Dec 2026
 
 Commission
 
@@ -6120,7 +6120,7 @@ Of every 100 LUNA staked
 
 34 earned in a year
 
-After our commission · as of 9 Dec 2026
+After our commission · as of 10 Dec 2026
 
 Commission
 
@@ -6306,7 +6306,7 @@ Of every 100 VARA staked
 
 11.9 earned in a year
 
-After our commission · as of 9 Dec 2026
+After our commission · as of 10 Dec 2026
 
 Commission
 
@@ -6492,7 +6492,7 @@ Of every 100 ZIL staked
 
 9.2 earned in a year
 
-After our commission · as of 8 Dec 2026
+After our commission · as of 10 Dec 2026
 
 Commission
 
@@ -8592,7 +8592,7 @@ Need help? Ask on Discord
 
 URL: https://encapsulate.xyz/guides/pharos-anvita-mate
 
-Stake PROS with Anvita Mate. Sixteen steps across the Anvita Mate app, its page in your browser and the MetaMask extension, one per screen, each with the screen you should be looking at.
+Stake PROS with Anvita Mate. Seventeen steps across the Anvita Mate app, its page in your browser and the MetaMask extension, one per screen, each with the screen you should be looking at.
 
 Encapsulate · Guides
 
@@ -8600,15 +8600,15 @@ Pharos
 
 ### Stake PROS with Anvita Mate
 
-Sixteen steps across the Anvita Mate app, its page in your browser and the MetaMask extension, one per screen, each with the screen you should be looking at.
+Seventeen steps across the Anvita Mate app, its page in your browser and the MetaMask extension, one per screen, each with the screen you should be looking at.
 
-Sixteen screens
+Seventeen screens
 
 Scroll ↓
 
 01
 
-of 16
+of 17
 
 In the Anvita Mate app
 
@@ -8618,7 +8618,7 @@ Anvita Mate is where Pharos Port sends you for native staking: it stakes PROS st
 
 02
 
-of 16
+of 17
 
 In the Anvita Mate app
 
@@ -8628,7 +8628,7 @@ Validators List shows every Pharos validator, with its stake, commission and add
 
 03
 
-of 16
+of 17
 
 In the Anvita Mate app
 
@@ -8638,7 +8638,7 @@ Stake to Encapsulate shows our status and 10.0% commission. Type how much PROS t
 
 04
 
-of 16
+of 17
 
 In the Anvita Mate app
 
@@ -8648,7 +8648,7 @@ Anvita Mate has you sign in your browser, where MetaMask is. Press Open in Brows
 
 05
 
-of 16
+of 17
 
 On Anvita Mate’s browser page
 
@@ -8658,7 +8658,7 @@ Your browser opens Anvita Mate’s page with the same Action, Validator and Amou
 
 06
 
-of 16
+of 17
 
 On Anvita Mate’s browser page
 
@@ -8668,7 +8668,7 @@ With MetaMask picked, press Connect and Sign to Stake at the bottom. MetaMask as
 
 07
 
-of 16
+of 17
 
 In the MetaMask extension
 
@@ -8678,7 +8678,7 @@ MetaMask opens. Type your password and press Unlock.
 
 08
 
-of 16
+of 17
 
 In the MetaMask extension
 
@@ -8688,7 +8688,7 @@ MetaMask shows 127.0.0.1, Anvita Mate’s page, and the account it will connect:
 
 09
 
-of 16
+of 17
 
 In the MetaMask extension
 
@@ -8698,7 +8698,7 @@ MetaMask shows a Signature request on Pharos Mainnet: Pharos Staking asks you to
 
 10
 
-of 16
+of 17
 
 In the MetaMask extension
 
@@ -8708,7 +8708,7 @@ MetaMask shows the transaction request: the PROS you are staking, from 127.0.0.1
 
 11
 
-of 16
+of 17
 
 In the Anvita Mate app
 
@@ -8718,7 +8718,7 @@ Back in Anvita Mate, the Validators List is still open. Press Portfolio to see y
 
 12
 
-of 16
+of 17
 
 In the Anvita Mate app
 
@@ -8728,7 +8728,7 @@ Portfolio shows Encapsulate’s row, with your PROS under Pending until the next
 
 13
 
-of 16
+of 17
 
 In the Anvita Mate app
 
@@ -8738,7 +8738,7 @@ Authorize Auto Compounding names the operator that will compound your rewards on
 
 14
 
-of 16
+of 17
 
 In the Anvita Mate app
 
@@ -8748,7 +8748,7 @@ Sign the Transaction in Your Browser shows Authorize and Encapsulate. Press Open
 
 15
 
-of 16
+of 17
 
 In the MetaMask extension
 
@@ -8758,15 +8758,25 @@ MetaMask shows a second transaction request, from 127.0.0.1 on Pharos Mainnet, w
 
 16
 
-of 16
+of 17
 
 In the Anvita Mate app
 
 #### Check your stake
 
-Back in Portfolio, Encapsulate’s row shows your PROS under Pending and Compounding on, until the date it ends. At the next epoch, within four hours, it moves to Effective Principal. Rewards come every epoch and are added to your stake.
+Back in Portfolio, Encapsulate’s row shows your PROS under Pending and Compounding on, until the date it ends. Your PROS join our stake at the next epoch, within four hours.
 
-Done · 16 of 16
+17
+
+of 17
+
+In the Anvita Mate app
+
+#### Confirm your stake is active
+
+Once the epoch turns, Encapsulate’s row shows your PROS under Effective Principal and none under Pending. Rewards come every epoch, about four hours, and show under Unclaimed Rewards.
+
+Done · 17 of 17
 
 #### Staked with Encapsulate.
 
