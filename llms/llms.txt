@@ -25,7 +25,7 @@ Validator infrastructure for new chains, from the first testnet through mainnet.
 - [Axelar staking](https://encapsulate.xyz/networks/axelar): Stake AXL with Encapsulate on Axelar: 10% commission, 14.6% a year after commission, 7 days unbonding. Non-custodial.
 - [Chain4Energy staking](https://encapsulate.xyz/networks/chain4energy): Stake C4E with Encapsulate on Chain4Energy: 10% commission, 6.3% a year after commission, 21 days unbonding. Non-custodial.
 - [Cosmos Hub staking](https://encapsulate.xyz/networks/cosmos-hub): Stake ATOM with Encapsulate on Cosmos Hub: 10% commission, 17.8% a year after commission, 21 days unbonding. Non-custodial.
-- [EigenCloud staking](https://encapsulate.xyz/networks/eigencloud): Stake EIGEN with Encapsulate on EigenCloud: 10% commission, 8.2% a year after commission, 14 days unbonding. Non-custodial.
+- [EigenCloud staking](https://encapsulate.xyz/networks/eigencloud): Stake EIGEN with Encapsulate on EigenCloud: 10% commission, 9.0% a year after commission, 14 days unbonding. Non-custodial.
 - [Espresso staking](https://encapsulate.xyz/networks/espresso): Stake ESP with Encapsulate on Espresso: 10% commission, 3.6% a year after commission, 7 days unbonding. Non-custodial.
 - [Gitopia staking](https://encapsulate.xyz/networks/gitopia): Stake LORE with Encapsulate on Gitopia: 10% commission, 47.9% a year after commission, 21 days unbonding. Non-custodial.
 - [Gravity Bridge staking](https://encapsulate.xyz/networks/gravity-bridge): Stake GRAV with Encapsulate on Gravity Bridge: 10% commission, 16.0% a year after commission, 21 days unbonding. Non-custodial.
@@ -39,7 +39,7 @@ Validator infrastructure for new chains, from the first testnet through mainnet.
 - [Monad staking](https://encapsulate.xyz/networks/monad): Stake MON with Encapsulate on Monad: 15% commission, 7.1% a year after commission, 4.5–9 hours unbonding. Non-custodial.
 - [NEAR staking](https://encapsulate.xyz/networks/near): Stake NEAR with Encapsulate on NEAR: 5% commission, 4.6% a year after commission, 22–30 hours unbonding. Non-custodial.
 - [Passage staking](https://encapsulate.xyz/networks/passage): Stake PASG with Encapsulate on Passage: 10% commission, 6.5% a year after commission, 21 days unbonding. Non-custodial.
-- [Pharos staking](https://encapsulate.xyz/networks/pharos): Stake PROS with Encapsulate on Pharos: 10% commission, 11.0% a year after commission, 14 days unbonding. Non-custodial.
+- [Pharos staking](https://encapsulate.xyz/networks/pharos): Stake PROS with Encapsulate on Pharos: 10% commission, 10.4% a year after commission, 14 days unbonding. Non-custodial.
 - [Sommelier staking](https://encapsulate.xyz/networks/sommelier): Stake SOMM with Encapsulate on Sommelier: 10% commission, 0% a year after commission, 28 days unbonding. Non-custodial.
 - [Starknet staking](https://encapsulate.xyz/networks/starknet): Stake STRK with Encapsulate on Starknet: 5% commission, 6.9% a year after commission, 7 days unbonding. Non-custodial.
 - [Sui staking](https://encapsulate.xyz/networks/sui): Stake SUI with Encapsulate on Sui: 8% commission, 1.2% a year after commission, no unbonding. Non-custodial.
@@ -78,7 +78,8 @@ Validator infrastructure for new chains, from the first testnet through mainnet.
 - [Starknet staking guide with Braavos](https://encapsulate.xyz/guides/starknet-braavos): Stake STRK with Braavos. Nine steps across Voyager’s staking dashboard and the Braavos extension, one per screen, each with the screen you should be looking at.
 - [Starknet staking guide with Bramble](https://encapsulate.xyz/guides/starknet-bramble): Stake STRK with Bramble. Ten steps in the Bramble extension, one per screen, each with the screen you should be looking at.
 - [Starknet staking guide with Ready X](https://encapsulate.xyz/guides/starknet-ready-x): Stake STRK with Ready X. Nine steps across Voyager’s staking dashboard and the Ready X extension, one per screen, each with the screen you should be looking at.
-- [Sui staking guide](https://encapsulate.xyz/guides/sui): Stake SUI with Slush. Ten steps across SuiVision and the Slush extension, one per screen, each with the screen you should be looking at.
+- [Sui staking guide with Nightly](https://encapsulate.xyz/guides/sui-nightly): Stake SUI with Nightly. Eight steps in the Nightly extension, one per screen, each with the screen you should be looking at.
+- [Sui staking guide with Slush](https://encapsulate.xyz/guides/sui-slush): Stake SUI with Slush. Ten steps across SuiVision and the Slush extension, one per screen, each with the screen you should be looking at.
 - [Supra staking guide](https://encapsulate.xyz/guides/supra): Stake SUPRA with StarKey. Eleven steps in the StarKey extension, one per screen, each with the screen you should be looking at.
 - [Terra staking guide](https://encapsulate.xyz/guides/terra): Delegate LUNA with Keplr. Seven steps across the Keplr extension and its dashboard, one per screen, each with the screen you should be looking at.
 - [Vara staking guide with Polkadot.js](https://encapsulate.xyz/guides/vara-polkadot-js): Stake VARA with Polkadot.js. Seventeen steps across Vara's staking dashboard and the Polkadot.js extension, one per screen, each with the screen you should be looking at.
@@ -135,7 +136,7 @@ Validator infrastructure for new chains, from the first testnet through mainnet.
 
 ## Full text
 
-- [llms-full.txt](https://encapsulate.xyz/llms-full.txt): every page of encapsulate.xyz but the blog posts and the vote record, as Markdown (179 kB, 2026-12-11)
+- [llms-full.txt](https://encapsulate.xyz/llms-full.txt): every page of encapsulate.xyz but the blog posts and the vote record, as Markdown (181 kB, 2026-12-14)
 - [llms-blog.txt](https://encapsulate.xyz/llms-blog.txt): every blog post on encapsulate.xyz/blog, part 1 of 2, as Markdown (235 kB, 2026-12-01)
 - [llms-blog-2.txt](https://encapsulate.xyz/llms-blog-2.txt): every blog post on encapsulate.xyz/blog, part 2 of 2, as Markdown (158 kB, 2026-12-07)
 - [llms-votes.txt](https://encapsulate.xyz/llms-votes.txt): our governance vote record, every vote on encapsulate.xyz/governance/votes, part 1 of 2, as Markdown (247 kB, 2026-12-11)

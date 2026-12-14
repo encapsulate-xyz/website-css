@@ -19,7 +19,7 @@ close #done (anchors.js, 2026-10-23 — `docs/paths-and-404.md`, "Section names"
 | The head's title and Lede | the `Guides Database` row's **Name** (its page title) and **Lede** — Super does not render a row's properties on its own page, so they are read off /guides, as post.js reads the blog index. **Since 2026-10-01 (v346) the title is the Name**: a Title property ("Stake AVAX with Core") had stood beside a Name that drifted ("AVALANCHE", "Delegate ESP with Metamask"), and the /guides picker's answer card, which read the Name, showed the drifted one. Every Title was copied into its Name and Title deleted (`backups/guides-name-title-2026-10-01.json`); guide.js, navbar.js, og_cards.py and the SEO job read Name. Proved on the live site before and after each step (`scratchpad/guidename/`): all 32 guide pages, the picker's card for every chain and the navbar's Learn rows identical but the picker's card, now the guide's title. The 7 guides with no Networks set row (Stargaze, UX, Quicksilver, OmniFlix, Mellow, Namada, Juno) are **Status Concluded** (to be removed — the user; **hidden in Super on 2026-10-30**, 404, `docs/seo.md`); the /guides view lists only Live, so Mellow left it and the picker's counter reads "24 chains · 24 guides" **Mina was missed** (its page was in the trash then, so it kept Name "MINA"; its Title had been "Stake MINA with Auro"): the user put the page back on 2026-10-18 with its old slides, still unconverted, and asked for its properties to match the others — Name "Stake MINA with Auro Wallet" (every guide is "<verb> <TICKER> with <its Wallet Set row's name>"), Status Live → Soon like the other unconverted guides, so the picker no longer offers it; the card and description made again (`og_cards.py guides --only mina`). Its old "View More Guides" heading, linked gallery and button stay on the page (the user: leave it). Old values `backups/mina-guide-2026-10-18.json` |
 | The crumb, "Watch out", "{N} screens", the close band, the Discord line | the **"Guide page copy" toggle on /guides**, `key · value` lines — one place for 33 guides. `{n}` is the step count, `{N}` the same spelled ("Eight screens"), `{next}` and `{chain}` the next guide |
 
-**Converted guides so far: Axelar, Sui (ten steps, SuiVision + Slush), Espresso, Monad (below), Terra, Agoric, NEAR, Lumera,
+**Converted guides so far: Axelar, Sui twice (Slush, ten steps on SuiVision, and Nightly), Espresso, Monad (below), Terra, Agoric, NEAR, Lumera,
 Passage, Gravity Bridge, ixo, Sommelier, IOTA, Mina, Starknet three times (Ready X, Braavos and Bramble), Zilliqa, Cosmos Hub, Pharos (MetaMask and Anvita Mate), Supra, Ika, Vara (SubWallet and Polkadot.js), Chain4Energy and Avail** (2026-10-22: Starknet, nine steps on Voyager's
 Staking Dashboard (voyager.online) with the **Ready X** extension — Ready's browser wallet, once Argent X; "Ready X" is
 its name in the Chrome Web Store and in Voyager's wallet list, so the guide is "Stake STRK with Ready X" (the team had
@@ -196,6 +196,37 @@ made in Super with its canonical line, the card was made, and indexing was reque
 built, seventeen steps linked, `#step-4` lands, the head shows Vara and Polkadot.js, every Watch out and the address
 pressed at 1440 and 390. Old values `backups/stake-vara-with-polkadotjs-guide-2026-12-07.json`, the read-back
 `backups/stake-vara-with-polkadot-js-guide-2026-12-07.json`.
+
+**Sui's second guide (2026-12-14): "Stake SUI with Nightly", eight steps in the Nightly extension**,
+/guides/sui-nightly. The user: "add isntrcutons for sui new guide". The team made the row ("Stake Sui with Nightly", Soon,
+Step 8, Time 4, the template's Lede, no Networks set or Wallet Set) with eight captures of Nightly's side panel at
+720 × 1576, the house frame, and their own step names; step 6 had no Step number. Nightly was the second Sui wallet
+recommended on 2026-12-09 (listed on sui.io's Get Started page).
+
+- **Staking is in the wallet**, as Bramble's: Stake on the home screen opens Regular staking **on a validator Nightly
+  picks** (InfStones in the captures), so step 3's Watch says to change it; Change Validator → Choose a Validator,
+  whose search finds us by "enca"; Create position; "Successfully staked"; Stake again shows Active positions, Total
+  staked (SUI). **No confirm screen**: the captures go from Create position straight to the success screen, so step 5's
+  Watch is the last-chance check. Nightly's extension is not installed on this Mac, so that rests on the captures.
+- **Read on-chain** (graphql.mainnet.sui.io, `StakingRequestEvent`): the team's stake is
+  `5viKJVt8Dg2MWoyzyyADd5MQbcaJjZXynNUj3Q1wK4jA`, 2026-12-11 11:15 UTC, epoch 1338, 10 SUI from
+  `0xeac32a78…1a4209ec` to our validator, one `0x3::sui_system::request_add_stake` call (Sui's own staking, the StakedSui
+  stays in the wallet). Gas 100,000 computation + 888,166,400 storage − 887,773,614 rebate = 0.000492786 SUI, exactly the
+  Fee line on step 5's capture, so the Watch quotes "0.0005 SUI". The balance fell 12.332473 → 2.331981 (step 7). Sui's
+  JSON-RPC (publicnode) is retired in favour of gRPC; GraphQL answers the events and the transaction.
+- **The wallet is "Nightly"**: a new Wallet Set row, its glyph the fox head of nightly.app's own `logo.svg` (the
+  wordmark cropped off by the viewBox, fill set to black), `make_glyph.py`, alpha mode, 11.0%. Surface "In the Nightly
+  extension", linked to https://nightly.app/.
+- **Two paths, as Starknet's, Vara's and Pharos's**: the Slush page moved to /guides/sui-slush (`update_page` path with
+  `createRedirects`, its canonical head rewritten), the new one is /guides/sui-nightly with its canonical line, and
+  **/guides/sui 308s to Slush**. `meta:title` "Sui staking guide with <wallet> - Encapsulate" on each (Slush's had been
+  "Sui staking guide - Encapsulate"). The chain page's button stays "Delegate with Slush" and now links /guides/sui-slush.
+
+The row got Name "Stake SUI with Nightly", Step 8, Time 4, "Eight steps in the Nightly extension …", its links to Sui and
+Nightly, and went Live; the card made by site-data's content job. Checked live: built, eight steps linked, `#step-4`
+lands, the head shows Sui with the fox, every Watch out and the address pressed at 1440 and 390, /guides#sui offers
+Nightly and Slush ("29 chains · 28 guides"); Slush still builds at its new path (ten linked). Indexing requested for both
+paths. Old values `backups/stake-sui-with-nightly-guide-2026-12-14.json`, the read-back `…-2026-12-14-2.json`.
 
 **Pharos's second guide (2026-12-08): "Stake PROS with Anvita Mate", seventeen steps (sixteen until 2026-12-11) in the Anvita Mate app, its page in
 your browser and the MetaMask extension**, /guides/pharos-anvita-mate. The user: "add instrctuiosnf or anvita mate pharos

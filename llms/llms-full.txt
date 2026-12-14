@@ -2,7 +2,7 @@
 
 > We run validators on public blockchains, from testnet to mainnet. Stake with us, or book a call if your network is launching.
 
-As Markdown, as it reads on 2026-12-11. The index of the site is https://encapsulate.xyz/llms.txt.
+As Markdown, as it reads on 2026-12-14. The index of the site is https://encapsulate.xyz/llms.txt.
 
 ## Encapsulate - Validators for networks we believe in
 
@@ -20,7 +20,7 @@ Validator infrastructure for new chains, from the first testnet through mainnet.
 
 01 / 04 · Staked
 
-#### $46,954,128
+#### $48,244,106
 
 Under management by
 
@@ -38,7 +38,7 @@ Mainnet validator, in the active set.
 
 02 / 04 · Delegators
 
-#### 14,205
+#### 14,229
 
 delegators
 
@@ -1068,7 +1068,7 @@ Avalanche
 
 Lido DVT
 
-2.8%
+2.3%
 
 Monad
 
@@ -1084,15 +1084,15 @@ Sui
 
 Axelar
 
-14.6%
+15.4%
 
 Cosmos Hub
 
-17.8%
+16.8%
 
 EigenCloud
 
-8.2%
+9.0%
 
 IOTA
 
@@ -1106,11 +1106,11 @@ Starknet
 
 Terra
 
-34.0%
+34.7%
 
 Zilliqa
 
-9.2%
+9.7%
 
 Avail
 
@@ -1126,7 +1126,7 @@ Ika
 
 Pharos
 
-11.0%
+10.4%
 
 Supra
 
@@ -1158,11 +1158,11 @@ humans.ai
 
 ixo
 
-18.4%
+16.9%
 
 Lumera
 
-48.4%
+38.5%
 
 Passage
 
@@ -1292,7 +1292,7 @@ Of every 100 BLD staked
 
 6.9 earned in a year
 
-After our commission · as of 10 Dec 2026
+After our commission · as of 11 Dec 2026
 
 Commission
 
@@ -1312,9 +1312,9 @@ Unbonding
 
 How long to withdraw
 
-Withdraw today · 11 Dec
+Withdraw today · 14 Dec
 
-In your wallet · 1 Jan
+In your wallet · 4 Jan
 
 Live dates
 
@@ -1326,7 +1326,7 @@ Since we joined
 
 Launch
 
-8 months
+9 months
 
 Today
 
@@ -1480,7 +1480,7 @@ Of every 100 ALTHEA staked
 
 24 earned in a year
 
-After our commission · as of 10 Dec 2026
+After our commission · as of 12 Dec 2026
 
 Commission
 
@@ -1500,9 +1500,9 @@ Unbonding
 
 How long to withdraw
 
-Withdraw today · 11 Dec
+Withdraw today · 14 Dec
 
-In your wallet · 1 Jan
+In your wallet · 4 Jan
 
 Live dates
 
@@ -1688,9 +1688,9 @@ Unbonding
 
 How long to withdraw
 
-Withdraw today · 11 Dec
+Withdraw today · 14 Dec
 
-In your wallet · 8 Jan
+In your wallet · 11 Jan
 
 Live dates
 
@@ -1874,9 +1874,9 @@ Staking period
 
 Locked for the period you choose
 
-Withdraw today · 11 Dec
+Withdraw today · 14 Dec
 
-The shortest period ends · 25 Dec
+The shortest period ends · 28 Dec
 
 Live dates · the shortest period, 2 weeks
 
@@ -2040,7 +2040,7 @@ Of every 100 AXL staked
 
 14.6 earned in a year
 
-After our commission · as of 10 Dec 2026
+After our commission · as of 11 Dec 2026
 
 Commission
 
@@ -2060,9 +2060,9 @@ Unbonding
 
 How long to withdraw
 
-Withdraw today · 11 Dec
+Withdraw today · 14 Dec
 
-In your wallet · 18 Dec
+In your wallet · 21 Dec
 
 Live dates
 
@@ -2246,9 +2246,9 @@ Unbonding
 
 How long to withdraw
 
-Withdraw today · 11 Dec
+Withdraw today · 14 Dec
 
-In your wallet · 1 Jan
+In your wallet · 4 Jan
 
 Live dates
 
@@ -2434,9 +2434,9 @@ Unbonding
 
 How long to withdraw
 
-Withdraw today · 11 Dec
+Withdraw today · 14 Dec
 
-In your wallet · 1 Jan
+In your wallet · 4 Jan
 
 Live dates
 
@@ -2576,7 +2576,7 @@ Vara
 
 URL: https://encapsulate.xyz/networks/eigencloud
 
-Stake EIGEN with Encapsulate on EigenCloud: 10% commission, 8.2% a year after commission, 14 days unbonding. Non-custodial.
+Stake EIGEN with Encapsulate on EigenCloud: 10% commission, 9.0% a year after commission, 14 days unbonding. Non-custodial.
 
 ### EigenCloud
 
@@ -2592,15 +2592,15 @@ The terms
 
 Reward rate
 
-8.2%
+9.0%
 
 Set by the chain, not by us
 
 Of every 100 EIGEN staked
 
-8.2 earned in a year
+9 earned in a year
 
-After our commission · as of 10 Dec 2026
+After our commission · as of 12 Dec 2026
 
 Commission
 
@@ -2620,9 +2620,9 @@ Unbonding
 
 How long to withdraw
 
-Withdraw today · 11 Dec
+Withdraw today · 14 Dec
 
-In your wallet · 25 Dec
+In your wallet · 28 Dec
 
 Live dates
 
@@ -2654,23 +2654,23 @@ Horizon
 
 Not compounded — EigenCloud pays rewards to a claimable balance. After our 10% commission. An estimate at today’s rate, which the chain can change.
 
-1,082
+1,090
 
 Year 1
 
-1,164
+1,180
 
 Year 2
 
-1,246
+1,270
 
 Year 3
 
-1,328
+1,360
 
 Year 4
 
-1,410
+1,450
 
 Year 5
 
@@ -2786,7 +2786,7 @@ Of every 100 ESP staked
 
 3.6 earned in a year
 
-After our commission · as of 8 Dec 2026
+After our commission · as of 11 Dec 2026
 
 Commission
 
@@ -2806,9 +2806,9 @@ Unbonding
 
 How long to withdraw
 
-Withdraw today · 11 Dec
+Withdraw today · 14 Dec
 
-In your wallet · 18 Dec
+In your wallet · 21 Dec
 
 Live dates
 
@@ -2992,9 +2992,9 @@ Unbonding
 
 How long to withdraw
 
-Withdraw today · 11 Dec
+Withdraw today · 14 Dec
 
-In your wallet · 1 Jan
+In your wallet · 4 Jan
 
 Live dates
 
@@ -3180,9 +3180,9 @@ Unbonding
 
 How long to withdraw
 
-Withdraw today · 11 Dec
+Withdraw today · 14 Dec
 
-In your wallet · 1 Jan
+In your wallet · 4 Jan
 
 Live dates
 
@@ -3368,9 +3368,9 @@ Unbonding
 
 How long to withdraw
 
-Withdraw today · 11 Dec
+Withdraw today · 14 Dec
 
-In your wallet · 25 Dec
+In your wallet · 28 Dec
 
 Live dates
 
@@ -3536,7 +3536,7 @@ Of every 100 IKA staked
 
 13.2 earned in a year
 
-After our commission · as of 10 Dec 2026
+After our commission · as of 12 Dec 2026
 
 Commission
 
@@ -3556,9 +3556,9 @@ Unbonding
 
 How long to withdraw
 
-Withdraw today · 11 Dec
+Withdraw today · 14 Dec
 
-In your wallet · 13 Dec
+In your wallet · 15 Dec
 
 Live dates
 
@@ -3722,7 +3722,7 @@ Of every 100 IOTA staked
 
 11.4 earned in a year
 
-After our commission · as of 10 Dec 2026
+After our commission · as of 11 Dec 2026
 
 Commission
 
@@ -3742,9 +3742,9 @@ None
 
 How long to withdraw
 
-Withdraw today · 11 Dec
+Withdraw today · 14 Dec
 
-In your wallet · 11 Dec
+In your wallet · 14 Dec
 
 Live dates
 
@@ -3908,7 +3908,7 @@ Of every 100 IXO staked
 
 18.4 earned in a year
 
-After our commission · as of 10 Dec 2026
+After our commission · as of 11 Dec 2026
 
 Commission
 
@@ -3928,9 +3928,9 @@ Unbonding
 
 How long to withdraw
 
-Withdraw today · 11 Dec
+Withdraw today · 14 Dec
 
-In your wallet · 1 Jan
+In your wallet · 4 Jan
 
 Live dates
 
@@ -4136,9 +4136,9 @@ Unbonding
 
 Lido’s withdrawal queue
 
-Withdraw today · 11 Dec
+Withdraw today · 14 Dec
 
-In your wallet · 16 Dec
+In your wallet · 19 Dec
 
 Live dates
 
@@ -4322,9 +4322,9 @@ Unbonding
 
 How long to withdraw
 
-Withdraw today · 11 Dec
+Withdraw today · 14 Dec
 
-In your wallet · 1 Jan
+In your wallet · 4 Jan
 
 Live dates
 
@@ -4336,7 +4336,7 @@ Since we joined
 
 Launch
 
-15 months
+16 months
 
 Today
 
@@ -4504,9 +4504,9 @@ None
 
 How long to withdraw
 
-Withdraw today · 11 Dec
+Withdraw today · 14 Dec
 
-In your wallet · 11 Dec
+In your wallet · 14 Dec
 
 Live dates
 
@@ -4656,9 +4656,9 @@ Unbonding
 
 How long to withdraw
 
-Withdraw today · 11 Dec
+Withdraw today · 14 Dec
 
-In your wallet · 12 Dec
+In your wallet · 14 Dec
 
 Live dates
 
@@ -4842,9 +4842,9 @@ Unbonding
 
 How long to withdraw
 
-Withdraw today · 11 Dec
+Withdraw today · 14 Dec
 
-In your wallet · 13 Dec
+In your wallet · 15 Dec
 
 Live dates
 
@@ -5028,9 +5028,9 @@ Unbonding
 
 How long to withdraw
 
-Withdraw today · 11 Dec
+Withdraw today · 14 Dec
 
-In your wallet · 1 Jan
+In your wallet · 4 Jan
 
 Live dates
 
@@ -5172,7 +5172,7 @@ Vara
 
 URL: https://encapsulate.xyz/networks/pharos
 
-Stake PROS with Encapsulate on Pharos: 10% commission, 11.0% a year after commission, 14 days unbonding. Non-custodial.
+Stake PROS with Encapsulate on Pharos: 10% commission, 10.4% a year after commission, 14 days unbonding. Non-custodial.
 
 ### Pharos
 
@@ -5188,15 +5188,15 @@ The terms
 
 Reward rate
 
-11.0%
+10.4%
 
 Set by the chain, not by us
 
 Of every 100 PROS staked
 
-11 earned in a year
+10.4 earned in a year
 
-After our commission · as of 10 Dec 2026
+After our commission · as of 11 Dec 2026
 
 Commission
 
@@ -5216,9 +5216,9 @@ Unbonding
 
 How long to withdraw
 
-Withdraw today · 11 Dec
+Withdraw today · 14 Dec
 
-In your wallet · 25 Dec
+In your wallet · 28 Dec
 
 Live dates
 
@@ -5250,23 +5250,23 @@ Horizon
 
 Not compounded — Pharos pays rewards to a claimable balance. After our 10% commission. An estimate at today’s rate, which the chain can change.
 
-1,110
+1,104
 
 Year 1
 
-1,220
+1,208
 
 Year 2
 
-1,330
+1,312
 
 Year 3
 
-1,440
+1,416
 
 Year 4
 
-1,550
+1,520
 
 Year 5
 
@@ -5402,9 +5402,9 @@ Unbonding
 
 How long to withdraw
 
-Withdraw today · 11 Dec
+Withdraw today · 14 Dec
 
-In your wallet · 8 Jan
+In your wallet · 11 Jan
 
 Live dates
 
@@ -5582,9 +5582,9 @@ Unbonding
 
 How long to withdraw
 
-Withdraw today · 11 Dec
+Withdraw today · 14 Dec
 
-In your wallet · 18 Dec
+In your wallet · 21 Dec
 
 Live dates
 
@@ -5730,7 +5730,7 @@ Stake SUI with Encapsulate on Sui: 8% commission, 1.2% a year after commission, 
 
 Delegate in two minutes. Your keys never leave your wallet; rewards land every epoch, about 24 hours.
 
-[Delegate with Slush](https://encapsulate.xyz/guides/sui)
+[Delegate with Slush](https://encapsulate.xyz/guides/sui-slush)
 
 [Our validator](https://suiscan.xyz/mainnet/validator/0x01d03daf1dc3540b62014b0a6837f21ba72bf9218d6c4b3a2ee65465dde26ff7)
 
@@ -5748,7 +5748,7 @@ Of every 100 SUI staked
 
 1.2 earned in a year
 
-After our commission · as of 10 Dec 2026
+After our commission · as of 13 Dec 2026
 
 Commission
 
@@ -5768,9 +5768,9 @@ None
 
 How long to withdraw
 
-Withdraw today · 11 Dec
+Withdraw today · 14 Dec
 
-In your wallet · 11 Dec
+In your wallet · 14 Dec
 
 Live dates
 
@@ -5934,7 +5934,7 @@ Of every 100 SUPRA staked
 
 8 earned in a year
 
-After our commission · as of 10 Dec 2026
+After our commission · as of 12 Dec 2026
 
 Commission
 
@@ -5954,9 +5954,9 @@ Up to 48 hours
 
 How long to withdraw
 
-Withdraw today · 11 Dec
+Withdraw today · 14 Dec
 
-In your wallet · 13 Dec
+In your wallet · 16 Dec
 
 Live dates
 
@@ -6120,7 +6120,7 @@ Of every 100 LUNA staked
 
 34 earned in a year
 
-After our commission · as of 10 Dec 2026
+After our commission · as of 11 Dec 2026
 
 Commission
 
@@ -6140,9 +6140,9 @@ Unbonding
 
 How long to withdraw
 
-Withdraw today · 11 Dec
+Withdraw today · 14 Dec
 
-In your wallet · 1 Jan
+In your wallet · 4 Jan
 
 Live dates
 
@@ -6326,9 +6326,9 @@ Unbonding
 
 How long to withdraw
 
-Withdraw today · 11 Dec
+Withdraw today · 14 Dec
 
-In your wallet · 18 Dec
+In your wallet · 21 Dec
 
 Live dates
 
@@ -6492,7 +6492,7 @@ Of every 100 ZIL staked
 
 9.2 earned in a year
 
-After our commission · as of 10 Dec 2026
+After our commission · as of 12 Dec 2026
 
 Commission
 
@@ -6512,9 +6512,9 @@ About 6 days
 
 How long to withdraw
 
-Withdraw today · 11 Dec
+Withdraw today · 14 Dec
 
-In your wallet · 17 Dec
+In your wallet · 20 Dec
 
 Live dates
 
@@ -6680,7 +6680,7 @@ Pick a chain to start.
 
 Encapsulate · Staking guides
 
-29 chains · 27 guides
+29 chains · 28 guides
 
 ## Agoric staking guide
 
@@ -7998,9 +7998,9 @@ Done · 7 of 7
 
 #### Staked with Encapsulate.
 
-Rewards start once your stake is active. Next up: Stake STRK with Bramble.
+Rewards start once your stake is active. Next up: Stake SUI with Nightly.
 
-Next: Starknet
+Next: Sui
 
 All guides
 
@@ -9410,9 +9410,121 @@ Starknet’s terms and common questions
 
 Need help? Ask on Discord
 
-## Sui staking guide
+## Sui staking guide with Nightly
 
-URL: https://encapsulate.xyz/guides/sui
+URL: https://encapsulate.xyz/guides/sui-nightly
+
+Stake SUI with Nightly. Eight steps in the Nightly extension, one per screen, each with the screen you should be looking at.
+
+Encapsulate · Guides
+
+Sui
+
+### Stake SUI with Nightly
+
+Eight steps in the Nightly extension, one per screen, each with the screen you should be looking at.
+
+Eight screens
+
+Scroll ↓
+
+01
+
+of 8
+
+In the Nightly extension
+
+#### Unlock Nightly
+
+Open the Nightly extension. Type your password and press Unlock.
+
+02
+
+of 8
+
+In the Nightly extension
+
+#### Press Stake
+
+The home screen shows your Sui account and its tokens, SUI among them. Press Stake.
+
+03
+
+of 8
+
+In the Nightly extension
+
+#### Press Change Validator
+
+Regular staking opens on a validator Nightly picks, InfStones here, with its commission and the minimum. Press Change Validator.
+
+04
+
+of 8
+
+In the Nightly extension
+
+#### Find Encapsulate
+
+Choose a Validator lists every Sui validator. Type encapsulate in the search and press our row.
+
+05
+
+of 8
+
+In the Nightly extension
+
+#### Enter an amount
+
+Regular staking now names Encapsulate, with our 8% commission and the 1 SUI minimum. Type how much SUI to stake and press Create position.
+
+06
+
+of 8
+
+In the Nightly extension
+
+#### Close the confirmation
+
+Nightly says Successfully staked. Show in explorer opens the transaction; press Close.
+
+07
+
+of 8
+
+In the Nightly extension
+
+#### Press Stake again
+
+Back on the home screen, your SUI is lower by the amount and the fee. Press Stake again.
+
+08
+
+of 8
+
+In the Nightly extension
+
+#### Check your stake
+
+Regular staking opens on Nightly’s pick again, and under Active positions, Total staked (SUI) now counts your SUI. Your stake becomes active at the next epoch, within about 24 hours, and its rewards are added to it every epoch.
+
+Done · 8 of 8
+
+#### Staked with Encapsulate.
+
+Rewards start once your stake is active. Next up: Stake STRK with Bramble.
+
+Next: Starknet
+
+All guides
+
+Sui’s terms and common questions
+
+Need help? Ask on Discord
+
+## Sui staking guide with Slush
+
+URL: https://encapsulate.xyz/guides/sui-slush
 
 Stake SUI with Slush. Ten steps across SuiVision and the Slush extension, one per screen, each with the screen you should be looking at.
 
