@@ -20,7 +20,7 @@ Validator infrastructure for new chains, from the first testnet through mainnet.
 
 01 / 04 · Staked
 
-#### $48,244,106
+#### $48,491,409
 
 Under management by
 
@@ -1292,7 +1292,7 @@ Of every 100 BLD staked
 
 6.9 earned in a year
 
-After our commission · as of 11 Dec 2026
+After our commission · as of 13 Dec 2026
 
 Commission
 
@@ -1480,7 +1480,7 @@ Of every 100 ALTHEA staked
 
 24 earned in a year
 
-After our commission · as of 12 Dec 2026
+After our commission · as of 13 Dec 2026
 
 Commission
 
@@ -1668,7 +1668,7 @@ Of every 100 AVAIL staked
 
 8.2 earned in a year
 
-After our commission · as of 10 Dec 2026
+After our commission · as of 13 Dec 2026
 
 Commission
 
@@ -1854,7 +1854,7 @@ Of every 100 AVAX staked
 
 4.2 earned in a year
 
-After our commission · as of 10 Dec 2026
+After our commission · as of 13 Dec 2026
 
 Commission
 
@@ -2016,7 +2016,7 @@ Vara
 
 URL: https://encapsulate.xyz/networks/axelar
 
-Stake AXL with Encapsulate on Axelar: 10% commission, 14.6% a year after commission, 7 days unbonding. Non-custodial.
+Stake AXL with Encapsulate on Axelar: 10% commission, 15.4% a year after commission, 7 days unbonding. Non-custodial.
 
 ### Axelar
 
@@ -2032,15 +2032,15 @@ The terms
 
 Reward rate
 
-14.6%
+15.4%
 
 Set by the chain, not by us
 
 Of every 100 AXL staked
 
-14.6 earned in a year
+15.4 earned in a year
 
-After our commission · as of 11 Dec 2026
+After our commission · as of 13 Dec 2026
 
 Commission
 
@@ -2094,23 +2094,23 @@ Horizon
 
 Not compounded — Axelar pays rewards to a claimable balance. After our 10% commission. An estimate at today’s rate, which the chain can change.
 
-1,146
+1,154
 
 Year 1
 
-1,292
+1,308
 
 Year 2
 
-1,438
+1,462
 
 Year 3
 
-1,584
+1,616
 
 Year 4
 
-1,730
+1,770
 
 Year 5
 
@@ -2226,7 +2226,7 @@ Of every 100 C4E staked
 
 6.3 earned in a year
 
-After our commission · as of 10 Dec 2026
+After our commission · as of 13 Dec 2026
 
 Commission
 
@@ -2390,7 +2390,7 @@ Vara
 
 URL: https://encapsulate.xyz/networks/cosmos-hub
 
-Stake ATOM with Encapsulate on Cosmos Hub: 10% commission, 17.8% a year after commission, 21 days unbonding. Non-custodial.
+Stake ATOM with Encapsulate on Cosmos Hub: 10% commission, 16.8% a year after commission, 21 days unbonding. Non-custodial.
 
 ### Cosmos Hub
 
@@ -2406,15 +2406,15 @@ The terms
 
 Reward rate
 
-17.8%
+16.8%
 
 Set by the chain, not by us
 
 Of every 100 ATOM staked
 
-17.8 earned in a year
+16.8 earned in a year
 
-After our commission · as of 10 Dec 2026
+After our commission · as of 13 Dec 2026
 
 Commission
 
@@ -2468,23 +2468,23 @@ Horizon
 
 Not compounded — Cosmos Hub pays rewards to a claimable balance. After our 10% commission. An estimate at today’s rate, which the chain can change.
 
-1,178
+1,168
 
 Year 1
 
-1,356
+1,336
 
 Year 2
 
-1,534
+1,504
 
 Year 3
 
-1,712
+1,672
 
 Year 4
 
-1,890
+1,840
 
 Year 5
 
@@ -2786,7 +2786,7 @@ Of every 100 ESP staked
 
 3.6 earned in a year
 
-After our commission · as of 11 Dec 2026
+After our commission · as of 13 Dec 2026
 
 Commission
 
@@ -2972,7 +2972,7 @@ Of every 100 LORE staked
 
 47.9 earned in a year
 
-After our commission · as of 10 Dec 2026
+After our commission · as of 13 Dec 2026
 
 Commission
 
@@ -3160,7 +3160,7 @@ Of every 100 GRAV staked
 
 16 earned in a year
 
-After our commission · as of 10 Dec 2026
+After our commission · as of 12 Dec 2026
 
 Commission
 
@@ -3348,7 +3348,7 @@ Of every 100 HEART staked
 
 46.4 earned in a year
 
-After our commission · as of 10 Dec 2026
+After our commission · as of 13 Dec 2026
 
 Commission
 
@@ -3536,7 +3536,7 @@ Of every 100 IKA staked
 
 13.2 earned in a year
 
-After our commission · as of 12 Dec 2026
+After our commission · as of 13 Dec 2026
 
 Commission
 
@@ -3558,7 +3558,7 @@ How long to withdraw
 
 Withdraw today · 14 Dec
 
-In your wallet · 15 Dec
+In your wallet · 16 Dec
 
 Live dates
 
@@ -3722,7 +3722,7 @@ Of every 100 IOTA staked
 
 11.4 earned in a year
 
-After our commission · as of 11 Dec 2026
+After our commission · as of 13 Dec 2026
 
 Commission
 
@@ -3884,7 +3884,7 @@ Vara
 
 URL: https://encapsulate.xyz/networks/ixo
 
-Stake IXO with Encapsulate on ixo: 10% commission, 18.4% a year after commission, 21 days unbonding. Non-custodial.
+Stake IXO with Encapsulate on ixo: 10% commission, 16.9% a year after commission, 21 days unbonding. Non-custodial.
 
 ### ixo
 
@@ -3900,15 +3900,15 @@ The terms
 
 Reward rate
 
-18.4%
+16.9%
 
 Set by the chain, not by us
 
 Of every 100 IXO staked
 
-18.4 earned in a year
+16.9 earned in a year
 
-After our commission · as of 11 Dec 2026
+After our commission · as of 13 Dec 2026
 
 Commission
 
@@ -3962,23 +3962,23 @@ Horizon
 
 Not compounded — ixo pays rewards to a claimable balance. After our 10% commission. An estimate at today’s rate, which the chain can change.
 
-1,184
+1,169
 
 Year 1
 
-1,368
+1,338
 
 Year 2
 
-1,552
+1,507
 
 Year 3
 
-1,736
+1,676
 
 Year 4
 
-1,920
+1,845
 
 Year 5
 
@@ -4072,7 +4072,7 @@ Vara
 
 URL: https://encapsulate.xyz/networks/lido-dvt
 
-Stake ETH through Lido DVT with Encapsulate: 500 validators, 10% fee in all, 2.8% a year after fees, 1–5 days to unstake.
+Stake ETH through Lido DVT with Encapsulate: 500 validators, 10% fee in all, 2.3% a year after fees, 1–5 days to unstake.
 
 ### Lido DVT
 
@@ -4108,15 +4108,15 @@ The terms
 
 Reward rate
 
-2.8%
+2.3%
 
 Set by the chain, not by us
 
 Of every 100 ETH staked
 
-2.8 earned in a year
+2.3 earned in a year
 
-After Lido’s fee · as of 10 Dec 2026
+After Lido’s fee · as of 13 Dec 2026
 
 Lido’s fee
 
@@ -4170,23 +4170,23 @@ Horizon
 
 Compounded daily — your stETH balance grows as Lido adds rewards. After Lido’s 10% fee. An estimate at today’s rate, which the chain can change.
 
-1,028
+1,023
 
 Year 1
 
-1,056
+1,046
 
 Year 2
 
-1,084
+1,069
 
 Year 3
 
-1,112
+1,092
 
 Year 4
 
-1,140
+1,115
 
 Year 5
 
@@ -4278,7 +4278,7 @@ Vara
 
 URL: https://encapsulate.xyz/networks/lumera
 
-Stake LUME with Encapsulate on Lumera: 10% commission, 48.4% a year after commission, 21 days unbonding. Non-custodial.
+Stake LUME with Encapsulate on Lumera: 10% commission, 38.5% a year after commission, 21 days unbonding. Non-custodial.
 
 ### Lumera
 
@@ -4294,15 +4294,15 @@ The terms
 
 Reward rate
 
-48.4%
+38.5%
 
 Set by the chain, not by us
 
 Of every 100 LUME staked
 
-48.4 earned in a year
+38.5 earned in a year
 
-After our commission · as of 9 Dec 2026
+After our commission · as of 13 Dec 2026
 
 Commission
 
@@ -4356,23 +4356,23 @@ Horizon
 
 Not compounded — Lumera pays rewards to a claimable balance. After our 10% commission. An estimate at today’s rate, which the chain can change.
 
-1,484
+1,385
 
 Year 1
 
-1,968
+1,770
 
 Year 2
 
-2,452
+2,155
 
 Year 3
 
-2,936
+2,540
 
 Year 4
 
-3,420
+2,925
 
 Year 5
 
@@ -4636,7 +4636,7 @@ Of every 100 MON staked
 
 7.1 earned in a year
 
-After our commission · as of 10 Dec 2026
+After our commission · as of 13 Dec 2026
 
 Commission
 
@@ -4658,7 +4658,7 @@ How long to withdraw
 
 Withdraw today · 14 Dec
 
-In your wallet · 14 Dec
+In your wallet · 15 Dec
 
 Live dates
 
@@ -4804,7 +4804,7 @@ Stake NEAR with Encapsulate on NEAR: 5% commission, 4.6% a year after commission
 
 Delegate in two minutes. Your keys never leave your wallet; rewards land every epoch, about 7 hours.
 
-[Delegate with Meteor](https://encapsulate.xyz/guides/near)
+[Delegate with Meteor](https://encapsulate.xyz/guides/near-meteor)
 
 [Our validator](https://nearblocks.io/node-explorer/encapsulate.pool.near)
 
@@ -4822,7 +4822,7 @@ Of every 100 NEAR staked
 
 4.6 earned in a year
 
-After our commission · as of 10 Dec 2026
+After our commission · as of 13 Dec 2026
 
 Commission
 
@@ -4844,7 +4844,7 @@ How long to withdraw
 
 Withdraw today · 14 Dec
 
-In your wallet · 15 Dec
+In your wallet · 16 Dec
 
 Live dates
 
@@ -5008,7 +5008,7 @@ Of every 100 PASG staked
 
 6.5 earned in a year
 
-After our commission · as of 10 Dec 2026
+After our commission · as of 13 Dec 2026
 
 Commission
 
@@ -5196,7 +5196,7 @@ Of every 100 PROS staked
 
 10.4 earned in a year
 
-After our commission · as of 11 Dec 2026
+After our commission · as of 13 Dec 2026
 
 Commission
 
@@ -5562,7 +5562,7 @@ Of every 100 STRK staked
 
 6.9 earned in a year
 
-After our commission · as of 10 Dec 2026
+After our commission · as of 13 Dec 2026
 
 Commission
 
@@ -5934,7 +5934,7 @@ Of every 100 SUPRA staked
 
 8 earned in a year
 
-After our commission · as of 12 Dec 2026
+After our commission · as of 13 Dec 2026
 
 Commission
 
@@ -6096,7 +6096,7 @@ Vara
 
 URL: https://encapsulate.xyz/networks/terra
 
-Stake LUNA with Encapsulate on Terra: 10% commission, 34.0% a year after commission, 21 days unbonding. Non-custodial.
+Stake LUNA with Encapsulate on Terra: 10% commission, 34.7% a year after commission, 21 days unbonding. Non-custodial.
 
 ### Terra
 
@@ -6112,15 +6112,15 @@ The terms
 
 Reward rate
 
-34.0%
+34.7%
 
 Set by the chain, not by us
 
 Of every 100 LUNA staked
 
-34 earned in a year
+34.7 earned in a year
 
-After our commission · as of 11 Dec 2026
+After our commission · as of 13 Dec 2026
 
 Commission
 
@@ -6174,23 +6174,23 @@ Horizon
 
 Not compounded — Terra pays rewards to a claimable balance. After our 10% commission. An estimate at today’s rate, which the chain can change.
 
-1,340
+1,347
 
 Year 1
 
-1,680
+1,694
 
 Year 2
 
-2,020
+2,041
 
 Year 3
 
-2,360
+2,388
 
 Year 4
 
-2,700
+2,735
 
 Year 5
 
@@ -6306,7 +6306,7 @@ Of every 100 VARA staked
 
 11.9 earned in a year
 
-After our commission · as of 10 Dec 2026
+After our commission · as of 13 Dec 2026
 
 Commission
 
@@ -6468,7 +6468,7 @@ Supra
 
 URL: https://encapsulate.xyz/networks/zilliqa
 
-Stake ZIL with Encapsulate on Zilliqa: 8% commission, 9.2% a year after commission, about 6 days unbonding. Non-custodial.
+Stake ZIL with Encapsulate on Zilliqa: 8% commission, 9.7% a year after commission, about 6 days unbonding. Non-custodial.
 
 ### Zilliqa
 
@@ -6484,15 +6484,15 @@ The terms
 
 Reward rate
 
-9.2%
+9.7%
 
 Set by the chain, not by us
 
 Of every 100 ZIL staked
 
-9.2 earned in a year
+9.7 earned in a year
 
-After our commission · as of 12 Dec 2026
+After our commission · as of 13 Dec 2026
 
 Commission
 
@@ -6546,23 +6546,23 @@ Horizon
 
 Compounded every block — each encapZIL is worth more ZIL as rewards land. After our 8% commission. An estimate at today’s rate, which the chain can change.
 
-1,092
+1,097
 
 Year 1
 
-1,184
+1,194
 
 Year 2
 
-1,276
+1,291
 
 Year 3
 
-1,368
+1,388
 
 Year 4
 
-1,460
+1,485
 
 Year 5
 
@@ -6680,7 +6680,7 @@ Pick a chain to start.
 
 Encapsulate · Staking guides
 
-29 chains · 28 guides
+29 chains · 29 guides
 
 ## Agoric staking guide
 
@@ -7998,9 +7998,9 @@ Done · 7 of 7
 
 #### Staked with Encapsulate.
 
-Rewards start once your stake is active. Next up: Stake SUI with Nightly.
+Rewards start once your stake is active. Next up: Stake NEAR with Intear.
 
-Next: Sui
+Next: NEAR
 
 All guides
 
@@ -8374,9 +8374,111 @@ Monad’s terms and common questions
 
 Need help? Ask on Discord
 
-## Near staking guide
+## NEAR staking guide with Intear
 
-URL: https://encapsulate.xyz/guides/near
+URL: https://encapsulate.xyz/guides/near-intear
+
+Stake NEAR with Intear. Seven steps in Intear's web wallet, one per screen, each with the screen you should be looking at.
+
+Encapsulate · Guides
+
+NEAR
+
+### Stake NEAR with Intear
+
+Seven steps in Intear's web wallet, one per screen, each with the screen you should be looking at.
+
+Seven screens
+
+Scroll ↓
+
+01
+
+of 7
+
+On wallet.intear.tech
+
+#### Unlock Intear
+
+Open the Intear wallet at wallet.intear.tech. Type your password and press Unlock.
+
+02
+
+of 7
+
+On wallet.intear.tech
+
+#### Press Stake
+
+Intear opens on your account, its name at the top and your NEAR under the total. Press Stake.
+
+03
+
+of 7
+
+On wallet.intear.tech
+
+#### Open the search
+
+Stake with a Validator lists liquid staking first, Meta Pool and RHEA, then every validator under Native Staking. Press the search at the top right.
+
+04
+
+of 7
+
+On wallet.intear.tech
+
+#### Find Encapsulate
+
+Type encap in the search. Search Results shows encapsulate.pool.near with its 5% fee; press Stake on its row.
+
+05
+
+of 7
+
+On wallet.intear.tech
+
+#### Enter an amount
+
+The form names encapsulate.pool.near with its APY and 5% fee. Type how much NEAR to stake under Amount to Stake; MAX fills in your balance less 0.01 NEAR for the fee. Press Stake.
+
+06
+
+of 7
+
+On wallet.intear.tech
+
+#### Close the confirmation
+
+Intear says Transaction Successful, with the amount and encapsulate.pool.near. The fee, about 0.0005 NEAR, comes out of your balance. Press Close.
+
+07
+
+of 7
+
+On wallet.intear.tech
+
+#### Check your stake
+
+Close brings you back to Stake with a Validator, with encapsulate.pool.near first under Native Staking and your NEAR under Staked. Rewards are added to your stake every epoch, about 7 hours, so they compound on their own; Stake adds more.
+
+Done · 7 of 7
+
+#### Staked with Encapsulate.
+
+Rewards start once your stake is active. Next up: Stake SUI with Nightly.
+
+Next: Sui
+
+All guides
+
+NEAR’s terms and common questions
+
+Need help? Ask on Discord
+
+## NEAR staking guide with Meteor
+
+URL: https://encapsulate.xyz/guides/near-meteor
 
 Stake NEAR with Meteor. Eight steps in Meteor's web wallet, one per screen, each with the screen you should be looking at.
 

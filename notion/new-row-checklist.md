@@ -334,7 +334,7 @@ are (block ids):
 
 ## Converting a guide — the run (the team adds the captures, I write the words)
 
-Done this way for Axelar, Sui (Slush and Nightly), Espresso, Monad, Terra, Agoric, NEAR, Lumera, Passage, Gravity Bridge, ixo, Sommelier, IOTA, Mina, Starknet (Ready X, Braavos and Bramble), Zilliqa, Cosmos Hub, Pharos (MetaMask and Anvita Mate), Supra, Ika, Vara (SubWallet and Polkadot.js), Chain4Energy and Avail; the
+Done this way for Axelar, Sui (Slush and Nightly), Espresso, Monad, Terra, Agoric, NEAR (Meteor and Intear), Lumera, Passage, Gravity Bridge, ixo, Sommelier, IOTA, Mina, Starknet (Ready X, Braavos and Bramble), Zilliqa, Cosmos Hub, Pharos (MetaMask and Anvita Mate), Supra, Ika, Vara (SubWallet and Polkadot.js), Chain4Energy and Avail; the
 user asked for it written down on 2026-10-08. A guide is converted once its step database holds one capture per
 step; the team names the steps, the words are mine.
 
@@ -387,6 +387,7 @@ step; the team names the steps, the words are mine.
       | the Anvita Mate app + its page in the browser + MetaMask | 17 | Pharos's second guide — Pharos Port's native staking. The app hands signing to a page it serves on 127.0.0.1, which MetaMask names and marks HTTP; no search, so the Watch gives our owner address; compounding is the staking contract's operator grant (steps 12–15), and it leaves a small stake's rewards unclaimed (step 17). A guide's "wallet" must differ from the chain's other guide's, or the picker shows two of one name |
       | the Bramble extension | 10 | Starknet's third guide — staking is in the wallet (STRK → See more about STRK → Stake → All validators); Confirm signs, there is no other window. The list has our staker address short, so step 5's Watch gives it in full. Bramble makes the account its own reward address |
       | the Nightly extension | 8 | Sui's second guide — Stake on the home screen opens Regular staking on a validator Nightly picks: Change Validator, search "enca", Encapsulate. Create position sends the stake with no confirm screen, so step 5's Watch is the last check; its Fee line is the real fee |
+      | Intear's web wallet | 7 | NEAR's second guide — Stake on the home screen opens Stake with a Validator, liquid staking (Meta Pool, RHEA) above Native Staking: the search finds "encap", Stake on our row. Stake sends with no confirm screen (Intear's code queues it at once) and no fee line; MAX keeps 0.01 NEAR back |
 
 - [ ] **The guide's wallet follows the captures**: its Name ("Stake <TOKEN> with <wallet>"), its Wallet Set and the
       chain page's green button (`notion/chain-pages.json` → `chain_pages.py --buttons "<Name>"`) must name the wallet

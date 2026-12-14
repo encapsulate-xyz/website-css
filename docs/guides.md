@@ -19,7 +19,7 @@ close #done (anchors.js, 2026-10-23 — `docs/paths-and-404.md`, "Section names"
 | The head's title and Lede | the `Guides Database` row's **Name** (its page title) and **Lede** — Super does not render a row's properties on its own page, so they are read off /guides, as post.js reads the blog index. **Since 2026-10-01 (v346) the title is the Name**: a Title property ("Stake AVAX with Core") had stood beside a Name that drifted ("AVALANCHE", "Delegate ESP with Metamask"), and the /guides picker's answer card, which read the Name, showed the drifted one. Every Title was copied into its Name and Title deleted (`backups/guides-name-title-2026-10-01.json`); guide.js, navbar.js, og_cards.py and the SEO job read Name. Proved on the live site before and after each step (`scratchpad/guidename/`): all 32 guide pages, the picker's card for every chain and the navbar's Learn rows identical but the picker's card, now the guide's title. The 7 guides with no Networks set row (Stargaze, UX, Quicksilver, OmniFlix, Mellow, Namada, Juno) are **Status Concluded** (to be removed — the user; **hidden in Super on 2026-10-30**, 404, `docs/seo.md`); the /guides view lists only Live, so Mellow left it and the picker's counter reads "24 chains · 24 guides" **Mina was missed** (its page was in the trash then, so it kept Name "MINA"; its Title had been "Stake MINA with Auro"): the user put the page back on 2026-10-18 with its old slides, still unconverted, and asked for its properties to match the others — Name "Stake MINA with Auro Wallet" (every guide is "<verb> <TICKER> with <its Wallet Set row's name>"), Status Live → Soon like the other unconverted guides, so the picker no longer offers it; the card and description made again (`og_cards.py guides --only mina`). Its old "View More Guides" heading, linked gallery and button stay on the page (the user: leave it). Old values `backups/mina-guide-2026-10-18.json` |
 | The crumb, "Watch out", "{N} screens", the close band, the Discord line | the **"Guide page copy" toggle on /guides**, `key · value` lines — one place for 33 guides. `{n}` is the step count, `{N}` the same spelled ("Eight screens"), `{next}` and `{chain}` the next guide |
 
-**Converted guides so far: Axelar, Sui twice (Slush, ten steps on SuiVision, and Nightly), Espresso, Monad (below), Terra, Agoric, NEAR, Lumera,
+**Converted guides so far: Axelar, Sui twice (Slush, ten steps on SuiVision, and Nightly), Espresso, Monad (below), Terra, Agoric, NEAR twice (Meteor and Intear), Lumera,
 Passage, Gravity Bridge, ixo, Sommelier, IOTA, Mina, Starknet three times (Ready X, Braavos and Bramble), Zilliqa, Cosmos Hub, Pharos (MetaMask and Anvita Mate), Supra, Ika, Vara (SubWallet and Polkadot.js), Chain4Energy and Avail** (2026-10-22: Starknet, nine steps on Voyager's
 Staking Dashboard (voyager.online) with the **Ready X** extension — Ready's browser wallet, once Argent X; "Ready X" is
 its name in the Chrome Web Store and in Voyager's wallet list, so the guide is "Stake STRK with Ready X" (the team had
@@ -227,6 +227,40 @@ Nightly, and went Live; the card made by site-data's content job. Checked live: 
 lands, the head shows Sui with the fox, every Watch out and the address pressed at 1440 and 390, /guides#sui offers
 Nightly and Slush ("29 chains · 28 guides"); Slush still builds at its new path (ten linked). Indexing requested for both
 paths. Old values `backups/stake-sui-with-nightly-guide-2026-12-14.json`, the read-back `…-2026-12-14-2.json`.
+
+**NEAR's second guide (2026-12-14): "Stake NEAR with Intear", seven steps in Intear's web wallet**, /guides/near-intear.
+The user: "add instrcutiosn for new guide", "new neqar guide". On 2026-12-11 I had advised skipping a second NEAR guide
+(HOT's list leaves us out, Trezu hides pools that produce no blocks, Intear is a beta with few users); the team made it
+with Intear anyway, so it was converted. The row ("Stake Near with Intear", Soon, linked to NEAR and to a new Wallet Set
+row "Intear" with no glyph) came with seven captures at 720 × 1576 and the team's step names.
+
+- **Staking is in the wallet**, as Meteor's: Stake on the home screen → Stake with a Validator, which lists liquid
+  staking first (Meta Pool, RHEA; step 3's Watch steers to Native Staking) and every current validator below; the
+  search at the top right finds us by "encap" (Intear matches a pool's address or name, and a full address that is not
+  in the list); Stake on our row opens `/stake/encapsulate.pool.near/stake`, which step 5 links straight to.
+- **Read in Intear's code** (github.com/INTEARnear/wallet, `web/src/pages/stake.rs`): Stake queues one
+  `deposit_and_stake` call with **no confirm screen** (the queue asks nothing), so step 5's Watch is the last check;
+  **MAX fills the balance less 0.01 NEAR** for the fee; Close goes back to /stake (step 7); **Withdraw** appears on the
+  pool's row once unstaked NEAR unlocks, with a countdown before. Its epoch is 43,200 blocks at 600 ms, the chain's own
+  (measured 0.60 s a block, 7.2 hours an epoch, so Meteor's "about 7 hours" and "22 to 30 hours" still hold).
+- **Read on-chain** (FastNEAR RPC): the team's stake is `2BnrKuNt3f49mgNrEWbRgp86YzmpcNx3QAffGwQcFgrJ`, 2026-12-14
+  11:09 UTC, `encapsulateguide.near` → `encapsulate.pool.near`, `deposit_and_stake` with 10 NEAR, 0.000524 NEAR burnt;
+  the pool reports 10.0000004 NEAR staked for the account. Intear shows no fee line, so step 6 says "about 0.0005 NEAR".
+  The pool's fee is 5/100, as the captures and the Networks set say.
+- **The wallet's glyph** is Intear's drop from the repo's `web/public/favicon.svg`, fill set to black, `make_glyph.py`
+  alpha mode. It is a line drawing, so its opaque share is 3.4%, under the spec's 5–13%: passed with `--allow-filled`
+  after a look beside Nightly's fox at the same size.
+- **Two paths, as Sui's, Starknet's, Vara's and Pharos's**: Meteor moved to /guides/near-meteor (redirect created, its
+  canonical head rewritten), the new page is /guides/near-intear, and **/guides/near 308s to Meteor**. `meta:title`
+  "NEAR staking guide with <wallet> - Encapsulate" on each (Meteor's had been "Near staking guide - Encapsulate"). The
+  chain page's button stays on Meteor and now links /guides/near-meteor.
+
+The row got Name "Stake NEAR with Intear", Step 7, Time 4, "Seven steps in Intear's web wallet …" and went Live; the
+card made by site-data's content job. Checked live: built, seven steps linked, `#step-4` lands, the head shows NEAR with
+the drop and "Seven screens", every Watch out and the address pressed at 1440 and 390, /guides#near offers Intear and
+Meteor ("29 chains · 29 guides"); Meteor still builds at its new path (eight linked). Indexing requested for both paths.
+Old values `backups/stake-near-with-intear-guide-2026-12-14.json` (rebuilt from the first fetch's printout: the read-back
+overwrote the file), the read-back `…-2026-12-14-2.json`.
 
 **Pharos's second guide (2026-12-08): "Stake PROS with Anvita Mate", seventeen steps (sixteen until 2026-12-11) in the Anvita Mate app, its page in
 your browser and the MetaMask extension**, /guides/pharos-anvita-mate. The user: "add instrctuiosnf or anvita mate pharos
